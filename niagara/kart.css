@@ -1,0 +1,46 @@
+/* Niagara: köpük beyazı zemin, zümrüt yazı, yağmurluk kırmızısı vurgu */
+#k{--kopuk:#f3fbf8;--koyu:#043d36;--kir:#c8102e;--u:var(--koyu);--d:var(--koyu);background:var(--kopuk);color:var(--koyu);font-family:"Zalando Sans",system-ui,sans-serif;font-weight:500}
+.s{background:var(--kopuk)}
+h1,h2,.b b,#sayi,#yaz b,#iz,#bas,#gecd,#liste button{font-family:"Zalando Sans Expanded","Zalando Sans",sans-serif;font-weight:900}
+h1{letter-spacing:-.025em;line-height:1.05}h1 span{display:block;font-size:44px}h1 span:first-child{font-size:61px;margin-left:-3px}
+h2{font-size:30px;line-height:1.04;letter-spacing:-.022em}
+.yz{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:62px 24px 66px;pointer-events:none}
+.yz p{font-size:17px;line-height:1.4;text-wrap:pretty;margin-top:10px}
+.b{margin-top:12px}.b b{display:block;font-size:25px;line-height:1.05;letter-spacing:-.02em;color:var(--kir)}.b p{margin-top:3px}
+.zm,#sahne,#kab{position:absolute;inset:0;width:100%;height:100%}.zm,#kab{pointer-events:none}
+.et{position:absolute;z-index:3;left:24px;bottom:22px;max-width:calc(100% - 146px);font-size:13.5px;line-height:1.2;font-weight:500;pointer-events:none}
+#kapat,#menu,#gecd{color:var(--u)}#geri,#ileri,.et{color:var(--d)}
+#gecd{filter:none}#gecd::before{background:#ffffff2e}
+#k[data-s=su]{--u:#fff;--d:#fff}#k[data-s=su] :is(#menu,#gecd){--u:var(--koyu)}#k[data-s=su].gc :is(#menu,#gecd){color:#fff}#k[data-s=su] #kapat,#k[data-s=soru] #menu{filter:drop-shadow(0 0 2px #0009) drop-shadow(0 1px 5px #000a)}#k[data-s=soru] #kapat{color:var(--koyu)}
+#k[data-s=kapak],#k[data-s=blondin]{--u:#fff;--d:#fff}#k[data-s=buz]{--u:#fff;--d:#fff}
+#k[data-s=neden],#k[data-s=nerede],#k[data-s=boy]{--d:#fff}#k[data-s=gece],#k[data-s=taylor],#k[data-s=soru]{--u:#fff}
+/* kapak */
+#kapak .f{object-position:30% 50%}#kapak .yz{justify-content:flex-start;padding-top:35.5vh}#kapak p{font-size:18.5px;line-height:1.36;font-weight:700;margin-top:12px;max-width:330px}
+/* şelaleyi kapat */
+#yedek{position:absolute;pointer-events:none}#yedek img{position:absolute;inset:0;width:100%;height:100%}#yedek img+img{opacity:0}
+#su{background:#35504c}#su .yz{color:#fff;padding-bottom:58px}#su .a{display:flex;flex-direction:column}
+.sy{display:flex;align-items:center;gap:12px}#sayi{font-size:33px;line-height:1;letter-spacing:-.03em}.sy span{font-size:14px;line-height:1.18;font-weight:700}
+#su #soz{margin-top:6px;min-height:70px;font-size:17px;line-height:1.35;font-weight:700}
+#kol{--q:0;position:relative;height:68px;margin:2px -4px 0;pointer-events:auto;cursor:grab}
+#kol span{position:absolute;top:0;font-size:14.5px;font-weight:700}#kol span:nth-of-type(1){left:4px}#kol span:nth-of-type(2){left:50%;translate:-50% 0}#kol span:nth-of-type(3){right:4px}
+#kol i{position:absolute;left:4px;right:4px;top:29px;height:30px;background:#ffffffd9;clip-path:polygon(0 0,100% 47%,100% 53%,0 100%)}
+#kol u{position:absolute;left:calc(var(--q)*(100% - 46px));top:21px;width:46px;height:46px;border-radius:50%;background:var(--kir);display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 4px 14px #0007;text-decoration:none}
+#kol u svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#kol:focus-visible{outline:none}#kol:focus-visible u{outline:3px solid #fff;outline-offset:5px}
+/* öbür sayfalar */
+#neden .f{top:15%;object-position:42% 50%}
+#gece .f{height:80%;object-position:22% 50%}#gece .ik{display:grid;grid-template-columns:1fr 1fr;gap:14px}#gece .ik p{font-size:15.5px;line-height:1.28}
+#boy .f{object-position:0 50%}#boy .a{max-width:250px}#boy .a>p{font-weight:700}
+#nerede .f{object-position:50% 50%}#yaz{position:absolute;inset:0;z-index:1;pointer-events:none}#yaz b{position:absolute;left:0;top:0;white-space:nowrap;color:#fff;font-size:16px;letter-spacing:-.01em;text-shadow:0 0 3px #03332d,0 0 10px #03332d,0 1px 16px #03332d}#yaz .ul{font-size:20px}
+#buz .f{object-position:34% 50%}#buz .yz{justify-content:flex-start;padding-top:36vh}#buz h2{max-width:310px}
+#taylor .f{height:72%;object-position:50% 0}
+#blondin .f{object-position:8% 50%}#blondin .yz{color:#fff}
+#yer .f{object-position:50% 50%}#bas,#iz{position:absolute;left:0;top:0;z-index:1;white-space:nowrap;font-size:16px;line-height:1;letter-spacing:-.01em;text-shadow:0 0 4px #fff,0 0 9px #fff,0 0 14px #fff;pointer-events:none}#iz{font-size:21px;color:var(--kir)}
+#soru .f{height:36%;object-position:60% 60%}#soru .yz{justify-content:flex-start;padding:25vh 0 62px;pointer-events:none}#soru .a{display:flex;flex-direction:column;min-height:0;flex:1;pointer-events:auto}#soru h2{padding:0 24px}
+#soru .sss{position:relative;top:0;bottom:auto;flex:1;min-height:0;margin-top:6px;padding:0 24px 4px}.sss button{font-size:18px;padding:9px 0}.sss button::after{background:var(--kir)}.sss button[aria-expanded=true]::after{scale:.5}
+.sss div p{margin-top:0;opacity:0;transition:opacity .25s}.sss div.a p{opacity:1}
+#kay{margin:2px 24px 0;align-self:flex-start;font-size:16px;color:var(--koyu);text-decoration-color:var(--kir);pointer-events:auto}
+#kaynak,#liste{background:var(--kopuk);color:var(--koyu)}#kaynak h3{font-family:"Zalando Sans Expanded",sans-serif;font-weight:900}#liste button[aria-current=true]{color:var(--kir)}
+.liste :is(#kapat,#menu),.kay-acik #kapat{color:var(--koyu)!important}
+@media(min-height:840px){h1 span{font-size:48px}h1 span:first-child{font-size:67px}h1 span+span{margin-top:4px}h2{font-size:33px}.yz p{font-size:18px}.b b{font-size:28px}#su #soz{font-size:18.5px;min-height:75px}#sayi{font-size:38px}.sss button{font-size:20px;padding:11px 0}}
+@media(max-width:360px),(max-height:620px){h1 span{font-size:35px}h1 span:first-child{font-size:49px}h2{font-size:25px}.yz{padding-left:20px;padding-right:20px;padding-top:58px}.yz p{font-size:16px;line-height:1.34;margin-top:7px}.b{margin-top:8px}.b b{font-size:21px}#kapak p{font-size:16.5px}#sayi{font-size:28px}.sy span{font-size:13px}#su #soz{font-size:16px;line-height:1.3;min-height:63px;margin-top:4px}#kol{height:62px;margin-top:0}#kol i{top:25px}#kol u{top:17px}#soru h2,#soru .sss{padding-left:20px;padding-right:20px}.sss button{font-size:17px;padding:5px 0;min-height:40px}#kay{margin-left:20px}.et{left:20px;font-size:13px;max-width:calc(100% - 138px)}#gece .ik p{font-size:14.5px}#boy .a{max-width:215px}#nerede .f{top:11%}#yer h2{font-size:20.5px;white-space:nowrap}#bas{font-size:14.5px}#iz{font-size:18px}}

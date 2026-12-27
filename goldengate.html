@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Golden Gate Köprüsü</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Afacad:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="goldengate/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Golden Gate Köprüsü"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Kızıl köprü"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="alt"><h2>Hangi renk siste görünür?</h2><p id="ky">Köprünün rengini seç, sonra sisi artır.</p><div class="rn"><button data-r="0" class="sec">Kızıl</button><button data-r="1">Gri</button><button data-r="2">Sarı-siyah</button></div><label class="kol">Sis<input id="sis" type="range" min="0" max="100" value="0" aria-label="Sis miktarı"></label></div>
+</template>
+<script src="goldengate/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

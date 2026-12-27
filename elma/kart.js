@@ -1,0 +1,46 @@
+'use strict';
+const $=(s,e=document)=>e.querySelector(s),FOT=[["Kapaktaki elma", "Allen Rad, Unsplash"], ["Aşılı dal", "Chris Hibbard, CC BY-SA 3.0, Wikimedia Commons"], ["Yaban elması", "Yakov Fedorov, CC BY-SA 4.0, Wikimedia Commons"], ["Elma çiçeği", "Anastasiya Romanova, Unsplash"], ["Suya düşen elma", "wuz, Unsplash"], ["Kesilmiş elma", "Louis Hansel, Unsplash"], ["Elma çekirdekleri", "Tracey Parish, Unsplash"], ["Toplanan elmalar", "Terra Slaybaugh, Unsplash"], ["Elma çeşitleri", "Davide Bolsi, CC BY-SA 3.0, Wikimedia Commons"]],OY=-1,NOT='Kapaktaki ve kesilmiş elmanın çevresi silindi. Kesilmiş elmanın kararması bilgisayarda eklendi. Bazı fotoğraflar ekrana göre kırpıldı, üst ve alt kısımları kendi renkleriyle uzatıldı.';
+const OK0='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
+const S=[
+['yesil','<h1>Elma</h1><img class="elm" src="elma/elma.webp" alt="Üstünde su damlaları olan kırmızı elma"><div class="alt"><b>Yediğin elmanın çekirdeğini ekersen aynı elma çıkmaz.</b><button id="kaydir" data-git="1">'+OK0+'Yukarı kaydır</button></div>','x','none'],
+['asi','<h2>Sevdiğin elma bir kopyadır</h2><p>Çekirdekten çıkan ağaç sürprizdir, meyvesi çoğu zaman küçük ve ekşi olur. Çiftçi bu yüzden iyi ağaçtan bir dal keser, başka bir fidana ekler. Buna aşı denir. Fotoğrafta ikisinin kaynadığı yer görünüyor.</p><p>Dünyadaki bütün Granny Smith elmaları, 1868’de Avustralya’da Maria Ann Smith’in bahçesinde çıkan tek bir ağacın kopyasıdır.</p>','a','linear-gradient(#0d1a0800 42%,#0d1a08d8 56%,#0d1a08 70%)'],
+['yaban','<h2>Kazakistan dağlarından geldi</h2><p>Soframızdaki elmanın atası sayılan bu yaban elması, Tanrı Dağları’nın eteklerinde yetişir. DNA çalışmaları da burayı gösteriyor.</p><p>İnsanlar onu İpek Yolu boyunca batıya taşıdı. Yolda Avrupa’nın ekşi yaban elmasıyla karıştı.</p><p>Kazakistan’ın en büyük şehri Almatı’nın adının da elmadan geldiği söylenir.</p>','a','linear-gradient(#14210900 42%,#142109d8 57%,#142109 71%)'],
+['cicek','<h2>Gülün akrabasıdır</h2><p>Elma, gül, çilek ve kiraz aynı ailedendir. Çiçeğinde beş yaprak var. Meyveyi enine kesersen ortasında beş kollu bir yıldız görürsün.</p><p>Çoğu elma ağacı kendi kendine meyve veremez. Arının ona başka bir elma çeşidinden çiçek tozu getirmesi gerekir.</p>','a','linear-gradient(#05264f00 44%,#05264fd8 58%,#05264f 72%)'],
+['su','<h2>Neden suda batmaz?</h2><p>Elmanın yaklaşık dörtte biri havadır. Hücrelerinin arasında minik boşluklar vardır. Bu yüzden sudan hafiftir, fırlatsan bile yüzeye geri çıkar.</p><p>Isırınca duyduğun çıtırtı da sıkı ve sulu hücrelerin bir anda patlamasıdır.</p>','a','linear-gradient(#0000 52%,#000000d0 64%,#000 74%)'],
+['kirmizi','<h2>Kesince neden kararır?</h2><div class="yr"><img src="elma/yari.webp" alt="Ortadan kesilmiş elma"><img src="elma/kara.webp" alt=""></div><p>Bıçak elmanın hücrelerini yırtar. İçerideki maddeler havadaki oksijenle buluşur ve kahverengiye döner.</p><p>Bu, çürüdüğü anlamına gelmez. Kararmış elma yenir.</p><p>Limon sürersen geç kararır, çünkü limonun asidi ve C vitamini bu olayı yavaşlatır.</p><p>Bu sayfada beklersen elma gözünün önünde kararır.</p>','x','none'],
+['cekirdek','<h2>Çekirdeği zehirli mi?</h2><p>İçinde, çiğnenince vücutta siyanüre dönüşen bir madde var. Ama miktarı çok az.</p><p>Yanlışlıkla yutulan birkaç çekirdek zarar vermez, sert kabuğu sayesinde olduğu gibi çıkar. Tehlikeli olan çok sayıda çekirdeği çiğneyip yemektir. Yine de çekirdekleri ayırmak en iyisi.</p>','a','linear-gradient(#14180c00 44%,#14180cd8 58%,#14180c 72%)'],
+['kasa','<h2>Marketteki elma geçen yıldan kalmış olabilir</h2><p>Elma koparıldıktan sonra da nefes alır ve yavaş yavaş yaşlanır. Soğuk hava depolarında havadaki oksijen yüzde 21’den yüzde 1-3’e indirilir. Elma adeta uykuya dalar.</p><p>Bazı çeşitler böyle bir yıla yakın taze kalır. Sonbaharda toplanan elmayı yazın yiyebilmemiz bundan.</p>','a','linear-gradient(#12200a00 42%,#12200ad8 56%,#12200a 69%)'],
+['cesit','<h2>Binlerce çeşidi var</h2><p>Marketlerde hep aynı birkaç çeşidi görürüz. Oysa dünyada 7 binden fazla elma çeşidi olduğu söyleniyor.</p><p>Türkiye en çok elma yetiştiren ülkelerden biri. 2023’te 4,6 milyon ton topladı, en çoğu Isparta’dan çıktı.</p><p>Amasya’nın küçük ve kokulu misket elması da 2019’da adını tescil ettirdi.</p><div class="ikili"><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','linear-gradient(#1a130a00 36%,#1a130ad8 50%,#1a130a 63%)']];
+/* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
+const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
+S.forEach(([f,h,yer,g],i)=>{const z=document.createElement('section'),m=i===OY?document.createElement('canvas'):new Image;if(i===OY)m.id='oyun';else m.alt='';z.className=yer;z.style.zIndex=20-i;if(g)z.style.setProperty('--g',g);z.append(m);
+  const t=document.createElement('article');t.innerHTML=i===OY?$('#oyunyazi').innerHTML:h;z.append(t);sah.append(z);L.push({z,m,f,t});yol.append(document.createElement('i'))});
+/* yazı katmanındaki resimler kart açılırken yüklenip çözülür; sayfaya yaklaşınca yeniden çözülür ki hızlı geçişte boş kalmasın */
+const ONC=[];sah.querySelectorAll('article img').forEach(x=>{x.decoding='sync';x.fetchPriority='high';const q=new Image;q.fetchPriority='high';q.src=x.src;ONC.push(q);q.decode().catch(()=>{})});
+const coz=s=>{for(const i of[s,s+1,s+2,s-1])if(L[i])L[i].t.querySelectorAll('img').forEach(x=>x.decode&&x.decode().catch(()=>{}))};
+const gec=document.createElement('canvas'),kx=gec.getContext('2d');gec.id='gec';sah.append(gec);
+const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,behavior:yumusak?'smooth':'instant'})}};
+const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
+function ciz(){
+  const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
+  const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s);coz(s)}
+}
+addEventListener('resize',()=>{KB.p=-1});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(b)KB.git(+b.dataset.git,Math.abs(+b.dataset.git-KB.p)<1.5)});
+$('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Fotoğraflar</h2><p>${NOT}</p><ul></ul>`;FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
+$('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
+const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
+/* geçiş: sayfa üç ısırıkta yenir; ısırık yerinde yeni sayfa görünür, kenarda elmanın kabuğu ve beyaz içi kalır */
+const ISIR=[[1.04,.30,.0],[-.04,.60,.2],[.98,.86,.4],[.46,.5,.56]];
+const dis=(k,r,W,H)=>{const[ax,ay]=ISIR[k],o=[],N=k===3?26:15;for(let i=0;i<N;i++){const a=i/N*6.2832+k,q=r*(1+.035*Math.sin(i*2.3+k));o.push([ax*W+Math.cos(a)*q,ay*H+Math.sin(a)*q])}return o};
+const buy=(k,e,W,H)=>{const g=sin(0,1,(e-ISIR[k][2])/(k===3?.40:.17)),s=1-Math.pow(1-g,3);return g<=0?0:s*(k===3?Math.hypot(W,H)*.62:W*.62)};
+/* her ısırık: diş izi gibi yay yay kenar. pay: kenarı dışa genişletir */
+const yolu=(e,W,H,pay)=>{let d='';ISIR.forEach((_,k)=>{const r=buy(k,e,W,H);if(r<4)return;const p=dis(k,r+pay,W,H),n=p.length,R=((r+pay)*6.2832/n*.56).toFixed(1);d+='M'+p[0].map(v=>v.toFixed(1)).join(' ');for(let i=1;i<=n;i++){const q=p[i%n];d+=`A${R} ${R} 0 0 1 ${q[0].toFixed(1)} ${q[1].toFixed(1)}`}d+='Z'});return d};
+function kes(z,yeni,e,n,W,H){z.style.setProperty('--k',0);if(!yeni||e>.985)return;const d=yolu(e,W,H,0);z.style.clipPath=d?`path("${d}")`:'inset(100% 0 0 0)'}
+function ust(c,e,n,W,H){if(e<.01||e>.985)return;const ic=yolu(e,W,H,0);if(!ic)return;const m=new Path2D();m.rect(-50,-50,W+100,H+100);const y=new Path2D(ic);c.save();
+/* yeni sayfanın olduğu yere hiç çizme: önce kenarları çiz, sonra içini sil */
+for(const[p,r]of[[21,'#8e0a14'],[17,'#d3182a'],[12,'#fff6d6']]){c.fillStyle=r;c.fill(new Path2D(yolu(e,W,H,p)),'nonzero')}
+c.globalCompositeOperation='destination-out';c.fill(y,'nonzero');c.restore()}
+hazir=s=>{const a=s===0;$('#kapat').style.color=a?'#17300a':'';$('#kapat').style.filter=a?'none':''};(function don(){ciz();requestAnimationFrame(don)})();yol.focus({preventScroll:true});

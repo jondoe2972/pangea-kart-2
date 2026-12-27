@@ -1,0 +1,41 @@
+/* Yazı tipi gelmezse başlık taşmasın diye daraltılmış yedek */
+@font-face{font-family:Yedek;src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold"),local("Roboto"),local("Helvetica-Bold");size-adjust:36%}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#04202c;overflow:hidden;overscroll-behavior:none}
+body{font:500 17px/1.42 "Mulish",sans-serif,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;background:#04202c}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+#gec{position:absolute;inset:0;width:100%;height:100%;z-index:50}
+h1,h2{line-height:1}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(11cqw,6cqh);letter-spacing:-.035em;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:400 20px/1.15 "Six Caps",Yedek,sans-serif;color:#9df5dd}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#0a3a4c}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=oyna] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:90px 7cqw max(30px,4.6cqh);background:linear-gradient(#04202c00,#04202cf0 40%)}.sonuc{animation:gel .6s both}@keyframes gel{from{opacity:0;transform:translateY(20px)}}.dug{margin-top:16px}
+.ust{position:absolute;left:7cqw;top:max(20px,3.4cqh);text-shadow:0 1px 10px #04101a}.var{font:400 min(10cqw,6cqh)/1 "Six Caps",Yedek,sans-serif;font-variant-numeric:tabular-nums}.ust span{font-weight:600;margin-left:8px;font-size:19px}
+#el{position:absolute;inset:80px 0 0;z-index:3;touch-action:none;cursor:pointer}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#04202cf7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i,.sonuc{animation:none}}
+/* Victoria Şelalesi */
+h1{font:400 min(46cqw,21cqh)/.9 "Six Caps",Yedek,sans-serif;margin:0 0 14px -.02em}h1 span{display:block}
+h2{font:400 min(22.5cqw,11.6cqh)/1.08 "Six Caps",Yedek,sans-serif;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px;margin-bottom:min(18px,2.2cqh)}
+article p+p{margin-top:9px}section.u p,section.u dd,section.u dt{text-shadow:0 1px 8px #04202c}dl{gap:min(15px,1.8cqh)}dd{font-size:min(16.5px,2.25cqh);line-height:1.38}
+h1,h2{text-transform:uppercase}h2{letter-spacing:.014em;margin-bottom:16px}.sonuc h2,.once h2{margin-bottom:16px}dt{font:800 17px/1.2 "Mulish",sans-serif}#sahne section:nth-of-type(1) article{inset:0}#sahne section:nth-of-type(1) h1{position:absolute;left:6cqw;right:64px;top:-1cqh;margin:0;display:flex;justify-content:space-between;color:#fff;text-shadow:0 0 26px #ffffff70;line-height:.86}#sahne section:nth-of-type(1) h1 span{display:block;transform:scaleY(var(--u));transform-origin:50% 0;background:linear-gradient(#fff 62%,#ffffff8c);-webkit-background-clip:text;background-clip:text;color:transparent}#sahne section:nth-of-type(1).on h1 span{animation:dus 1.3s calc(var(--g)*1s) cubic-bezier(.5,0,.2,1) both}@keyframes dus{from{transform:scaleY(0)}}.alt{position:absolute;left:0;right:0;bottom:0;padding:120px 7cqw max(24px,3.4cqh);background:linear-gradient(#04202c00,#04202cf2 55%)}.alt b{display:block;font-weight:800;font-size:21px;margin-bottom:6px}.olc{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:26px;margin-bottom:14px}.olc b{font:400 min(33cqw,17cqh)/.86 "Six Caps",Yedek;letter-spacing:.01em}.olc span{font-size:15px;font-weight:800;grid-row:2;color:#9df5dd}#hr{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;fill:none}#hr path{stroke-linecap:round;stroke-linejoin:round}#hr .iz{stroke:#fff;stroke-width:15;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 14px #9df5dd)}#hr .bu{stroke:#9df5dd;stroke-width:22;opacity:0}#hr text{font:400 104px "Six Caps",Yedek;fill:#fff;opacity:0;letter-spacing:3px;paint-order:stroke;stroke:#04202c;stroke-width:14px}.on #hr .iz{animation:iz 4.6s .5s cubic-bezier(.4,0,.3,1) forwards}@keyframes iz{to{stroke-dashoffset:0}}.on #hr .bu,.on #hr text{animation:gor .6s 4.7s forwards}.on #hr .e{animation-delay:.4s}@keyframes gor{to{opacity:1}}#sahne section:nth-of-type(4) article{inset:0}.dug,.ikili button{border-radius:0 0 18px 18px}.dug{color:#04202c}.ikili .dug{margin:0}.ikili button{color:#04202c}.ikili button+button{color:#fff}.once,.sonuc{background:linear-gradient(#04202c00,#04202cf0 38%)}.ust{font-weight:800}.ust .var{font:400 min(30cqw,15cqh)/.9 "Six Caps",Yedek}
+
+.olc b{white-space:nowrap}

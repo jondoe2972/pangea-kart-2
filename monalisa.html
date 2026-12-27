@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Mona Lisa</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalnia:wght@500;600&family=Figtree:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="monalisa/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Mona Lisa"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Kaş çizme oyunu"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+<div class="once"><h2>Kaşları nerede?</h2><p>Mona Lisa’nın kaşı ve kirpiği yok gibi görünür. Sence olsaydı nasıl dururdu?</p><button class="dg basla">Kaşlarını sen çiz</button></div>
+<div class="ust"><p>Parmağınla gözlerinin üstüne iki kaş çiz.</p><button class="dg bit" disabled>Bitti</button><button class="dg ik sil">Sil</button></div>
+<div class="sonuc"><h2>Eskiden kaşı vardı belki</h2><p>Tabloyu 2007’de çok yakından tarayan Fransız mühendis Pascal Cotte, Leonardo’nun kaşları çizdiğini, zamanla silindiklerini öne sürdü. Buna katılmayan uzmanlar da var.</p><button class="dg ik tekrar" style="margin-left:0">Yeniden çiz</button></div>
+</template>
+<script src="monalisa/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

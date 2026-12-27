@@ -1,0 +1,21 @@
+#k{background:#0d1a3f;color:#fff;font:500 18.500px/1.38 "Anek Latin",system-ui,sans-serif}.s{background:#0d1a3f}
+h1,h2,h3{font-family:Mirza,"Anek Latin",serif;font-weight:700;line-height:.98;letter-spacing:-.012em}
+h2{font-size:min(11vw,7vh,70px);text-wrap:balance}@media(min-aspect-ratio:3/4){h2{font-size:min(7vh,60px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.3}#kapat,#menu,#geri,#ileri{color:#fff;filter:drop-shadow(0 1px 3px #0a102ccc)}
+#k:not(.liste,.kay-acik):is([data-s=mezar],[data-s=kakma],[data-s=camur],[data-s=siyah],[data-s=kapak]) :is(#kapat,#menu),#k:not(.liste,.kay-acik):is([data-s=mumtaz],[data-s=minare],[data-s=kapi],[data-s=dolunay],[data-s=son]) :is(#geri,#ileri){color:#1a1d33;filter:none}
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#gun canvas{touch-action:none}
+#kapak h1{position:absolute;z-index:2;left:0;right:0;top:max(58px,7.5vh);text-align:center;font-size:min(25vw,15vh,190px);line-height:.86;letter-spacing:-.03em;color:#14245e;pointer-events:none}
+#kapak::after{content:"";position:absolute;inset:auto 0 0;height:210px;background:linear-gradient(#0a0f2000,#0a0f20d9 62%);pointer-events:none}#kapak p{position:absolute;z-index:2;left:24px;right:76px;bottom:26px;font-size:19px;line-height:1.32}
+.ub{position:absolute;z-index:2;left:0;right:0;top:0;padding:62px 20px 0;pointer-events:none;text-align:center;text-shadow:0 1px 16px #0a143caa,0 1px 3px #0a143c88}.ub h2{font-size:min(7.4vw,4.6vh,42px);white-space:nowrap}.ub b{display:block;font:700 min(21vw,11.5vh,120px)/.86 Mirza,serif;letter-spacing:-.02em;margin-top:20px}.ub p{margin:0 auto;max-width:330px;text-wrap:balance;line-height:1.28}
+#ip{position:absolute;z-index:2;white-space:nowrap;left:8px;right:8px;bottom:66px;text-align:center;font-weight:600;text-shadow:0 1px 10px #0a143c,0 0 3px #0a143c;pointer-events:none;transition:opacity .6s}#ip.git{opacity:0}.cz{position:absolute;z-index:2;left:16px;bottom:20px;font-size:14px;opacity:.85;text-shadow:0 1px 5px #0a143c;pointer-events:none}
+/* pano: mermer levha ve taş kakma bordür */
+.pn{padding:0 24px;color:#1a1d33}.pn h2{color:var(--m,#a3260f)}.pn::before{content:"";position:absolute;inset:0;z-index:-1;background:#f3f5fa url(mermer.webp) 50% 50%/420px;box-shadow:0 0 34px #060b2466}
+.pn .sr{position:absolute;left:0;width:100%;height:40px;object-fit:cover;object-position:0 50%}.alt .pn{padding-top:52px;padding-bottom:66px}.alt .sr{top:0}.ust .pn{padding-top:62px;padding-bottom:54px}.ust .sr{bottom:0}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 2px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) + 2px)}
+#mumtaz{--m:#a3260f}#mezar{--m:#12308f}#minare{--m:#0a5a3c}#kakma{--m:#a3260f}#kapi{--m:#5a1c76}#camur{--m:#0a5a3c}#dolunay{--m:#12308f}#siyah{--m:#16161c}#son{--m:#12308f}
+#akraba{background:#0c4a34}#akraba article{margin-bottom:14px}#akraba article img{height:min(46vw,240px)}#akraba h3{font-size:min(8vw,36px);color:#ffd27a}
+#zaman{background:#7d1c10}#zaman h2,#sss h2{font-size:min(11vw,7vh,66px)}.zam{margin-top:10px}.zam li{margin-bottom:min(13px,1.7vh)}.zam span{line-height:1.25}.zam b{display:block;margin-bottom:-5px;font:700 min(9vw,40px)/.9 Mirza,serif;color:#ffcf70}
+#sss{background:#142a78;--st:max(124px,min(30vw,146px))}.sss button{font-size:21px;padding:min(2vh,16px) 0}.sss button::after{background:#ff8a5c;border-radius:50% 0;width:15px;height:15px}#sss h2{white-space:nowrap}
+#liste{background:#0d1a3f}#liste button{font:700 min(24px,3.1vh)/1 Mirza,serif}#liste [aria-current=true]{color:#ffcf70}#kaynak{background:#0d1a3f}#kaynak h3{font-size:28px;color:#ffcf70}
+@media(max-width:360px){#k{font-size:16.500px}#kapak p{font-size:16.500px}.ub{padding-top:54px}.ub p{max-width:270px}.ub b{margin-top:12px}}
+.duz .ub{color:#14245e;text-shadow:none}

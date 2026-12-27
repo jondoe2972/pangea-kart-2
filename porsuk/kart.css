@@ -1,0 +1,68 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#0e0e10;overflow:hidden;overscroll-behavior:none}
+body{font:400 17px/1.45 "Lexend",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;background:#0e0e10}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+#gec{position:absolute;inset:0;width:100%;height:100%;z-index:50}
+h1,h2{line-height:1}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(11cqw,6cqh);letter-spacing:-.035em;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:400 22px/1.08 "Protest Strike",sans-serif;color:#ff5a63}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#ffffff}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=oyna] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:90px 7cqw max(30px,4.6cqh);background:linear-gradient(#0e0e1000,#0e0e10f0 40%)}.sonuc{animation:gel .6s both}@keyframes gel{from{opacity:0;transform:translateY(20px)}}.dug{margin-top:16px}
+.ust{position:absolute;left:7cqw;top:max(20px,3.4cqh);text-shadow:0 1px 10px #04101a}.var{font:400 min(29cqw,14cqh)/.86 "Protest Strike",sans-serif;font-variant-numeric:tabular-nums}.ust span{font-weight:600;margin-left:8px;font-size:19px}
+#el{position:absolute;inset:80px 0 0;z-index:3;touch-action:none;cursor:pointer}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#0e0e10f7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i,.sonuc{animation:none}}
+/* Bal porsuğu */
+#k{color:#f1f2ef}
+section::after{background:#000}
+.acik{color:#141416}
+h2,.var,dt,.lis b{font-family:"Protest Strike",sans-serif;font-weight:400}
+h2{font-size:min(12.6cqw,6.1cqh);line-height:.98;letter-spacing:-.005em;margin:0 0 12px;text-wrap:balance}
+article p+p{margin-top:9px}article p{font-size:min(17px,2.08cqh);line-height:1.45;font-weight:400}
+b{font-weight:600;color:#ff5a63}.acik b{color:#c80f24}
+#kaydir{font-weight:600;font-size:17px}
+dl{gap:min(13px,1.5cqh)}dt{font-size:min(22px,2.65cqh);line-height:1.08;color:#ff5a63}dd{font-size:min(16px,1.94cqh);line-height:1.42;margin-top:3px}
+.ikili button,.dug{background:#f0233a;color:#fff;font-weight:600}.ikili button+button{background:#ffffff24;color:#fff}
+#kapat{filter:none;background:#ffffffb8;border-radius:50%;color:#141416}#k.ak>#kapat{background:#0e0e1080;color:#fff}
+section.x article{inset:0}
+.alt{position:absolute;left:7cqw;right:7cqw;bottom:max(30px,4.6cqh)}.yuk{position:absolute;left:7cqw;right:7cqw;top:max(26px,4.2cqh)}.yuk h2{padding-right:52px}
+.tam{position:absolute;left:50%;top:50%;width:max(100cqw,46.154cqh);height:max(100cqh,216.67cqw);transform:translate(-50%,-50%)}
+/* kapak: harfler yere boyanmış, hayvan üstünden yürüyor */
+.boya{mix-blend-mode:multiply}h1{position:absolute;inset:0;margin:0;font-size:0}h1 svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}h1 text{font-family:"Protest Strike",sans-serif;fill:#f0132c;stroke:none}
+.tam>img{position:absolute;left:0;top:42.735%;width:100%;height:18.803%}
+.gor h1 g{animation:vur .5s cubic-bezier(.2,1.2,.4,1) both;transform-origin:50% 20%}.gor h1 g+g{animation-delay:.22s;transform-origin:50% 42%}@keyframes vur{from{opacity:0;transform:scale(1.28)}}
+/* boy çizgisi */
+.boycizgi{line-height:1;margin-bottom:4px}.boycizgi .var{display:block;font-size:min(29cqw,14cqh);line-height:.86;color:#ff3347}
+/* Stoffel */
+.lis{list-style:none;margin:0 0 14px;padding:0}.lis li{position:relative;display:grid;grid-template-columns:36cqw 1fr;gap:4cqw;align-items:center;font-size:min(16px,1.94cqh);line-height:1.3;padding:min(4px,.5cqh) 0}.lis b{position:relative;font-size:min(10.6cqw,5cqh);line-height:1.02;color:#f1f2ef;justify-self:start}
+.lis svg{position:absolute;left:-5%;top:-4%;width:110%;height:108%;overflow:visible}.lis path{fill:none;stroke:#f0233a;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke;clip-path:inset(-20% 104% -20% -4%)}
+.gor .lis path{animation:ciz .32s forwards ease-in}.gor .lis li>span{animation:gel .5s both}.gor .lis li:nth-child(1)>*{--s:.7s}.gor .lis li:nth-child(2)>*{--s:1.35s}.gor .lis li:nth-child(3)>*{--s:2s}.gor .lis li:nth-child(4)>*{--s:2.65s}.gor .lis li:nth-child(5)>*{--s:3.3s}.gor .lis path{animation-delay:var(--s)}.gor .lis path+path{animation-delay:calc(var(--s) + .06s)}.gor .lis path+path+path{animation-delay:calc(var(--s) + .12s)}.gor .lis li>span{animation-delay:calc(var(--s) + .15s)}@keyframes ciz{to{clip-path:inset(-20% -4% -20% -4%)}}@keyframes gel{from{opacity:0;transform:translateX(14px)}}
+/* oyun: gevşek deri */
+.derili{background:#1c1816 url(deri.webp) center/cover no-repeat}
+#isir{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;opacity:0;transform-origin:50% 38%}.isirdi #isir{opacity:1;animation:atil .62s cubic-bezier(.1,.9,.2,1) both}@keyframes atil{0%{transform:scale(2.7) rotate(-9deg)}38%{transform:scale(1.02) rotate(3deg)}52%{transform:translate(-2.4%,1%) scale(1.10) rotate(-2deg)}66%{transform:translate(2%,-1%) scale(1.06) rotate(1.4deg)}82%{transform:translate(-1%,0) scale(1.03)}100%{transform:none}}
+.derili::before{z-index:1}.derili article{z-index:4}
+.once,.sonuc{background:linear-gradient(#0e0e1000,#0e0e10f2 40%);padding-top:110px}
+.ust{left:7cqw;right:78px;text-shadow:0 1px 14px #000}.ust p{font-size:min(27px,3.2cqh);line-height:1.12;font-family:"Protest Strike",sans-serif}
+.sonuc h2{font-size:min(17cqw,8.2cqh);color:#ff3347}
+.sonuc .ikili{margin-top:14px}.sonuc .ikili button{margin:0}
+@media(prefers-reduced-motion:reduce){.gor h1 g,.gor .lis path,.gor .lis li>span,.isirdi #isir{animation-duration:1ms!important;animation-delay:0s!important}}
+/* kısa ekran (Claude uygulamasında kart alanı 393x739) */
+@container (min-aspect-ratio:49/100){.tam.boya{transform:translate(-50%,-50%) scaleY(.88);transform-origin:50% 51.8%}}

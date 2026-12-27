@@ -1,0 +1,58 @@
+'use strict';
+const $=(s,e=document)=>e.querySelector(s),FOT=[["Mona Lisa tablosu ve çerçevesi (Leonardo da Vinci), kapak ve yakın çekimler", "Josh Hallett, CC BY-SA 2.0, Wikimedia Commons"], ["Hırsızın 1909 tarihli polis fotoğrafı", "Yazarı bilinmiyor, Kamu malı, Wikimedia Commons"], ["Tablo Floransa’da, 1913", "Yazarı bilinmiyor, Kamu malı, Wikimedia Commons"], ["Camın arkasındaki tablo", "Dirk Vorderstraße, CC BY 2.0, Wikimedia Commons"], ["Louvre’da kalabalık", "Hooman R., Unsplash"]],OY=2,NOT='Tablo ve çerçeve, müzede çekilmiş bir ziyaretçi fotoğrafından alındı. Camın pusu temizlendi, bazı sayfalarda tablonun arka planı silindi, bir sayfada çerçevenin içi boşaltıldı. Bazı fotoğraflar ekrana göre kırpıldı ve uzatıldı.';
+const OK0='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
+const S=[
+['fistik','<h1>Mona<br>Lisa</h1><img class="tab" src="monalisa/tablo.webp" alt="Mona Lisa, altın renkli çerçevesinde"><div class="alt"><b>Mona Lisa, 1911’de çalınıp iki yıl kayıp kalınca bütün dünyada ünlü oldu.</b><button id="kaydir" data-git="1">'+OK0+'Yukarı kaydır</button></div>','x','none'],
+['sarap','<h2>Bu kadın kim?</h2><p>Floransa’da yaşayan Lisa Gherardini. Kocası Francesco del Giocondo ipek tüccarıydı.</p><p>“Mona” o dönemde “hanım” demekti. Yani adı kısaca Lisa Hanım.</p><p>Leonardo tabloya 1503 dolaylarında başladı, yıllarca yanında taşıdı. Siparişi hiç teslim etmedi.</p><img class="lis" src="monalisa/lisa.webp" alt="Mona Lisa, arka planı silinmiş">','x','none'],
+[],
+['gulus','<h2>Gülümsemesi neden kaybolur?</h2><p>Gözlerine bak, gülümsüyor gibi durur. Şimdi doğrudan dudaklarına bak, gülümseme azalır.</p><p>Leonardo dudak kenarlarını çizgiyle değil, incecik gölgelerle yaptı. Gözümüz yumuşak gölgeleri tam baktığı yerde değil, kenarda daha iyi seçer.</p>','a','linear-gradient(#1f081400 40%,#1f0814c8 58%,#1f0814 82%)'],
+['su','<h2>Gözleri seni takip ediyor mu?</h2><img class="bant" src="monalisa/goz.webp" alt="Mona Lisa’nın gözleri"><p>Karşıya bakan her resim böyledir. Sen yürürsün, resim düz olduğu için bakışı değişmez.</p><p>2019’da Almanya’da araştırmacılar bakışını ölçtü. Mona Lisa’nın tam sana değil, senin biraz sağına, kulağının yanına baktığını buldular.</p>','x','none'],
+['koyu','<img class="cer" src="monalisa/cerceve.webp" alt="Boş çerçeve"><div class="icy"><h2>Çerçeve boş kaldı</h2><p>21 Ağustos 1911 sabahı bir adam işçi önlüğüyle Louvre’a girdi. Tabloyu duvardan aldı, çerçevesini merdivende bırakıp çıktı.</p><p>Müze bunu ancak ertesi gün fark etti ve bir hafta kapandı. Açılınca insanlar boş duvarı görmek için sıraya girdi.</p><p>Ressam Picasso bile sorguya çekildi.</p></div>','x','none'],
+['fistik','<h2>Hırsız müzede çalışmıştı</h2><img class="pol" src="monalisa/polis.webp" alt="Vincenzo Peruggia, yandan ve önden polis fotoğrafı"><p>Vincenzo Peruggia, tablonun koruyucu camını yapan ustalardan biriydi. Tabloyu iki yıldan uzun süre Paris’teki odasında sakladı.</p><p>Tabloyu ülkesi İtalya’ya geri götürmek istediğini söyledi. Ama karşılığında para da bekliyordu.</p><p>Bu fotoğraf hırsızlıktan iki yıl önce, başka bir suçtan çekildi.</p>','x','none'],
+['donus','<h2>Floransa’da yakalandı</h2><p>1913’te tabloyu Floransa’da bir sanat tüccarına satmak isteyince yakalandı. Fotoğrafta uzmanlar bulunan tabloyu inceliyor.</p><p>Peruggia yaklaşık yedi ay hapis yattı. Mona Lisa önce İtalya’da sergilendi, 1914’ün başında Paris’e döndü.</p>','a','linear-gradient(#17171700 44%,#171717c8 60%,#171717 80%)'],
+['cam','<h2>Taş attılar, pasta sürdüler</h2><p>1956’da bir ziyaretçi taş attı, cam kırıldı ve dirseğindeki boya biraz döküldü. Sonra önüne kurşun geçirmez cam kondu.</p><p>2009’da fincan, 2022’de pasta, 2024’te çorba atıldı. Üçü de cama çarptı, tabloya bir şey olmadı.</p><p>Camın içinde sıcaklık ve nem hep aynı tutulur. Çünkü tablo beze değil, kavak tahtasına yapıldı.</p>','a','linear-gradient(#2a190800 36%,#2a1908d0 54%,#2a1908 74%)'],
+['kalabalik','<h2>Sandığından çok küçük</h2><p>Eni 53, boyu 77 santim. Açılmış bir gazeteden biraz küçük.</p><p>Louvre’a yılda 9 milyona yakın insan geliyor, çoğu önce onu görmek istiyor. Kalabalıkta önünde ortalama bir dakikadan az kalıyorlar.</p><p>Müze onu kendine ait bir odaya taşımayı planlıyor.</p><div class="ikili"><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','linear-gradient(#14121600 40%,#141216d0 56%,#141216 74%)']];
+/* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
+const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
+S.forEach(([f,h,yer,g],i)=>{const z=document.createElement('section'),m=i===OY?document.createElement('canvas'):new Image;if(i===OY)m.id='oyun';else m.alt='';z.className=yer;z.style.zIndex=20-i;if(g)z.style.setProperty('--g',g);z.append(m);
+  const t=document.createElement('article');t.innerHTML=i===OY?$('#oyunyazi').innerHTML:h;z.append(t);sah.append(z);L.push({z,m,f,t});yol.append(document.createElement('i'))});
+/* yazı katmanındaki resimler kart açılırken yüklenip çözülür; sayfaya yaklaşınca yeniden çözülür ki hızlı geçişte boş kalmasın */
+const ONC=[];sah.querySelectorAll('article img').forEach(x=>{x.decoding='sync';x.fetchPriority='high';const q=new Image;q.fetchPriority='high';q.src=x.src;ONC.push(q);q.decode().catch(()=>{})});
+const coz=s=>{for(const i of[s,s+1,s+2,s-1])if(L[i])L[i].t.querySelectorAll('img').forEach(x=>x.decode&&x.decode().catch(()=>{}))};
+const gec=document.createElement('canvas'),kx=gec.getContext('2d');gec.id='gec';sah.append(gec);
+const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,behavior:yumusak?'smooth':'instant'})}};
+const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
+function ciz(){
+  const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
+  const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s);coz(s)}
+}
+addEventListener('resize',()=>{KB.p=-1});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(b)KB.git(+b.dataset.git,Math.abs(+b.dataset.git-KB.p)<1.5)});
+$('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Fotoğraflar</h2><p>${NOT}</p><ul></ul>`;FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
+$('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
+const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
+/* geçiş: altın çerçeve aşağıdan gelir, içinde yeni sayfa asılıdır; tabloya doğru yürür gibi büyür */
+const CR=new Image;CR.src='monalisa/cerceve.webp';const IC=[.158,.122,.8395,.8805];/* çerçevenin açıklığı */
+const olc2=(e,W,H)=>{const a=yum(sin(0,1,e/.42)),b=sin(0,1,(e-.36)/.64),s=.5+.56*b*b*(3-2*b),cy=H*(1.05*(1-a)+.5);return{s,x:W/2,y:cy,w:W*s,h:H*s}};
+function kes(z,yeni,e,n,W,H){if(!yeni){z.style.setProperty('--k',.42*Math.min(1,e*2));return}z.style.setProperty('--k',0);if(e<.01){z.style.clipPath='inset(100% 0 0 0)';return}if(e>.985)return;const o=olc2(e,W,H);z.style.transformOrigin="50% 50%";z.style.transform=`translate(${o.x-W/2}px,${o.y-H/2}px) scale(${o.s})`}
+function ust(c,e,n,W,H){if(e<.01||e>.985||!CR.naturalWidth)return;const o=olc2(e,W,H),q=CR.naturalWidth,r=CR.naturalHeight,yh=o.h/(IC[3]-IC[1])*.995,ky=o.y-o.h/2-yh*IC[1]+1,m=yh/r,sl=q*.24,sg=q*.24,ic=q-sl-sg;
+/* sol ve sağ köşeler bozulmaz, orta kısım ekrana göre daralır */const sol=o.x-o.w/2-q*IC[0]*m+2,sag=o.x+o.w/2+q*(1-IC[2])*m-2,g1=sl*m,g2=sg*m;
+c.save();c.shadowColor='#0008';c.shadowBlur=26*o.s;c.shadowOffsetY=14*o.s;c.drawImage(CR,0,0,sl,r,sol,ky,g1,yh);c.drawImage(CR,q-sg,0,sg,r,sag-g2,ky,g2,yh);c.shadowColor='#0000';c.drawImage(CR,sl,0,ic,r,sol+g1-.6,ky,sag-g2-sol-g1+1.2,yh);c.restore()}
+/* oyun: kaşları parmakla çiz */
+const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',iz:[],kir:1},YZ=new Image;YZ.src='monalisa/yuz.webp';YZ.onload=()=>U.kir=1;let W=0,H=0,gd=1;
+function mod(m){U.mod=K.dataset.mod=m;const o=m==='oyna';yol.style.overflowY=o?'hidden':'';yol.style.touchAction=o?'none':'';U.kir=1}
+const say=()=>{$('.bit',K).disabled=!U.iz.some(z=>z.length>4)};
+KB.gec=()=>{if(U.mod==='oyna'){mod('bitti');return true}};
+K.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.matches('.basla,.tekrar')){e.stopPropagation();U.iz=[];say();KB.git(OY);mod('oyna')}else if(b.matches('.sil')){U.iz=[];say();U.kir=1}else if(b.matches('.bit'))mod('bitti')});
+let ciziyor=null;const kk=$('#k'),yr=e=>{const b=O.getBoundingClientRect();return[(e.clientX-b.left)/b.width*W,(e.clientY-b.top)/b.height*H]};
+kk.addEventListener('pointerdown',e=>{if(U.mod==='oyna'&&!e.target.closest('button')){ciziyor=[yr(e)];U.iz.push(ciziyor)}});
+kk.addEventListener('pointermove',e=>{if(!ciziyor)return;const p=yr(e),q=ciziyor[ciziyor.length-1];if(Math.hypot(p[0]-q[0],p[1]-q[1])>2.5){ciziyor.push(p);say();U.kir=1}});
+for(const a of['pointerup','pointercancel'])addEventListener(a,()=>{ciziyor=null});
+function kas(c,z){/* kıl kıl çizilir, uçlara doğru incelir */const N=z.length;c.lineCap='round';for(let i=1;i<N;i++){const[a,b]=z[i-1],[x,y]=z[i],t=Math.atan2(y-b,x-a),u=Math.hypot(x-a,y-b),g=Math.sin(Math.PI*sin(.12,.96,(i+1)/(N+1)));for(let j=0;j<Math.ceil(u*1.5);j++){const v=j/Math.ceil(u*1.5),r=i*31+j*7,q=(rast(r)-.5)*H*.0105*g,px=a+(x-a)*v-Math.sin(t)*q,py=b+(y-b)*v+Math.cos(t)*q,l=H*(.006+.006*rast(r+3)),w=t+(rast(r+5)-.5)*.7-.25*Math.sign(Math.cos(t));c.globalAlpha=.32+.4*rast(r+8);c.strokeStyle=i%2?'#2b1a10':'#4a2f1c';c.lineWidth=.8+rast(r+2)*.8;c.beginPath();c.moveTo(px,py);c.lineTo(px+Math.cos(w)*l,py+Math.sin(w)*l);c.stroke()}}c.globalAlpha=1}
+function oyunCiz(){if(!U.kir||!YZ.naturalWidth)return;U.kir=0;const c=ox;c.setTransform(gd,0,0,gd,0,0);const o=Math.max(W/YZ.naturalWidth,H/YZ.naturalHeight),g=YZ.naturalWidth*o,h=YZ.naturalHeight*o;c.drawImage(YZ,(W-g)/2,0,g,h);U.iz.forEach(z=>kas(c,z));const l=c.createLinearGradient(0,H*.42,0,H);l.addColorStop(0,'#1f081400');l.addColorStop(.42,'#1f0814cc');l.addColorStop(.75,'#1f0814');c.fillStyle=l;c.fillRect(0,H*.42,W,H*.58)}
+function olc(){gd=Math.min(2,devicePixelRatio||1);const w=yol.clientWidth,h=yol.clientHeight;if(W)U.iz.forEach(z=>z.forEach(p=>{p[0]*=w/W;p[1]*=h/H}));W=w;H=h;O.width=W*gd;O.height=H*gd;U.kir=1}
+mod('bekle');olc();addEventListener('resize',olc);
+hazir=s=>{if(U.mod==='oyna'&&s!==OY)mod('bekle');const a=[0,4,6].includes(s);$('#kapat').style.color=a?'#4f0d33':'';$('#kapat').style.filter=a?'none':''};
+(function don(){ciz();if(!document.hidden&&Math.abs(KB.p-OY)<1)oyunCiz();requestAnimationFrame(don)})();yol.focus({preventScroll:true});

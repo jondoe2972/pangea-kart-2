@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Rosetta Taşı</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Work+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="rosetta/kart.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Egyptian+Hieroglyphs&text=%F0%93%84%BF%F0%93%83%80%F0%93%8D%BF%F0%93%82%A7%F0%93%87%8B%F0%93%86%91%F0%93%8E%BC%F0%93%89%94%F0%93%86%93%F0%93%8E%A1%F0%93%83%AD%F0%93%85%93%F0%93%88%96%F0%93%8D%AF%F0%93%8A%AA%F0%93%82%8B%F0%93%8B%B4%F0%93%88%99%F0%93%8F%8F%F0%93%85%B1%F0%93%87%8C%F0%93%8A%83%F0%93%88%8E%F0%93%90%9D" rel="stylesheet">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Rosetta Taşı"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Işığı gezdir, işarete dokun"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Adını taşa kaz</h2><p>Arkadaki ad Rosetta Taşı’ndaki gibi: Ptolemaios. Sıra seninkinde.</p><form><input id="ad" maxlength="10" placeholder="Adını yaz" autocomplete="off" autocapitalize="words" spellcheck="false" aria-label="Adın"><button class="dug basla">Kaz</button></form></div>
+  <div class="ust"><b class="var"></b><p></p><div id="dug"><button class="paylas">Paylaş</button><button class="baska">Başka ad</button><button data-git="6">Devam</button></div></div>
+  <div class="sonuc"></div>
+</template>
+<script src="rosetta/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

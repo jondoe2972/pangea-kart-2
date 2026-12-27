@@ -1,0 +1,76 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#0d0918;overflow:hidden;overscroll-behavior:none}
+body{font:500 17.5px/1.42 "Mulish",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;background:#0d0918}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+#gec{position:absolute;inset:0;width:100%;height:100%;z-index:50}
+h1,h2{line-height:1}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(11cqw,6cqh);letter-spacing:-.035em;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:700 23px/1 "Cormorant Upright",serif;color:#a4f5ff}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#120a24}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=oyna] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:90px 7cqw max(30px,4.6cqh);background:linear-gradient(#0d091800,#0d0918f0 40%)}.sonuc{animation:gel .6s both}@keyframes gel{from{opacity:0;transform:translateY(20px)}}.dug{margin-top:16px}
+.ust{position:absolute;left:7cqw;top:max(20px,3.4cqh);text-shadow:0 1px 10px #04101a}.var{font:700 min(19cqw,9.6cqh)/.8 "Cormorant Upright",serif;font-variant-numeric:tabular-nums}.ust span{font-weight:600;margin-left:8px;font-size:19px}
+#el{position:absolute;inset:80px 0 0;z-index:3;touch-action:none;cursor:pointer}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#0d0918f7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i,.sonuc{animation:none}}
+/* Marie Curie */
+#k{color:#efeaff}
+section::after{background:#06040d}
+.acik{color:#1d1236}
+h1,h2,.var{font-family:"Cormorant Upright",serif;font-weight:700}
+h2{font-size:min(12.6cqw,6.2cqh);line-height:.92;letter-spacing:-.022em;margin-bottom:12px;text-wrap:balance}
+article p+p{margin-top:9px}article p{font-size:min(17.5px,2.14cqh);line-height:1.42}
+b{font-weight:800;color:#a4f5ff}.acik b{color:#4b22b4}
+#kaydir{font-weight:800;font-size:17.5px}
+dl{gap:min(13px,1.5cqh)}dt{font-size:min(23px,2.8cqh)}dd{font-size:min(16.5px,2.02cqh);line-height:1.37;margin-top:2px}
+.ikili button,.dug{background:#a4f5ff;color:#120a24;font-weight:800}.ikili button+button{background:#efeaff24;color:#efeaff}
+#kapat{filter:none;background:#ffffffa8;border-radius:50%;color:#1d1236}#k.ak>#kapat{background:#0d091873;color:#fff}
+section.x article{inset:0}
+.alt{position:absolute;left:7cqw;right:7cqw;bottom:max(30px,4.6cqh)}.ustte{position:absolute;left:7cqw;right:7cqw;top:max(34px,5cqh)}.ustte h2{padding-right:52px}
+/* fotoğrafla birebir oturan katman */
+.tam{position:absolute;left:50%;top:50%;width:max(100cqw,46.154cqh);height:max(100cqh,216.67cqw);transform:translate(-50%,-50%)}.tam svg{position:absolute;inset:0;width:100%;height:100%;stroke-width:0}
+/* kapak */
+h1{font-size:min(29cqw,14.2cqh);line-height:.74;letter-spacing:-.035em;margin:0 0 min(26px,3.1cqh) -.03em;color:#f3fdff}h1 span{display:block}h1 span+span{padding-left:.52em}
+.gor h1 span{animation:isi 2.8s .5s cubic-bezier(.3,.1,.3,1) both}.gor h1 span+span{animation-delay:1s}@keyframes isi{0%{color:#f3fdff;text-shadow:none}38%{color:#8ef7ff;text-shadow:0 0 .34em #35dcff}100%{color:#e4fcff;text-shadow:0 0 .22em #35dcff70}}
+#iz0{position:absolute;inset:0;width:100%;height:100%}
+/* film banyosu */
+.banyo>img{filter:brightness(0)}.banyo.gor>img{animation:banyo 5.5s .5s cubic-bezier(.35,0,.3,1) both}@keyframes banyo{0%{filter:brightness(0) blur(7px)}55%{filter:brightness(.55) blur(2px)}100%{filter:none}}
+/* damlayan çatı */
+.dam{position:absolute;left:0;right:0;top:0;height:46%;overflow:hidden;pointer-events:none}.dam i{position:absolute;top:-9%;width:1.5px;height:7%;background:linear-gradient(#cfe9ff00,#dff3ffd9);animation:dam 1.25s cubic-bezier(.55,0,.9,.6) infinite;animation-play-state:paused}.on .dam i{animation-play-state:running}@keyframes dam{0%{transform:translateY(0);opacity:0}8%{opacity:1}62%,100%{transform:translateY(46cqh);opacity:.9}63%,100%{opacity:0}}
+/* gece laboratuvarı: gün söner, kaplar parlar, kamera ağır ağır döner */
+#oda{position:absolute;left:0;top:0;height:58cqh;width:calc(58cqh*1.5443);animation:gez 26s 1s ease-in-out infinite alternate;animation-play-state:paused;-webkit-mask-image:linear-gradient(#000 80%,#0000);mask-image:linear-gradient(#000 80%,#0000)}.on #oda{animation-play-state:running}@keyframes gez{from{transform:none}to{transform:translateX(calc(100cqw - 100%))}}
+#oda img{position:absolute;inset:0;width:100%;height:100%;display:block}#oda .i{opacity:0}
+.gor #oda .g{animation:sonsun 3.2s 1.3s ease-in-out both}@keyframes sonsun{to{opacity:0}}.gor #oda .i{animation:yansin 4.6s 3s ease-in-out both}@keyframes yansin{0%{opacity:0}100%{opacity:1}}
+.nefes{animation:nefes 5s 8s ease-in-out infinite}@keyframes nefes{50%{opacity:.80}}
+/* mektupta ışıyan iki satır */
+.carp{mix-blend-mode:multiply}
+.cizgi path{fill:none;stroke:#7df0ff;stroke-width:62;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}.gor .cizgi path{animation:isaret 1.3s 1.2s cubic-bezier(.5,0,.3,1) forwards}.gor .cizgi path+path{animation-delay:2.4s}@keyframes isaret{to{stroke-dashoffset:0}}
+/* kaldığı yerden */
+.gor .devam{animation:devam 1.4s 2s both}@keyframes devam{from{opacity:0;color:#8ef7ff}}
+/* odadaki tek kadın */
+.odak{position:absolute;inset:0;height:43%;opacity:0;background:radial-gradient(circle at 24.6% 70%,#0b071600 0 15.5cqw,#0b071699 31cqw,#0b0716a8);-webkit-mask-image:linear-gradient(#000 92%,#0000);mask-image:linear-gradient(#000 92%,#0000)}.gor .odak{animation:odak 2.6s 1.5s ease-in-out both}@keyframes odak{to{opacity:1}}
+/* oyun */
+.oda2{background:#0d0918 url(ofis.webp) center/cover no-repeat}
+.once,.sonuc{background:linear-gradient(#0d091800,#0d0918f0 38%);padding-top:110px}
+.ust{left:7cqw;right:78px;text-shadow:0 1px 12px #06040d}.ust p{font-size:min(19px,2.3cqh);font-weight:700;line-height:1.32}.ust #tik{font:700 min(19cqw,9.6cqh)/.8 "Cormorant Upright",serif;font-variant-numeric:lining-nums tabular-nums;color:#c9faff;margin:0}.ust .var+small{font-size:16px;font-weight:700;margin-left:7px}#ipucu{margin-top:9px;min-height:2.7em}
+.sonuc .ikili{margin-top:14px}.sonuc .ikili button{margin:0}
+@media(prefers-reduced-motion:reduce){.gor h1 span,.banyo.gor>img,.gor #oda .g,.gor #oda .i,.gor .devam,.gor .odak,.gor .cizgi path{animation-duration:1ms!important;animation-delay:0s!important}#oda,.dam i,.nefes{animation:none!important}}
+/* kısa ekran (Claude uygulamasında kart alanı 393x739) */
+@container (min-aspect-ratio:49/100){section:nth-of-type(9)>img{object-position:50% 100%}}

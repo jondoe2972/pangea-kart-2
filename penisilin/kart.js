@@ -1,0 +1,60 @@
+'use strict';
+const $=(s,e=document)=>e.querySelector(s),FOT=[["Kapak", "Wellcome Collection, CC BY 4.0, Wikimedia Commons"], ["Fleming laboratuvarında", "Ministry of Information Photo Division Photographer, Kamu malı, Wikimedia Commons"], ["Oyun tabağı", "masakazu sasaki, Unsplash"], ["Oyundaki küfler", "sagar (yvsagar2003), CC BY-SA 3.0, Wikimedia Commons"], ["Mikroskop", "Kevin Woblick, Unsplash"], ["Mandalina kabuğunda küf", "Alexander Klepnev, CC BY 4.0, Wikimedia Commons"], ["Kapsüller", "Jiří Suchý, Unsplash"], ["Alexander Fleming", "Yazarı bilinmiyor, CC BY 4.0, Wikimedia Commons"]],OY=2,NOT='Fotoğraflar kırpıldı, kenarları uzatıldı, bazıları koyulaştırıldı. Oyunda gerçek tabak ve küf fotoğrafları birleştirildi.';
+const S=[
+['duz','<h1>Penisilin</h1><div class="tbk"><img src="penisilin/tabak.webp" alt=""></div><div class="alt"><b>Yıkanmamış bir tabaktan çıktı</b><p>Sonra milyonlarca insanın hayatını kurtardı.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x','none'],
+['lab','<h2>Tatilden döndü, tabak küflenmişti</h2><p>Eylül 1928, Londra. Alexander Fleming bakteri yetiştirdiği tabakları tezgâhta bırakıp tatile gitmişti.</p><p>Döndüğünde birinin kenarında küf vardı. Tuhaf olan şuydu: küfün çevresindeki bakteriler yok olmuştu.</p><p>Tabağı çöpe atmadı. Baktı.</p>','a','linear-gradient(#070a0800 34%,#070a08e0 56%,#070a08fa 78%)'],
+['','','a',''],
+['mikro','<h2>Sonra on yıl kimse uğraşmadı</h2><p>Fleming küfün suyundan ilacı ayıramadı, bıraktı. 1939’da Oxford’da bir ekip işi yeniden açtı.</p><p>Savaş vardı, malzeme yoktu. Küfü hastane sürgülerinde büyüttüler.</p><p>1940’ta sekiz fareye öldürücü mikrop verdiler, dördüne penisilin de verdiler. Sabaha karşı yalnız o dördü yaşıyordu.</p>','a','linear-gradient(#070a0800 26%,#070a08d9 48%,#070a08fa 74%)'],
+['yakin','<div class="gun" aria-label="İlaç beş gün yetti"><i style="--n:0">1</i><i style="--n:1">2</i><i style="--n:2">3</i><i style="--n:3">4</i><i style="--n:4">5</i><i class="b" style="--n:6">6</i></div><h2>İlaç beş gün yetti</h2><p>İlk hasta polis Albert Alexander’dı, 1941. Yüzündeki yara iltihaplanmış, bir gözü alınmıştı.</p><p>İlk iğneden bir gün sonra ateşi düştü, yemek istedi. Ama eldeki bütün penisilin bu kadardı. Doktorlar idrarından ilacı geri süzüp yeniden verdi.</p><p>O da bitti. Bir ay sonra öldü. İlaç çalışıyordu, yalnız yetmemişti.</p>','a','linear-gradient(#070a0800 18%,#070a08d9 44%,#070a08fa 66%)'],
+['kuf','<h2>Çözüm pazardaki küflü kavundu</h2><p>Bol ilaç veren bir küf arandı, dünyanın dört yanından toprak toplandı. En iyisi Amerika’da bir pazardan alınan küflü kavunun üstünden çıktı.</p><p>Bir yıl sonra, 1944’teki Normandiya çıkarmasında yaralı askerlere yetecek kadar penisilin vardı.</p><p>Yukarıdaki de bir akrabası, mandalina kabuğunda.</p>','a','linear-gradient(#070a0800 34%,#070a08e0 54%,#070a08fa 74%)'],
+['hap','<h2>Penisilin nasıl öldürür?</h2><dl><div><dt>Bakteriye ne yapar?</dt><dd>Duvarını örmesine izin vermez. Bakteri büyürken patlar.</dd></div><div><dt>Bize neden dokunmaz?</dt><dd>Bizim hücrelerimizin duvarı yok. Yine de bazı insanlarda alerji yapar.</dd></div><div><dt>Gribe iyi gelir mi?</dt><dd>Gelmez. Grip virüstür, onda da patlatacak duvar yok.</dd></div><div><dt>Hep işe yarar mı?</dt><dd>Hayır. Fleming 1945’te uyardı: az ve gereksiz kullanılırsa bakteri alışır. Alıştı da.</dd></div></dl>','a','linear-gradient(#070a0800 20%,#070a08d9 42%,#070a08fa 64%)'],
+['son','<h2>Nobel üç kişiye gitti</h2><p>1945’te ödülü Fleming, Florey ve Chain paylaştı.</p><p>Sürgüleri düşünen, ilacı küften ayırmanın yolunu bulan Norman Heatley listede yoktu. Oxford ona 1990’da onursal tıp doktorluğu verdi. 800 yılda doktor olmayan birine ilk kez.</p><div class="ikili"><button data-git="2">Küfü damlat</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','linear-gradient(#070a0800 34%,#070a08e0 56%,#070a08fa 78%)']];
+/* geçiş: yeni sayfa cam bir tabağın içinde alttan gelir, tabak büyüyüp ekranı kaplar */
+const ara=(a,b,x)=>sin(0,1,(x-a)/(b-a));
+const tb=(e,W,H)=>{const a=ara(0,.55,e),b=ara(.35,1,e),y=1-(1-a)**2.4;return[W/2,H*1.3-y*H*.8,W*.36+b*b*(Math.hypot(W/2,H/2)*1.12-W*.36)]};
+function kes(z,yeni,e,n,W,H){if(!yeni){z.style.setProperty('--k',e*.55);return}const[x,y,r]=tb(e,W,H);z.style.clipPath=`circle(${r.toFixed(1)}px at ${x.toFixed(1)}px ${y.toFixed(1)}px)`;z.style.setProperty('--k',0)}
+function ust(c,e,n,W,H){const[x,y,r]=tb(e,W,H),g=Math.min(1,(1-e)*5),d=9+r*.035;const s=c.createRadialGradient(x,y,r-d*.4,x,y,r+d);s.addColorStop(0,`rgba(255,255,255,0)`);s.addColorStop(.25,`rgba(235,245,238,${.62*g})`);s.addColorStop(.45,`rgba(150,170,160,${.34*g})`);s.addColorStop(.8,`rgba(230,240,235,${.5*g})`);s.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=s;c.beginPath();c.arc(x,y,r+d,0,Math.PI*2);c.moveTo(x+r-d*.4,y);c.arc(x,y,r-d*.4,0,Math.PI*2,true);c.fill();c.lineCap='round';c.lineWidth=d*.34;c.strokeStyle=`rgba(255,255,255,${.95*g})`;for(const[a,b]of[[-2.5,-1.9],[-1.8,-1.72],[.5,.95]]){c.beginPath();c.arc(x,y,r+d*.35,a+e*.9,b+e*.9);c.stroke()}}
+/* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
+const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
+S.forEach(([f,h,yer,g],i)=>{const z=document.createElement('section'),m=i===OY?document.createElement('canvas'):new Image;if(i===OY)m.id='oyun';else m.alt='';z.className=yer;z.style.zIndex=20-i;if(g)z.style.setProperty('--g',g);z.append(m);
+  const t=document.createElement('article');t.innerHTML=i===OY?$('#oyunyazi').innerHTML:h;z.append(t);sah.append(z);L.push({z,m,f,t});yol.append(document.createElement('i'))});
+const gec=document.createElement('canvas'),kx=gec.getContext('2d');gec.id='gec';sah.append(gec);
+const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,behavior:yumusak?'smooth':'instant'})}};
+const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
+function ciz(){
+  const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
+  const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
+}
+addEventListener('resize',()=>{KB.p=-1});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(b)KB.git(+b.dataset.git,Math.abs(+b.dataset.git-KB.p)<1.5)});
+$('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Fotoğraflar</h2><p>${NOT}</p><ul></ul>`;FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
+$('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
+const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
+/* ---- dört damla küf: gerçek bakteri tabağında temizlenen halkalar ---- */
+const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',D:[],bit:0,y:0,t:0};let W=0,H=0,gd=1,cx,cy,R,NK=null,TOP=1;
+const res=n=>{const i=new Image;i.src=KLS+'/'+n+'.webp';return i},KR=res('kirli'),TM=res('temiz'),KF=[1,2,3].map(i=>res('kuf'+i));
+const M=document.createElement('canvas'),mx=M.getContext('2d');const HAL=.41;
+/* bakterilerin yerleri: tabak fotoğrafındaki parlak noktalar */
+KR.onload=()=>{const c=document.createElement('canvas');c.width=c.height=135;const x=c.getContext('2d');x.drawImage(KR,0,0,135,135);const a=x.getImageData(0,0,135,135).data;NK=[];TOP=0;for(let j=0;j<135;j++)for(let i=0;i<135;i++){const u=(i-67)/67,v=(j-67)/67;if(u*u+v*v>.78)continue;const l=a[(j*135+i)*4+1]-46;if(l>0){NK.push([u,v,l]);TOP+=l}}};
+const oran=()=>{if(!NK)return 0;let s=0;for(const[u,v,l]of NK)if(U.D.some(d=>(d.u-u)**2+(d.v-v)**2<HAL*HAL*.9))s+=l;return s/TOP};
+function mod(m){U.mod=K.dataset.mod=m;const o=m==='oyna';yol.style.overflowY=o?'hidden':'';yol.style.touchAction=o?'none':''}
+function basla(){Object.assign(U,{D:[],bit:0,kor:performance.now()+250});$('#kal').textContent=4;KB.git(OY);mod('oyna')}
+function bitir(){if(U.mod==='bitti')return;const y=U.D.length<4;mod('bitti');const p=Math.round(oran()*100),s=$('.sonuc',K);U.y=p;$('h2',s).textContent=y?'Bir damla bile yeter':p>=80?'Tabak neredeyse temiz':p>=60?`Yüzde ${p} temiz`:`Yüzde ${p}, kalabalığı kaçırdın`;$('p',s).textContent=(!y&&p>=80?`Bakterilerin yüzde ${p}’i gitti. `:'')+'Fleming’in gördüğü halka buydu. Küf, rakibi olan bakterileri öldüren bir sıvı salar. Penisilin işte o sıvı.'}
+KB.gec=()=>{if(U.mod==='oyna'){bitir();return true}};
+K.addEventListener('click',e=>{if(e.target.closest('.basla'))basla()});
+document.addEventListener('pointerdown',e=>{if(U.mod!=='oyna'||e.target.closest('button')||U.D.length>3||performance.now()<U.kor)return;const r=O.getBoundingClientRect(),u=(e.clientX-r.left-cx)/R,v=(e.clientY-r.top-cy)/R;if(u*u+v*v>.82)return;U.D.push({u,v,t:0,a:Math.random()*6.3,k:U.D.length%3});$('#kal').textContent=4-U.D.length;if(navigator.vibrate)navigator.vibrate(12)});
+const yum2=x=>1-(1-Math.min(1,Math.max(0,x)))**3;
+function oyunCiz(d){cy+=(H*(U.mod==='oyna'?.5:.385)-cy)*Math.min(1,d*6);const c=ox;c.setTransform(gd,0,0,gd,0,0);c.fillStyle='#070a08';c.fillRect(0,0,W,H);if(!KR.naturalWidth||!TM.naturalWidth)return;const s=R*2*1080/1066;
+c.save();c.beginPath();c.arc(cx,cy,R*.995,0,7);c.clip();c.drawImage(TM,cx-s/2,cy-s/2,s,s);mx.setTransform(1,0,0,1,0,0);mx.globalCompositeOperation='source-over';mx.clearRect(0,0,M.width,M.height);mx.drawImage(KR,0,0,M.width,M.height);mx.globalCompositeOperation='destination-out';const m=M.width/s;
+for(const q of U.D){q.t+=d;const z=ara(.5,3.1,q.t),r=yum2(z)*HAL*R*m;if(r<1)continue;const x=M.width/2+q.u*R*m,y=M.height/2+q.v*R*m,g=mx.createRadialGradient(x,y,r*.80,x,y,r);g.addColorStop(0,'#000');g.addColorStop(1,'#0000');mx.fillStyle=g;mx.beginPath();mx.arc(x,y,r,0,7);mx.fill()}
+c.drawImage(M,cx-s/2,cy-s/2,s,s);c.restore();
+for(const q of U.D){const b=ara(0,2.6,q.t),x=cx+q.u*R,y=cy+q.v*R,w=R*(.05+.27*yum2(b)),i=KF[q.k];/* halkanın kenarı */const hr=yum2(ara(.5,3.1,q.t))*HAL*R;c.strokeStyle=`rgba(201,238,124,${.5*(1-ara(2.4,3.4,q.t)*.75)})`;c.lineWidth=1.4;c.save();c.beginPath();c.arc(cx,cy,R*.93,0,7);c.clip();c.beginPath();c.arc(x,y,hr,0,7);c.stroke();c.restore();if(i.naturalWidth){c.save();c.translate(x,y);c.rotate(q.a);c.shadowColor='#000c';c.shadowBlur=9;c.drawImage(i,-w/2,-w/2,w,w*i.naturalHeight/i.naturalWidth);c.restore()}}
+if(U.mod==='oyna'&&!U.D.length){U.t+=d;const a=.5+.5*Math.sin(U.t*4);c.strokeStyle=`rgba(201,238,124,${.35+.5*a})`;c.lineWidth=2;c.beginPath();c.arc(cx,cy,R*(.10+.03*a),0,7);c.stroke()}
+if(U.mod==='oyna'&&U.D.length===4&&U.D[3].t>3.2)bitir()}
+hazir=i=>{if(U.mod==='oyna'&&i!==OY)mod('bekle')};
+function olc(){gd=Math.min(2,devicePixelRatio||1);W=yol.clientWidth;H=yol.clientHeight;O.width=W*gd;O.height=H*gd;R=Math.min(W*.47,H*.235);cx=W/2;cy=H*.385;M.width=M.height=Math.round(R*2*gd)}
+mod('bekle');olc();addEventListener('resize',olc);let once=0;
+(function don(z){const d=Math.min(.05,(z-once)/1000||0);once=z;ciz();if(!document.hidden&&Math.abs(KB.p-OY)<1)oyunCiz(d);requestAnimationFrame(don)})(0);
+yol.focus({preventScroll:true});

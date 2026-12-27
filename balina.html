@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Kambur Balina</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="balina/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Kambur balinayla dalış">
+    <div id="ic">
+      <div id="kapak" aria-hidden="true"><img id="k-tam" src="balina/k-tam.webp" alt=""><div id="k-kat"><img src="balina/k-arka.webp" alt=""><div id="k-kes"><img id="k-bal" src="balina/k-balina.webp" alt=""></div><img id="k-kop" src="balina/k-kopuk.webp" alt=""></div></div>
+      <div id="su" aria-hidden="true"><svg class="dalga" viewBox="0 0 800 26" preserveAspectRatio="none"><path class="d2" d="M0 13Q50 0 100 13T200 13 300 13 400 13 500 13 600 13 700 13 800 13V26H0Z"/></svg><svg class="dalga on" viewBox="0 0 800 26" preserveAspectRatio="none"><path class="d1" d="M0 14Q50 3 100 14T200 14 300 14 400 14 500 14 600 14 700 14 800 14V27H0Z"/><path class="cz" vector-effect="non-scaling-stroke" d="M0 14Q50 3 100 14T200 14 300 14 400 14 500 14 600 14 700 14 800 14"/></svg></div>
+      <div id="isik" aria-hidden="true"><img src="balina/isin.webp" alt=""></div>
+
+      <section id="s0" style="--t:0"><h1>Kambur<br>Balina</h1><div class="serit"><p>Tek bir sıçrayış, bir insanın koştuğu maraton kadar enerji ister.</p><button class="yuvar" data-git="1">Dal<svg viewBox="0 0 24 24"><path d="M12 4v15M5.5 12.5 12 19l6.5-6.5"/></svg></button></div></section>
+
+      <section id="s1" style="--t:130"><img class="gen" id="nefes" src="balina/nefes.webp" alt="Yüzeyin altında süzülen kambur balina"><h2>Nefesini tut</h2><div class="alt orta"><p id="nyaz" aria-live="polite">O 10–15 dakikada bir nefes alır. İsterse 45 dakika dayanır. Sen?</p><button id="tut" aria-label="Basılı tut, nefesini ölç"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="55"/><circle id="halka" cx="60" cy="60" r="55" pathLength="100"/></svg><b id="nsay">Basılı tut</b></button></div></section>
+
+      <section id="s2" style="--t:255"><img class="gen" id="yavru" data-s="balina/yavru.webp" alt="Yüzeyin hemen altında bir balina yavrusu"><h2>Yavrusu fısıldar</h2><div class="alt"><p id="yyaz" aria-live="polite">Yavru, şarkı söyleyen erkekten 40 desibel kısık konuşur: 10.000 kat daha zayıf. Belki katil balinalar duymasın diye.</p><div class="sira"><button class="top kucuk" id="syav">Yavru</button><button class="top" id="serk">Erkek</button></div></div></section>
+
+      <section id="s3" style="--t:385"><h2>Ağını kabarcıktan örer</h2><canvas id="agc"></canvas><button id="tutamak" aria-label="Balinayı balıkların çevresinde döndür"></button><div class="alt"><p id="agyaz">Balinayı tut, balıkların çevresinde bir tur döndür.</p><button class="hap" id="agoto">Kendi dönsün</button></div>
+        <div id="av" hidden><img data-s="balina/av.webp" alt="Ağzı açık yüzeye çıkan kambur balina, çevresinde martılar"><div class="avy"><h2>Ağ<br>kapandı</h2><p>Balıklar kabarcık perdesini duvar sanıp sıkışır. Balinalar dipten, ağızları açık gelir. Bu avı doğuştan bilmezler, birbirlerinden öğrenirler.</p><button class="hap koyu" id="agyine">Bir daha ör</button></div></div></section>
+
+      <section id="s4" style="--t:510"><img class="tam" data-s="balina/sarki-k.webp" alt="Baş aşağı asılı duran dev bir balinanın gölgesi"><div id="gemig" aria-hidden="true"><svg viewBox="0 0 520 140"><path d="M0 70C60 34 130 26 220 26H440Q474 27 476 70 474 113 440 114H220C130 114 60 106 0 70Z" fill="#01203c" opacity=".92"/><path d="M40 70H470" stroke="#0a4470" stroke-width="7" opacity=".8"/><path d="M482 50v40M476 70h28" stroke="#01203c" stroke-width="7" stroke-linecap="round"/></svg><canvas id="kopuk" width="600" height="120"></canvas></div><h2>Bu, onun<br>gerçek sesi</h2><button id="cal" aria-pressed="false" aria-label="Şarkıyı dinle"><svg viewBox="0 0 24 24"><path class="oy" d="M8 5l11 7-11 7z"/><path class="dr" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button><div id="izk"><div id="iz"><img data-s="balina/iz.webp" alt=""></div><i></i><canvas id="gur"></canvas></div><div class="alt"><p id="szaz" aria-live="polite">Hawaii açıkları, 16 Şubat 2019. Yalnız erkekler söyler. Bir şarkı 20 dakikayı bulur, sonra baştan başlar.</p><button class="hap" id="gemi">Üstünden gemi geçir</button></div></section>
+
+      <section id="s5" style="--t:625"><h2>Şarkılar okyanus aşar</h2><div id="kure"><img data-s="balina/kure.webp" alt="Büyük Okyanus’u gösteren yerküre"><canvas id="kurec"></canvas><div id="yerler"></div></div><div class="alt"><p id="kyaz" aria-live="polite">Doğu Avustralya’da bir erkek yeni bir şarkı tutturdu.</p><button class="hap dolu" id="sal">Şarkıyı sal</button></div></section>
+
+      <section id="s6" style="--t:745"><canvas id="yag"></canvas><h2>Yüz dalıştan 88’i<br>burada biter</h2><p class="cizgi80"><b>80 m</b></p><p class="alt80">Yeni Kaledonya açığında bir dişi burada dönmedi. Işık bitti, o inmeye devam etti.</p></section>
+
+      <div id="kule"><p><b>Eyfel Kulesi buraya sığar</b>330 metre. Altında 174 metre daha var.</p></div>
+
+      <section id="s7" style="--t:955"><div id="fsah"><img class="tam" data-s="balina/derin.webp" alt="Karanlıkta bir kambur balina: başı, gözü, kolu"><canvas id="karanlik" width="256" height="256"></canvas><div id="bul"></div><button id="fener" aria-label="Işığı sürükle"></button></div><h2>616 metre</h2><div class="alt"><p id="fyaz" aria-live="polite">Bir kamburun indiği bilinen en derin yer. Işığı sürükle, dört şeyi bul.</p><p id="fcip"></p></div></section>
+
+      <section id="s8" style="--t:1080"><h2>Soy ağacı</h2><div id="sonar"><canvas id="sonarc"></canvas><div id="lomboz"></div></div><p id="soyaz" class="altyaz" aria-live="polite"></p></section>
+
+      <section id="s9" style="--t:1190"><div class="son1"><h2>Nefesi bitiyor</h2><p>Tepede 616 metre su var.</p><button id="firla">Yüzeye<br>fırla</button></div></section>
+    </div>
+  </main>
+  <i id="karart" aria-hidden="true"></i>
+  <canvas id="cv" aria-hidden="true"></canvas>
+
+  <div id="ust" hidden>
+    <div id="yan" tabindex="0" aria-label="Yüzeydeki sayfalar">
+      <article id="u0"><div id="kfoto"></div><h2>Kuyruğu, kimliği</h2><div class="alt"><p id="kkaz" aria-live="polite">Altındaki desen hiçbir balinada aynı değil. Bu hangisi?</p><div id="kkart"></div></div></article>
+      <article id="u1"><img class="tam" data-s="balina/ustten.webp" alt="Tepeden kambur balina, kolları iki yana açık"><div id="boyc" aria-hidden="true"></div><h2>Yanında sen</h2><div class="alt"><p id="byaz" aria-live="polite"></p></div><label class="boyl"><span id="bson">Boyun 170 cm</span><input id="bsur" type="range" min="90" max="210" value="170" aria-label="Boyun kaç santim"></label></article>
+      <article id="u2"><div id="sfoto"></div><h2>Balık mı,<br>memeli mi?</h2><div class="alt"><p id="syaz" aria-live="polite"></p><div class="sira" id="sbut"><button class="hap dolu" data-m="0">Balık</button><button class="hap dolu" data-m="1">Memeli</button></div></div></article>
+      <article id="u3"><img class="tam" data-s="balina/fiskiye.webp" alt="Yüzeyde soluk veren bir balina, fıskiyesi havada"><h2>Merak edilenler</h2><div id="balon"></div></article>
+      <article id="u4"><img class="tam" data-s="balina/son.webp" alt="Antarktika’da dalan kambur balinanın kuyruğu"><h2>13.046 kilometre</h2><div class="alt"><p>Kolombiya’da fotoğraflanan bir erkek, beş yıl sonra Zanzibar açığında ortaya çıktı. Kuyruğundan tanıdılar. Bir kamburun bilinen en uzun yolu bu.</p><div class="sira"><button class="hap dolu" id="yine">Yeniden dal</button><button class="hap" id="kac">Fotoğraflar</button></div></div></article>
+    </div>
+    <button class="ok" id="geri" aria-label="Önceki"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ok" id="ileri" aria-label="Sonraki"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <i id="beyaz" aria-hidden="true"></i>
+
+  <button id="olcer" aria-expanded="false" aria-controls="menu"><b>0</b> m<svg viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6"/></svg></button>
+  <nav id="menu" hidden></nav>
+  <button id="kapat" aria-label="Kartı kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="akr" role="dialog" aria-label="Akraba" hidden></div>
+  <div id="kunye" role="dialog" aria-label="Fotoğraflar" hidden></div>
+</div>
+<script src="balina/kart.js"></script>
+</body>
+</html>

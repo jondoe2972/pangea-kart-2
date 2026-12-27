@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Baykuş</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="baykus/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Baykuş"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label=""></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+<div class="once"><h2>Karanlıkta avlan</h2><p>Kulaklığını tak ya da sesi aç. Fare hışırdayınca sesin geldiği yere dokun. Ses inceyse yukarıda, kalınsa aşağıda.</p><button class="dug" id="karart">Işığı kapat</button></div><div class="ust"><b id="say"></b></div><div class="sonuc"><h2 id="vad"></h2><p id="vac"></p><div class="dibi"><button class="dug baska">Bir daha</button><button class="dug" data-git="5">Devam</button></div></div>
+</template>
+<script src="baykus/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

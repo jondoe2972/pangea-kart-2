@@ -1,0 +1,92 @@
+'use strict';
+/* İstanbul Boğazı */
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="bogaz/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const B=t=>`<b class="by">${t}</b>`;
+const OK=y=>`<svg class="ok" viewBox="0 0 64 20" aria-hidden="true"><path d="${y<0?'M62 10H4M13 2L4 10l9 8':'M2 10h58M51 2l9 8-9 8'}"/></svg>`;
+Kur('bogaz','M9 2.500c3 3-2 6 1 9.500s-2 6 1 9.500M15 2.500c3 3-2 6 1 9.500s-2 6 1 9.500',[
+['kapak','İstanbul Boğazı',{ek:'bel',html:`<img class="f" src="bogaz/kapak.webp" alt="Uzaydan İstanbul Boğazı: Karadeniz’in açık renkli suyu Boğaz’dan geçip Marmara’nın koyu suyuna yayılıyor"><div class="yz"><div class="u"><h1><span>İstanbul</span><span>Boğazı</span></h1></div><div class="a"><p>Üstünden Karadeniz’in suyu güneye, altından Marmara’nın suyu kuzeye akar. Aynı boğazda iki ayrı akıntı vardır.</p></div></div><small class="et">Uzaydan, 2004. Açık renkli su Karadeniz’den geliyor.</small>`}],
+['mantar','Mantarı indir',{ek:'bel',html:`<img id="yedek" class="f" data-src="bogaz/yedek.webp" alt="Suya inen mantarlı ip: üstteki mantarlar güneye, alttakiler kuzeye savruluyor" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Basılı tutunca mantarlı ip Boğaz’ın dibine iner."></canvas>
+<div id="ilk"><h2>Mantarı indir</h2><p>1679’da genç bir araştırmacı ipe mantar bağladı ve Boğaz’ın sırrını buldu. Sen de indir.</p></div>
+<div id="tut" aria-hidden="true"><i></i><b>Basılı tut</b></div>
+<div id="ust" class="ak">${OK(-1)}<b>Güneye</b><p>Karadeniz’in suyu daha az tuzlu ve hafiftir. Üstten akar.</p></div>
+<div id="alt" class="ak">${OK(1)}<b>Kuzeye</b><p>Marmara’nın suyu daha tuzlu ve ağırdır. Dipten akar.</p></div>
+<div id="bit" inert><p>Tuzlu su Karadeniz’e çıkınca da durmaz. Deniz dibindeki yatağında akmaya devam eder.</p><button id="bir">Baştan indir</button></div><small class="et">Canlandırma. Ölçüler gerçek değildir.</small>`}],
+Y('irmak','Denizin dibindeki ırmak','irmak','Karadeniz’in tabanında kıvrılarak akan tuzlu su ırmağının canlandırması','<h2>Denizin dibinde bir ırmak akar</h2><p>Boğaz’ın altından geçen tuzlu su, Karadeniz’e çıkınca dibe çöker. Tabandaki kıvrımlı yatağında akıp gider.</p>',`${B('60 km')}<p>Yatağın uzunluğu yaklaşık bu kadardır. Genişliği 1 kilometreyi, derinliği 35 metreyi bulur.</p><p>Araştırmacılara göre bu akıntı karada olsaydı, dünyanın altıncı büyük ırmağı sayılırdı.</p>`,'Canlandırma. Akan su renklendirildi.'),
+Y('nasil','Nasıl oluştu?','harita','Boğaz’ın uydu görüntüsü, en dar ve en derin yerleri işaretli','<h2>Nasıl oluştu?</h2><p>En yaygın görüşe göre burası eskiden bir ırmak vadisiydi. Son Buzul Çağı bitince deniz yükseldi ve vadiyi doldurdu.</p>',`${B('31 km')}<p>Boğaz, Karadeniz’den Marmara’ya yaklaşık bu kadar uzanır. En dar yeri iki hisarın arasıdır.</p>`,'Uydu görüntüsü, 2024','<div id="yaz"><b class="sg" data-x=".715" data-y=".587"><i></i><span>En dar yer<em>yaklaşık 700 m</em></span></b><b class="so" data-x=".676" data-y=".622"><i></i><span>En derin yer<em>yaklaşık 110 m</em></span></b></div>'),
+Y('kis','Boğaz dondu mu?','kis','Buz tutmuş Tuna Irmağı’nda karaya yakın duran beyaz bir tekne','<h2>Boğaz hiç dondu mu?</h2><p>Şubat 1954’te Boğaz buzla doldu, ama kendi suyu donmamıştı. Buzlar Tuna Irmağı’ndan kopup Karadeniz’i geçmişti.</p>','<p>Vapurlar durdu. Valilik, buzların üstüne çıkmayı yasakladı. Mart başında hava ısındı ve buzlar eridi.</p><p>Aynı şey 1929’da da olmuştu. Eski kayıtlar, 1621’de insanların buzun üstünde yürüdüğünü anlatır.</p>','Buz tutan Tuna, Belgrad, 2012'),
+Y('yunus','Boğaz’da yunus var mı?','yunus','Dalgaların arasından sıçrayan bir afalina','',`<h2>Boğaz’da yunus var mı?</h2><p>Evet, üç türü görülür: afalina, tırtak ve mutur.</p>${B('40 afalina')}<p>Boğaz çevresinde bütün yıl yaşayanların sayısı yaklaşık bu kadardır. Araştırmacılar onları sırt yüzgeçlerindeki izlerden tanır.</p><p>Lüfer ve palamut güzün güneye iner, baharda Karadeniz’e döner. Yunuslar da peşlerinden gelir.</p>`,'Afalina. Fotoğraf başka bir denizde çekildi.'),
+Y('kaza','1979’da ne oldu?','kaza','Gün batımında Haydarpaşa açığından geçen bir yük gemisi','','<h2>1979’da ne oldu?</h2><p>15 Kasım sabahı Romen tankeri Independenta, Haydarpaşa açığında bir Yunan yük gemisiyle çarpıştı.</p>'+B('94.000 ton')+'<p>Tankerde yaklaşık bu kadar ham petrol vardı. Patlama kıyıdaki camları kırdı, yangın yaklaşık bir ay sürdü. 43 denizci hayatını kaybetti.</p>','Haydarpaşa açığı, 2011. Gemi başka bir gemidir.'),
+Y('gemi','Gemiler nasıl geçer?','gemi','Dev bir yolcu gemisinin önünden geçen küçük balıkçı teknesi','<h2>Gemiler nasıl geçer?</h2>',`${B('13 dakikada bir')}<p>2025’te Boğaz’dan 40.172 gemi geçti. Bu, ortalama 13 dakikada bir gemi demektir.</p><p>Yol boyunca 12 keskin dönüş ve güçlü bir akıntı vardır. Yeniköy’de gemiler yaklaşık 80 derece döner. Bu yüzden yarıdan fazlası, Boğaz’ı iyi bilen bir kılavuz kaptan alır.</p>`,'Boğaz, 2006'),
+Y('yaka','İki yaka nasıl bağlandı?','kopru','Pembe gün batımında Rumeli Hisarı’nın kulesi ve arkasında ikinci köprü','<h2>İki yaka nasıl bağlandı?</h2>','<ol id="yl">'+[['1973','İlk köprü açıldı.'],['1988','İkinci köprü açıldı.'],['2013','Marmaray açıldı. Trenler, en derin yeri yaklaşık 60 metre olan bir tüpten geçer.'],['2016','Üçüncü köprü ve arabalar için Avrasya Tüneli açıldı.']].map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')+'</ol><p>Marmaray kazısında, Yenikapı’da 37 batık gemi ve yaklaşık 8.000 yıllık ayak izleri bulundu.</p>','Rumeli Hisarı ve ikinci köprü'),
+Y('soru','Merak edilenler','erguvan','Boğaz kıyılarında da açan pembe-mor erguvan çiçekleri','','<h2>Merak edilenler</h2><div class="kay sss">'+[['Su neden iki yöne akar?','Irmaklar Karadeniz’e bol tatlı su taşır, fazlası üstten Marmara’ya akar. Marmara’nın suyu iki kat tuzlu, yani daha ağırdır. Bu su da dipten Karadeniz’e geçer.'],['İki akıntıyı kim buldu?','Bilinen ilk bilimsel ölçümü 1679-80’de İtalyan Luigi Ferdinando Marsigli yaptı. Balıkçılar alttaki akıntıyı ondan önce de biliyordu.'],['Boğaz neden bazen turkuaz olur?','Karadeniz’de çoğalan mikroskobik canlılar suyun rengini açar. Haziran 2017’de Boğaz bu yüzden turkuaza döndü. Kirlilikle ilgisi yoktu.'],['Boğaz’da yüzülür mü?','Akıntı ve gemiler yüzünden tehlikelidir. Yılda bir gün Boğaz gemilere kapatılır ve yüzücüler Kanlıca’dan Kuruçeşme’ye yarışır.'],['İki yaka ayrı kıtalarda mı?','Evet. Batı yakası Avrupa’da, doğu yakası Asya’dadır.'],['Erguvanlar ne zaman açar?','Çoğu yıl nisan ortasında açar, mayıs başına kadar kalır.']].map(([q,a])=>`<button aria-expanded="false">${q}</button><div><p>${a}</p></div>`).join('')+'</div><button class="i" id="kay">Kaynaklar ve fotoğraflar</button>')
+],{k:['NASA Earth Observatory: Istanbul, Turkey (ISS008-E-21752)','Oceanography dergisi: The Bosporus Strait, okyanus biliminin tarihinde özel bir yer','Pinardi ve ark., 2018, Journal of Physical Oceanography: Marsigli’nin 1679-80 ölçümleri','Southampton ve Leeds üniversiteleri; Live Science: Karadeniz tabanındaki yatak','İTÜ, MTA ve Jeoloji Mühendisleri Odası yayınları: Boğaz’ın oluşumu','İBB Kültür Sanat ve Milliyet arşivi: 1954’teki buzlar','Türk Deniz Araştırmaları Vakfı; Daily Sabah: Boğaz’ın yunusları','NOAA, Cedre, TRT Haber ve Bilkent Üniversitesi: Independenta','Dışişleri Bakanlığı; TRT Haber: gemi sayıları','ITA-AITES: Marmaray tüneli','NPR ve NASA: Haziran 2017’deki turkuaz su','Türkiye Milli Olimpiyat Komitesi: Kıtalararası Yüzme Yarışı'],
+n:'Derinlik, yatağın ölçüleri ve yangının süresi kaynaklarda biraz değişir. “13 dakikada bir” ve “yarıdan fazlası”, 2025 sayılarından hesaplandı. Marsigli’nin ipli deneyinin ayrıntıları ikinci elden anlatımlara dayanır.',
+f:['Kapak: Uluslararası Uzay İstasyonu mürettebatı, 16 Nisan 2004, NASA, kamu malı','Etkileşimdeki Rumeli Hisarı: simononly, Flickr, CC BY 2.0 (yamaçtaki mezarlık çalılarla kapatıldı)','Su altı sahneleri ve deniz tabanı: bu kart için hazırlanan bilgisayar canlandırması','Uydu: değiştirilmiş Copernicus Sentinel verisi, 6 Mayıs 2024','Buz tutan Tuna: Fif’, Flickr, CC BY-SA 2.0','Afalina: The Pug Father, Flickr, CC BY 2.0','Haydarpaşa açığı: abolireildormiveglia, Flickr, CC BY 2.0','Yolcu gemisi ve balıkçı teknesi: Rocco Lucia, Flickr, CC BY 2.0','Rumeli Hisarı ve köprü: Ibrahim Uzun, Unsplash lisansı','Erguvan: jenny downing, Flickr, CC BY 2.0'],
+fn:'Fotoğraflar kırpıldı, büyütüldü ve renkleri değiştirildi. Köprü fotoğrafında gökyüzü yukarı doğru uzatıldı. Tuna fotoğrafının bu hâli CC BY-SA 2.0 ile paylaşılır.'});
+let M;const yumus=(a,b,v)=>{v=kis((v-a)/(b-a));return v*v*(3-2*v)};
+/* yazının arkasında fotoğrafın kendi renginden yumuşak geçiş */
+const SIS={irmak:['19,64,63',.50,'ua',70],nasil:['223,231,234',.95,'ua',80],kis:['208,214,217',.94,'ua',70],yunus:['52,70,78',.97,'a',120],kaza:['38,58,62',.97,'a',90],gemi:['41,58,58',.96,'a',90],yaka:['56,37,48',.97,'a',90],soru:['223,231,234',1,'a',40]},ZC={};
+for(const id in SIS){const c=ZC[id]=document.createElement('canvas');c.className='zm';c.setAttribute('aria-hidden','true');$('#'+id+' .yz').before(c)}
+const sisler=()=>{if(!M||!M.W)return;const k=M.K.getBoundingClientRect(),H=M.H;for(const id in SIS){const[r,m,t,f0]=SIS[id],c=ZC[id],h=c.height=240,x=c.getContext('2d');c.width=2;const d=x.createImageData(2,h),R=r.split(',').map(Number);
+  const kut=[...t].map(q=>{const e=$('#'+id+(q==='u'?' .u':' .a')).getBoundingClientRect(),a=e.top-k.top,b=e.bottom-k.top;return q==='u'?[-1e4,b,f0]:[a+2,1e4,f0]});
+  for(let j=0;j<h;j++){const y=(j+.5)/h*H;let a=0;for(const[y0,y1,f]of kut)a=Math.max(a,m*(1-yumus(0,f,Math.max(y0-y,y-y1,0))));for(let i=0;i<2;i++)d.data.set([...R,a*255],(j*2+i)*4)}x.putImageData(d,0,0)}};
+/* ---- mantarı indir */
+const sah=new Akinti.S($('#sahne')),glv=!!sah.g,SON=1.15,Mn=$('#mantar');if(!glv){$('#sahne').hidden=true;$('#yedek').hidden=false;Mn.classList.add('glsiz');$('#ilk p').textContent='1679’da genç bir araştırmacı ipe mantar bağladı ve Boğaz’ın sırrını buldu.'}else if(sakin)$('#tut b').textContent='Dokun';
+const Oy={d:'ip',s:0,z:0,b:0,iv:0,ol:1,yn:0,ya:0,ks:0,
+  bas(){this.d='ip';this.s=0;this.b=0;this.iv=0;this.bo=0;Object.assign(sah,{L:0,bu:0,sis:0,dip:0});if(glv)sah.ipKur?.();Mn.className=Mn.className.replace(/ ?(basti|dur|u1|u2|gitti|bitti)\b/g,'');$('#bit').inert=true;this.boyut();if(glv&&sah.hazir){sah.goster=1;this.kam();for(let i=0;i<60;i++)sah.ip(.05,0)}},
+  /* bakış: ip indikçe geri çekilir, su çizgisi yukarı çıkar */
+  kam(){const L=sah.L,a=M?M.W/M.H:.53,H=lerp(1,Math.min(1.5,.86/a),yumus(.02,.95,L)),ust=lerp(.60,.125,yumus(0,.80,L));sah.K=[.035*yumus(.6,1.1,L),ust*H-H/2,H,1]},
+  tut(a){if(this.d!=='ip'){return}if(a){this.b=1;this.bo=.55;Mn.classList.add('basti')}else this.b=0},
+  sade(){/* azaltılmış hareket: üç durağan görüntü */
+    if(this.d==='ip'&&sah.L<SON){sah.L=SON;for(let i=0;i<300;i++)sah.ip(.05,2);this.kam();Mn.classList.add('basti','u1','u2');this.ciz()}else if(this.d==='ip'){this.d='son';sah.dip=1;sah.C=[-1,3.4,16];sah.B=[.1,-.62,1.1];Mn.classList.add('gitti','bitti');$('#bit').inert=false;this.ciz()}},
+  git(){this.d='git';this.s=0;Mn.classList.add('gitti');Ses.vur(240,.5,.20,2.6,'lowpass',0,90)},
+  her(dt){this.z+=dt;const h=sah;
+    if(this.d==='ip'){this.bo=Math.max(0,this.bo-dt);const v=(this.b||this.bo>0||h.L>1.02)&&h.L<SON?1:0;this.du=v||h.L>=SON||h.L<.03?0:(this.du||0)+dt;Mn.classList.toggle('dur',this.du>.9);this.iv+=(v-this.iv)*(1-Math.exp(-dt*5));const L0=h.L;h.L=Math.min(SON,h.L+this.iv*.168*dt);
+      if(L0<.02&&h.L>=.02)Ses.vur(700,.6,.20,.5,'lowpass',0,220);h.ip(dt,this.z);this.kam();
+      if(h.L>.58)Mn.classList.add('u1');if(h.L>1.02)Mn.classList.add('u2');if(L0<.70&&h.L>=.70)Ses.ton(150,.05,1.4,'sine',0,98);
+      if(h.L>=SON){this.s+=dt;if(this.s>5)this.git()}}
+    else if(this.d==='git'){const s=this.s+=dt;h.ip(dt,this.z);const q=yumus(0,2.1,s);if(!h.dip){const a=1-q;h.K[0]=.03+1.1*q*q;h.K[2]=lerp(h.K[2],.62,q*.06);h.K[1]=lerp(h.K[1],-1.02,q*.07);h.bu=.26*yumus(.4,1.8,s);h.sis=yumus(.95,1.95,s);if(s>=2){h.dip=1;this.boyut()}}
+      if(h.dip){const u=s-2,p=yumus(0,6.6,u);h.sis=1-yumus(.15,1.5,u);h.bu=.16*(1-yumus(.2,1.6,u));this.ucus(p,u);if(u>4.4)Mn.classList.add('bitti'),$('#bit').inert=false;if(u>7){this.d='son';this.s=u}}}
+    else if(this.d==='son'){this.s+=dt;this.ucus(1,this.s)}},
+  /* yatağın içinden yükselen uçuş */
+  ucus(p,u){const z=lerp(9.2,16,p)+.16*Math.max(0,Math.sin(Math.max(0,u-6.6)*.12))*4,y=lerp(.10,3.4,p*p*(1.6-.6*p));sah.C=[lerp(Akinti.S.orta(z),-1,yumus(.15,.8,p)),y,z];const e=.05;sah.B=[lerp(Math.atan((Akinti.S.orta(z+1.2+e)-Akinti.S.orta(z+1.2-e))/(2*e))*.75,.1,yumus(.1,.75,p)),lerp(-.05,-.62,yumus(.1,1,p)),1.1]},
+  ciz(){if(glv)sah.ciz(sakin?11:this.z+8)},
+  boyut(){if(!M||!glv)return;tuval($('#sahne'),M,(sah.dip?1.25:1.8)*this.ol)},
+  ses(a){if(a&&!this.s1&&Ses.var)this.s1=Ses.akis(300,.4,'lowpass');if(!a&&this.s1){this.s1.kes();this.s1=null}}};
+{const c=$('#sahne');c.addEventListener('pointerdown',e=>{if(!e.isPrimary)return;if(sakin)Oy.pt=[e.clientX,e.clientY];else Oy.tut(1)});c.addEventListener('pointerup',e=>{Oy.tut(0);if(sakin&&Oy.pt&&Math.hypot(e.clientX-Oy.pt[0],e.clientY-Oy.pt[1])<14)Oy.sade();Oy.pt=null});for(const o of['pointercancel','pointerleave','lostpointercapture'])c.addEventListener(o,()=>Oy.tut(0));c.addEventListener('contextmenu',e=>e.preventDefault())}
+addEventListener('keyup',()=>Oy.tut(0));addEventListener('blur',()=>Oy.tut(0));
+$('#bir').onclick=()=>{Oy.bas();Oy.ciz()};
+/* ---- uydu: işaretler gerçek yerinde */
+const adKoy=()=>{const i=$('#nasil .f');if(!i.naturalWidth)return;const k=M.K.getBoundingClientRect(),r=i.getBoundingClientRect(),op=getComputedStyle(i).objectPosition.split(' ').map(v=>parseFloat(v)/100),w0=i.naturalWidth,h0=i.naturalHeight,o=Math.max(r.width/w0,r.height/h0),X=r.left-k.left+(r.width-w0*o)*op[0],Yy=r.top-k.top+(r.height-h0*o)*op[1];
+  $$('#yaz b').forEach(b=>b.style.transform=`translate(${(X+w0*o*b.dataset.x).toFixed(1)}px,${(Yy+h0*o*b.dataset.y).toFixed(1)}px)`)};
+/* ---- geçiş: iki akıntı. Sayfanın üst yarısı bir yana, alt yarısı öbür yana akar; yeni sayfa aradan açılır */
+const gecis=(()=>{let g,P,va,D=[];return async function(e,n,yon,degis){const c=$('#gecis'),o=Math.min(devicePixelRatio||1,1.5),W=Math.round(this.W*o),H=Math.round(this.H*o);
+  if(!g||g.isContextLost()){g=GL.ac(c,{preserveDrawingBuffer:false});if(!g){degis();return}D=[];va=g.createVertexArray();P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',`in vec2 v;out vec4 o;uniform sampler2D a,b;uniform float p,y;uniform vec2 en;
+  float h1(vec2 q){return fract(sin(dot(q,vec2(41.3,289.1)))*43758.5453);}float gur(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}
+  /* kayma: ortadaki katmanlar önce akar */
+  float kay(float e){float q=clamp((p*1.02-abs(e)*.62)/.70,0.,1.);q=q*q*(3.-2.*q);return q*q*.35+q*.92;}
+  /* x: eski sayfanın bakılan yeri, y: kenara uzaklık */
+  vec3 bak(vec2 u,out float ke,out float et){float r=en.y/en.x;vec2 q=vec2(u.x,(u.y-.5)*r);float g=smoothstep(0.,.30,p)*(1.-smoothstep(.62,.95,p));
+   q.y-=.030*g*sin(u.x*7.+p*5.*y)+.014*g*sin(u.x*15.-p*7.*y);
+   for(int k=0;k<4;k++){float f=float(k);vec2 m=vec2((f+.5)/3.+.09*sin(f*2.7)-(.10+.05*sin(f*4.))*y*p,.020*sin(f*3.+1.)*g);vec2 d=q-m;float s=.0085+.004*sin(f*5.);float A=-y*3.6*g*exp(-dot(d,d)/s);float C=cos(A),S=sin(A);q=m+vec2(C*d.x-S*d.y,S*d.x+C*d.y);}
+   float e=q.y/r;float yn=e<0.?-y:y;float k=kay(e);et=k;float X=q.x-yn*k*1.06;float Yy=.5+e;float ac=.0+.030*smoothstep(.02,.5,p);ke=min(min(X,1.-X)*en.x,(abs(e)-ac*smoothstep(0.,.2,p))*en.y);return vec3(X,Yy,e);}
+  void main(){float ke,et;vec3 q=bak(v,ke,et);float ak=smoothstep(.0,.12,p)*smoothstep(1.,.86,p);
+   vec2 yu=(v-.5)*mix(.955,1.,smoothstep(0.,1.,p))+.5;vec3 c=texture(b,yu).rgb;
+   /* üstteki sayfanın gölgesi */
+   float k2,e2;bak(v-vec2(0.,.012),k2,e2);float go=smoothstep(-.027*en.y,.008*en.y,k2)*.46;c*=1.-go*ak;c=mix(c,c*vec3(.93,.98,.98),1.-smoothstep(.4,1.,p));
+   if(ke>-1.2){float ip=gur(vec2(q.x*2.6+q.z*3.,q.y*en.y/7.))*.6+gur(vec2(q.x*5.,q.y*en.y/2.7))*.4;float hz=smoothstep(.02,.55,et)*ak;vec2 s=vec2(q.x+(ip-.5)*.020*hz,q.y);vec3 z=texture(a,s).rgb;z*=1.+(ip-.5)*.42*hz;z=mix(z,vec3(.80,.90,.90),hz*.16*smoothstep(.62,.9,ip));
+    /* akan kenarda erguvan renkli ince ışık */
+    float kn=smoothstep(9.,0.,ke)*ak;z=mix(z,vec3(.93,.62,.82),kn*.75);c=mix(c,z,smoothstep(-1.2,.6,ke));}
+   o=vec4(c,1.);}`)}
+  if(c.width!==W||c.height!==H){c.width=W;c.height=H}const u=P.u,dk=i=>{const t=GL.doku(g,i);D.push(t);return t};D.splice(0).forEach(t=>g.deleteTexture(t));
+  const e1=dk(this.resim(e,o));let e2=null;const ciz=p=>{g.viewport(0,0,W,H);g.disable(g.BLEND);g.useProgram(P.p);g.bindVertexArray(va);[[u.a,e1],[u.b,e2||e1]].forEach(([l,t],i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,t);g.uniform1i(l,i)});g.uniform1f(u.p,p);g.uniform1f(u.y,yon);g.uniform2f(u.en,W,H);g.drawArrays(g.TRIANGLES,0,3)};
+  ciz(0);c.style.display='block';degis();e2=dk(this.resim(n,o));
+  Ses.vur(520,.5,.16,1.1,'bandpass',0,240);Ses.vur(180,.6,.22,1.2,'lowpass',.05,110);
+  await oynat(1150,q=>ciz(q));c.style.display='none'}})();
+const sn={kapak:{async yukle(){await 0;while(!M)await bekle(5)}},
+ mantar:{oyun:1,async yukle(){if(glv&&!sah.hazir&&!Oy.yk){Oy.yk=1;try{await sah.yukle()}catch(h){console.error(h)}Oy.yk=0}Oy.bas();Oy.ciz()},gir(){Oy.bas();Oy.ciz()},cik(){Oy.ses(0);Oy.b=0},boyut(){Oy.boyut();if(glv&&!sah.dip)Oy.kam();Oy.ciz()},
+  tus(e){if((e.key==='Enter'||e.key===' ')&&document.activeElement===$('#sahne')){sakin?e.repeat||Oy.sade():Oy.tut(1);return true}},
+  her(z,dt){if(!glv||sakin||!sah.hazir)return;Oy.her(dt);Oy.ciz();Oy.ses(1);const L=sah.L;Oy.s1&&Oy.s1.koy(.02+.05*Math.min(1,L*2)+.03*Oy.iv,L<.03?900:lerp(420,130,kis(L)),.25);
+   if(dt>0&&z>.8){Oy.yn++;Oy.ya+=dt;if(Oy.yn>=40){const o=Oy.ya/Oy.yn;Oy.yn=Oy.ya=0;if(o>.026&&Oy.ol>.5){Oy.ol*=.8;Oy.boyut();Oy.ciz()}}}}},
+ nasil:{gir(){adKoy()},boyut(){adKoy()}}};
+new Motor({sn,gec:gecis,boyut(){sisler()},async on(){window.M=M=this;kaynakBagla(this);await Promise.race([Promise.all(['700 40px "Red Rose"','500 17px K2D','700 17px K2D'].map(f=>document.fonts.load(f,'Şğıİ'))),bekle(3000)]).catch(()=>{});sisler();document.fonts.addEventListener?.('loadingdone',sisler);Oy.boyut()}});

@@ -1,0 +1,37 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#17130c;overflow:hidden;overscroll-behavior:none}
+body{font:500 18px/1.42 "Hanken Grotesk",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;will-change:transform;background:#17130c}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+h1,h2,dt,.derece{font-variation-settings:'opsz' 13}h1,h2{font-family:"Bodoni Moda",serif;font-weight:700;line-height:1}
+/* harfler kulenin yanında, onunla aynı eğimde durur */
+h1{position:absolute;z-index:2;right:7.5cqw;top:14cqh;width:24cqw;display:grid;justify-items:center;font-size:min(27cqw,14cqh);line-height:.95;transform:rotate(3.97deg);transform-origin:0 100%}h1 i{font-style:normal;animation:diz .7s cubic-bezier(.3,.7,.2,1.15) both}
+h1 i:nth-child(4){animation-delay:.1s}h1 i:nth-child(3){animation-delay:.28s}h1 i:nth-child(2){animation-delay:.46s}h1 i:nth-child(1){animation-delay:.64s}@keyframes diz{from{transform:translateY(-40cqh) rotate(-9deg);opacity:0}}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(10.6cqw,6cqh);line-height:1.02;letter-spacing:-.02em;margin-bottom:16px;text-wrap:balance;transform:rotate(3.97deg);transform-origin:0 100%;padding-right:20px}section.u h2{padding-right:52px;margin-bottom:22px}section.a h2{margin-bottom:22px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:700 21px/1.15 "Bodoni Moda",serif}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#3a2407}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=kaz] .ust,[data-mod=bitiyor] .ust,[data-mod=yikil] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:26px 7cqw max(30px,4.6cqh);background:linear-gradient(#1b100500,#1b1005e8 34%)}.once h2,.sonuc h2{transform:none;margin-bottom:10px;padding:0}.dug{margin-top:16px}
+.ust{position:absolute;right:5cqw;top:22cqh;text-align:right}.derece{display:block;font:700 min(13cqw,7cqh)/1 "Bodoni Moda",serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.ust span{display:block;font-weight:600;font-size:16px}
+.hak{display:flex;gap:6px;justify-content:flex-end;margin:14px 0 14px}.hak i{width:14px;height:14px;border-radius:50%;border:2px solid #fff}.hak i.v{background:#fff}
+.birak{padding:10px 16px;border-radius:99px;background:#fff;color:#3a2407;font-weight:700;font-size:16px}
+#kaz{position:absolute;left:0;right:0;top:64.500%;bottom:0;z-index:3;touch-action:none;cursor:grab}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#17130cf7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye h2{transform:none}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i{animation:none}}
+.derece,dt{font-variation-settings:'opsz' 13}

@@ -1,0 +1,30 @@
+/* Kara Ölüm: ortaçağ el yazması ve duvar resmi. Kömür siyahı, kemik, kök boya kırmızısı, azıcık altın varak. */
+@font-face{font-family:Rakam;src:url(rakam.woff2) format('woff2');unicode-range:U+30-39}
+#k{--kb:#d8543c;--al:#d9b46a;--ke:#f1e8d3;background:#0f0d0c;color:var(--ke);font:500 18.500px/1.36 Alegreya,Georgia,serif}.s{background:#0f0d0c}
+h1,h2,.b>b,#ha,.nm{font-family:Rakam,Almendra,Georgia,serif;font-weight:700;line-height:.96;letter-spacing:-.005em}
+h2{font-size:min(10.800vw,6.200vh,76px)}
+h3{font-weight:700;font-size:1.090em;line-height:1.2;color:var(--al);margin-bottom:1px}
+#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 0 2px #0a0807b0) drop-shadow(0 1px 5px #0a080790)}
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}canvas.zm{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#hy{pointer-events:none}
+.f{object-position:var(--op,50% 50%)}
+.yz{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:58px 24px 64px;pointer-events:none;text-shadow:0 1px 9px #0c0a09a0}.yz p{text-wrap:pretty}.yz button,.yz input{pointer-events:auto}
+.b{max-width:560px}.a .b+.b{margin-top:min(13px,1.700vh)}.u p{margin-top:8px}.u .b{margin-top:10px}.u .b p{margin-top:0}.b>b{display:block;font-size:min(16vw,9vh,118px);color:var(--kb);margin-bottom:4px}
+.et{position:absolute;z-index:3;left:24px;bottom:22px;font-size:14.500px;line-height:1.2;color:#d9cdb4;text-shadow:0 0 6px #0c0a09,0 0 12px #0c0a09;pointer-events:none;max-width:calc(100% - 146px)}
+#harita .a{pointer-events:auto}#harita .a p{min-height:2.720em;display:flex;align-items:flex-end;margin-bottom:8px}#hs{display:flex;align-items:center;gap:14px}#hb{width:52px;height:52px;flex:none;border-radius:50%;background:var(--kb);display:grid;place-items:center}#hb svg{width:26px;height:26px;fill:#150705}#hb.d path{d:path("M6 4h4.500v16H6zM13.500 4H18v16h-4.500z")}
+#hs label{flex:1;display:block}#ha{display:block;font-size:min(8.600vw,38px);line-height:1;color:var(--ke)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:-6px 0 -8px;background:none;touch-action:none;display:block}input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--kb) var(--o,0%),#f1e8d355 var(--o,0%))}input[type=range]::-moz-range-track{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--kb) var(--o,0%),#f1e8d355 var(--o,0%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-11.500px;border-radius:50%;background:var(--ke);border:5px solid var(--kb);box-shadow:0 2px 8px #0009}input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--ke);border:5px solid var(--kb)}
+.dg{min-height:48px;padding:0 18px;border-radius:5px;background:var(--kb);color:#170704;font-weight:700;font-size:18px;text-shadow:none;white-space:nowrap}.dg:disabled{opacity:.35}
+#kent .f{filter:brightness(.42)}#ka{pointer-events:auto}#ks{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px}
+label.nm{display:flex;align-items:baseline;gap:8px;font-size:min(9.400vw,42px)}label.nm span{font-size:.62em}#kn{font:inherit;color:var(--ke);background:none;border:0;border-bottom:2px solid #f1e8d366;border-radius:0;padding:0 2px;outline:none}#kn:focus{border-color:var(--al)}
+#kc{min-height:0}#kx{display:none;font-size:min(10.600vw,48px);color:var(--kb)}#kent[data-e="2"] #kx{display:block}#kent[data-e="2"] label.nm{display:none}#kc p{margin-top:4px}#kent[data-e="2"] #kr{display:none}
+/* kapak */
+#kapak h1{font-size:min(24.500vw,12.800vh,190px);line-height:.90;letter-spacing:-.015em}#kapak .yz{padding-left:22px}#kapak .a{font-size:1.040em;padding-right:4px}#kapak .yz{padding-bottom:74px}
+/* sorular */
+#sss{--st:max(108px,min(29vw,132px))}.sss-s h2,.sss-s .kay{z-index:2}.sss button{font-size:19px;padding:10px 0;text-wrap:balance}.sss button::after{background:none;width:9px;height:9px;border-radius:0;border:solid var(--kb);border-width:0 2.500px 2.500px 0;rotate:45deg;translate:-3px -3px}.sss button[aria-expanded=true]::after{rotate:225deg}.sss div p{opacity:0;transition:opacity .25s}.sss div.a p{opacity:1}
+.i{color:var(--ke);margin-top:0}
+#liste{background:#0f0d0c}#liste button{font:700 min(27px,3.500vh)/1.05 Almendra,serif}#liste [aria-current=true]{color:var(--kb)}#kaynak{background:#0f0d0c}#kaynak h3{color:var(--al)}
+@media(max-width:360px){#k{font-size:16px;line-height:1.28}.yz{padding:50px 18px 54px}.et{left:18px;bottom:17px;font-size:13px}h2{font-size:min(10.600vw,5.900vh)}.sss button{font-size:16.500px;padding:7px 0;min-height:43px}#sss{--st:92px}.sss-s h2{top:52px!important;left:0!important}.sss-s h2,.sss{padding-left:18px!important}.dg{font-size:16px;padding:0 13px;min-height:44px}#kapak .yz{padding-left:17px;padding-bottom:60px}.u p,.u .b{margin-top:5px}.u .b p{margin-top:0}.a .b+.b{margin-top:7px}.b>b{font-size:42px;margin-bottom:0}#hb{width:46px;height:46px}}
+@media(min-height:840px) and (max-aspect-ratio:3/4){#k{font-size:19.500px}}
+#sss .f{transition:opacity .3s}#sss:has(.sss div.a) .f{opacity:.38}
+#kx{white-space:nowrap}#kx.uz{font-size:min(7.100vw,34px)}

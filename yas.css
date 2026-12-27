@@ -1,0 +1,9 @@
+/* yas.css: "O senin yaşındayken" sayfası. Kart rengini ve yazı tipini şu değişkenlerle verir: --y-vur (vurgu), --y-ya (yan sayılar), --y-baslik (sayı yazı tipi) */
+.yas .yo{position:absolute;inset:0;touch-action:none;cursor:ew-resize}.yas .ys{position:absolute;inset:0;width:100%;height:100%}
+.yas .yg{position:absolute;z-index:2;left:24px;right:24px;top:58px;font-size:19px;line-height:1.28;font-weight:700;text-align:center;text-wrap:balance;transition:opacity .14s}.yas .yg small{display:block;font-size:14px;line-height:1.25;font-weight:500;margin-top:4px}
+.yas .yy{position:absolute;z-index:2;left:20px;right:20px;bottom:172px;text-align:center;transition:opacity .16s}.yas .yy.git{opacity:0}.yas .yy p{margin:0}
+.yas .y1{font-size:18px;line-height:1.2}.yas .y2{font-size:23px;line-height:1.2;font-weight:700;margin-top:3px!important;text-wrap:balance}.yas .y3{display:block;font-size:16px;line-height:1.2;margin-top:6px;color:var(--y-vur);font-weight:700}.yas .y3[hidden]{display:none}
+.yas .yk{position:absolute;z-index:3;left:0;right:0;bottom:62px;height:104px;overflow:hidden}.yas .yk b{position:absolute;left:50%;top:0;width:200px;margin-left:-100px;height:104px;line-height:104px;text-align:center;font:400 96px/104px var(--y-baslik);letter-spacing:-.03em;font-variant-numeric:lining-nums;will-change:transform;color:var(--y-ya)}.yas .yk b.o{color:var(--y-vur)}
+.yas .yk:focus-visible{outline:3px solid var(--y-vur);outline-offset:-4px}
+@media(min-height:840px){.yas .yg{font-size:21px}.yas .y2{font-size:26px}.yas .y1{font-size:20px}.yas .yy{bottom:184px}.yas .yk{bottom:70px}}
+@media(max-width:360px),(max-height:620px){.yas .yg{font-size:16.5px;top:52px;line-height:1.22;left:20px;right:20px}.yas .yg small{font-size:13px}.yas .yy{bottom:138px}.yas .y1{font-size:16px}.yas .y2{font-size:18.5px}.yas .yk{bottom:50px;height:84px}.yas .yk b{height:84px;font-size:72px;line-height:84px}}

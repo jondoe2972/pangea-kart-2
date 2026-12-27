@@ -1,0 +1,31 @@
+#k{background:#0b1422;color:#fff;font:500 18.500px/1.42 "Encode Sans",system-ui,sans-serif}.s{background:#0b1422}
+h1,h2,h3{font-family:"League Spartan","Encode Sans",sans-serif;font-weight:800;line-height:.98;letter-spacing:-.045em}
+h2{font-size:min(10.400vw,6.6vh,66px);text-wrap:balance}@media(min-aspect-ratio:3/4){h2{font-size:min(6.6vh,60px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.3}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 4px #000a)}
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#kume canvas{touch-action:none}
+/* kapak: koca başlık gökte, penguenler bütün */
+#kapak{--pn:112px;--ba:calc(max(58px,7.8vh) + min(33vw,18.500vh) + 4px);background:linear-gradient(#456a9f,#7d97bb 34%,#7d97bb)}#kapak .kf{position:absolute;left:50%;translate:-50% 0;bottom:calc(var(--pn) - 14px);height:min(calc((100% - var(--pn) - var(--ba) + 14px)/.885),148vw);width:auto;max-width:none;-webkit-mask:linear-gradient(#0000,#000 7%);mask:linear-gradient(#0000,#000 7%)}#kapak .kb{display:none}
+#kapak h1{position:absolute;z-index:2;left:20px;right:20px;top:max(58px,7.8vh);font-size:min(18.200vw,10.200vh,120px);line-height:.88;pointer-events:none;text-shadow:0 2px 24px #1d3a6880}
+#kapak p{position:absolute;z-index:2;left:0;right:0;bottom:0;height:var(--pn);padding:10px 84px 0 20px;font-size:17.500px;line-height:1.36;background:#0b1422}
+#kapak p::before{content:"";position:absolute;left:0;right:0;top:-39px;height:40px;background:#0b1422;-webkit-mask:var(--kum);mask:var(--kum);display:none}
+/* küme */
+.ub{position:absolute;z-index:2;left:0;right:0;top:0;padding:58px 20px 0;pointer-events:none;text-shadow:0 1px 14px #06101ecc,0 0 3px #06101e99}.ub h2{white-space:nowrap}.ub p{margin-top:8px;max-width:500px;text-wrap:pretty}
+#sc{position:absolute;z-index:3;left:20px;bottom:66px;pointer-events:none;line-height:1.1;text-shadow:0 2px 18px #06101ee6}#sc b{display:block;font:800 min(21.500vw,13vh,140px)/.80 "League Spartan",sans-serif;letter-spacing:-.07em;margin-left:-3px;font-variant-numeric:tabular-nums;color:var(--sr,#dcefff)}#sc span{font-weight:700;font-size:18px}
+#isi{position:absolute;z-index:4;right:16px;bottom:72px;min-height:48px;padding:0 18px;border-radius:24px;background:#0b1422d9;color:#fff;font:700 16.500px/1 "Encode Sans",sans-serif;box-shadow:inset 0 0 0 1.500px #ffffff59}#isi[aria-pressed=true]{background:linear-gradient(100deg,#4d0379,#db1f57 48%,#ff8d14);box-shadow:none}
+#sen{position:absolute;z-index:2;left:0;top:0;pointer-events:none;font:800 20px/1 "League Spartan",sans-serif;padding:7px 11px 4px;border-radius:14px;background:#ffb21e;color:#0b1422;will-change:transform;opacity:0;transition:opacity .5s}#sen::after{content:"";position:absolute;left:50%;top:97%;border:7px solid #0000;border-top-color:#ffb21e;border-bottom:0;translate:-50% 0}
+.cz{position:absolute;z-index:3;left:20px;bottom:24px;font-size:14px;opacity:.85;pointer-events:none;text-shadow:0 1px 6px #06101e}
+/* pano: üst kenarında omuz omuza duran penguenler */
+.pn{padding:0 22px}.pn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c1)}.pn::after{content:"";position:absolute;left:0;right:0;z-index:-1;background:var(--c1)}
+.alt .pn{padding-top:12px;padding-bottom:70px}.alt .pn::after{top:-39px;height:40px;-webkit-mask:var(--kum);mask:var(--kum)}
+#k{--kum:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='216' height='40'%3E%3Cpath d='M0 40V34C3 30 5 27 6 21C7 13 11 8 17 8S27 13 28 21C29 27 31 31 36 34C39 30 41 24 42 17C43 8 47 3 53 3C58 3 61 5 63 9L74 12.500L63.500 14.500C64 22 66 28 71 33C74 29 77 26 78 22C79 14 83 10 89 10S99 14 100 22C101 28 103 31 107 34C111 30 113 24 114 17C115 8 119 4 125 4S135 8 136 17C137 25 139 30 143 34C146 30 148 27 149 23C149 21 149.500 19 150 17.500L140 15L151 12.500C153 8.500 156 6 161 6C167 6 171 11 172 19C173 26 175 30 179 34C182 30 184 25 185 20C186 11 190 7 196 7S206 11 207 20C208 27 211 31 216 34V40Z'/%3E%3C/svg%3E") 50% 0/216px 40px repeat-x}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 6px)}
+#dalga{--c1:#101c30}#baba{--c1:#0d2a4a}#ac{--c1:#1b2130}#dalis{--c1:#04365c}#yavru{--c1:#27313f}#uzay{--c1:#123a63}#tehlike{--c1:#8f1d18}#son{--c1:#0b1422}
+#akraba{background:#dfeaf3;color:#0b1422}#akraba article{margin-bottom:16px}#akraba article img{height:min(51vw,270px)}#akraba h3{font-size:min(8vw,36px);padding-top:5px}
+#zaman{background:#0f2440}#zaman h2{white-space:nowrap}.zam li{margin-bottom:min(13px,1.7vh)}.zam b{display:block;font:800 min(7.6vw,33px)/1 "League Spartan",sans-serif;letter-spacing:-.04em;color:#ffb21e}
+#sss{background:#dfeaf3;color:#0b1422;--st:max(112px,min(29vw,142px))}.sss button::after{background:#f08a00;border-radius:70% 30% 60% 40%;width:17px;height:21px}#sss h2{white-space:nowrap}.sss div p{opacity:0;transition:opacity .25s}.sss div.a p{opacity:1}
+#akraba.acik~:is(#kapat,#menu,#geri,#ileri),#sss.acik~:is(#kapat,#menu,#geri,#ileri){color:#0b1422;filter:none}
+#liste{background:#0b1422}#liste button{font:800 min(22px,2.9vh)/1.05 "League Spartan",sans-serif;letter-spacing:-.02em}#liste [aria-current=true]{color:#ffb21e}#kaynak{background:#0b1422;color:#fff}#kaynak h3{font-size:28px;color:#ffb21e}
+@media(max-width:360px){#k{font-size:16.500px}#kapak{--pn:114px}#kapak p{font-size:16.500px}.ub{padding-top:54px}}
+#kume.glsiz{background:url(dalga.webp) 50% 50%/cover}.glsiz :is(#sen,#sc,#isi,.cz){display:none}.glsiz .ub{background:linear-gradient(#0b1422d9,#0b142200);padding-bottom:60px}
+@media(max-height:620px) and (max-aspect-ratio:3/4),(min-height:860px) and (max-aspect-ratio:3/4){#yavru .f{content:url(yavru2.webp);object-position:50% 84%}}
+#tehlike.acik~:is(#kapat,#menu),#dalga.acik~#kapat{color:#0b1422;filter:none}#akraba.acik~:is(#geri,#ileri){background:#dfeaf3;border-radius:50%}

@@ -1,0 +1,39 @@
+#k{--m:#0f1411;--b:#f3f8f2;--y:#7ed348;background:#0f1411;color:#fff;font:500 18.500px/1.32 "Baloo Tamma 2",system-ui,sans-serif}
+.s{--p:#0f1411;--t:#fff;--h:#8fe052;background:var(--p);color:var(--t)}
+h1,h2,h3{font-family:"Baloo Tamma 2",system-ui,sans-serif;font-weight:800;line-height:.98;letter-spacing:-.022em;color:var(--h)}
+h2{font-size:min(9.400vw,5.600vh,56px)}
+#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 0 2px #0009) drop-shadow(0 1px 4px #000a)}
+small{display:block;font-size:15px;line-height:1.25;color:inherit}
+/* sayfa renkleri: mürekkep, kar beyazı, bambu yeşili, koyu orman */
+#yemek,#saldiri,#yavru{--p:#8fd94f;--t:#0f1f0c;--h:#0f1411}#renk,#sindir,#son{--p:#eef3f4;--t:#0f1411;--h:#0f1411}#tehlike,#zaman{--p:#0b4a2a;--h:#b6f07c}#akraba{--p:#eef3f4;--t:#0f1411;--h:#0f1411}#sss{--p:#0b4a2a;--h:#b6f07c}
+/* pano: pandanın lekeleri gibi iri ve yumuşak kenar */
+.pn{background:var(--p);color:var(--t);padding:2px 24px 14px}.pn p{margin-top:9px;font-weight:500}
+.pn::before{content:"";position:absolute;left:0;right:0;top:-57px;height:58px;pointer-events:none;background:var(--p);-webkit-mask:var(--le) 0 0/100% 100% no-repeat;mask:var(--le) 0 0/100% 100% no-repeat;--le:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 58' preserveAspectRatio='none'%3E%3Cpath d='M0 58V9C26-3 62-3 88 9C118 23 138 40 176 42C222 44 252 30 296 27C340 24 376 32 400 46V58Z'/%3E%3C/svg%3E")}
+#saldiri .pn::before,#nerede .pn::before,#son .pn::before,#parmak .pn::before{transform:scaleX(-1)}
+.foto.alt .pn{padding-bottom:64px}.foto.alt .f{height:calc(100% - var(--ph,250px) + 48px)}
+/* kapak */
+#kapak .pn{bottom:0;padding:0 24px 64px}#kapak .f{height:calc(100% - var(--ph,250px) + 30px);object-position:49% 50%}
+#kapak h1{font-family:Modak,"Baloo Tamma 2",sans-serif;font-weight:400;font-size:min(18.700vw,12.500vh,150px);line-height:.82;letter-spacing:-.01em;color:#fff;white-space:nowrap;margin-left:-.02em;padding-top:.06em}#kapak .pn p{margin-top:4px}
+.kareli h2{font-size:min(10.600vw,6.200vh,60px)}.kareli .pn p{font-size:1.100em}
+/* sen panda olsaydın */
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}#sen .yedek{object-fit:fill}
+#sen .el{height:calc(100% - var(--ph,250px) + 30px);object-position:54% 50%;opacity:0;transition:opacity .45s}#sen.iki .el{opacity:1}
+.ub{position:absolute;z-index:2;left:0;right:0;top:0;padding:56px 24px 16px;pointer-events:none;background:linear-gradient(#0a120cd9,#0a120c99 62%,#0a120c00)}.ub h2{color:#fff;white-space:nowrap}.iki .ub h2{font-size:min(8.300vw,5.200vh,52px)}.ub p{font-weight:600;margin-top:2px;text-shadow:0 1px 6px #000c}
+#sen .pn{bottom:0;padding:0 22px 60px}#sen .pn::before{height:34px;top:-33px}
+#sn{margin:0;font-size:20px;line-height:1.22;min-height:2.440em;text-wrap:balance}#sn b{font-weight:800;color:var(--h);font-size:1.160em;white-space:nowrap}
+#ay{display:flex;align-items:center;gap:14px;margin:4px 0 2px}#kgs{display:block;width:3.050em;font:400 36px/1 Modak,sans-serif;color:#fff;white-space:nowrap}#kgs i{font-style:normal}
+#kz{--d:.33;position:relative;flex:1;min-width:0;height:54px}#kz i{position:absolute;top:50%;border-radius:40px}#iz{left:0;right:0;height:18px;margin-top:-9px;background:#3a463d}#dl{left:0;width:calc(23px + (100% - 46px)*var(--d));height:18px;margin-top:-9px;background:#8fe052}#tp{left:calc((100% - 46px)*var(--d));width:46px;height:46px;margin-top:-23px;background:#fff}
+#kg{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;-webkit-appearance:none;appearance:none;touch-action:none;cursor:pointer}#kg::-webkit-slider-runnable-track{height:54px}#kg::-webkit-slider-thumb{-webkit-appearance:none;width:46px;height:54px}#kg::-moz-range-thumb{width:46px;height:54px;border:0}#kz:has(:focus-visible) #tp{box-shadow:0 0 0 4px #0f1411,0 0 0 7px #8fe052}
+#sen #d2{display:block;width:100%;min-height:48px;margin-top:8px;border-radius:24px;background:#8fe052;color:#0f1411;font:800 19px/1.1 "Baloo Tamma 2",sans-serif;padding:3px 14px 0}
+#nt{opacity:.92}
+/* listeler */
+.zam-s>.kay,.akr-s>.kay{top:54px;padding-top:8px;bottom:60px;padding-bottom:14px}
+.akr-s article{margin-bottom:16px!important}.akr-s article img{height:auto!important;aspect-ratio:1.17;max-height:none;border-radius:0 0 50% 0/0 0 9% 0}@media(min-aspect-ratio:3/4){.akr-s article img{width:min(520px,100%)!important}}h3{font-size:min(7.200vw,31px)}#akraba article p{margin-top:2px}
+.zam{margin-top:10px;padding-left:30px!important;position:relative}.zam li{position:relative;margin-bottom:min(11px,1.400vh)}.zam li::before{content:"";position:absolute;left:-30px;top:3px;width:18px;height:18px;border-radius:50% 50% 46% 54%;background:#fff;box-shadow:inset 0 0 0 5px #0f1411}.zam b{font-weight:800;font-size:min(5.700vw,24px);line-height:1.05;color:#b6f07c}.zam span{line-height:1.22}
+#sss{--st:max(108px,min(26vw,126px))}.sss button{font-weight:700;font-size:min(5.200vw,21px);line-height:1.1}.sss button::after{background:#fff;box-shadow:inset 0 0 0 5px #0f1411;width:19px;height:19px}.sss div p{opacity:0;transition:opacity .25s}.sss div.a p{opacity:1}
+#liste{background:#0f1411}#liste button{font-weight:700;font-size:min(21px,2.700vh);line-height:1.05}#liste [aria-current=true]{color:#8fe052}#kaynak{background:#0f1411;color:#fff}#kaynak h3{color:#8fe052;font-size:24px}
+.acik:is(#yemek,#saldiri,#yavru,#renk,#sindir,#son)~:is(#geri,#ileri),#akraba.acik~:is(#geri,#ileri,#kapat,#menu),#renk.acik~:is(#kapat,#menu){filter:none;color:#0f1411}
+@media(max-width:360px){#k{font-size:16px}#sen .ub{padding-left:16px}#sen .ub h2{font-size:27px}#sen.iki .ub h2{font-size:25px}#sn{font-size:17px}#kgs{font-size:29px}#sen #d2{font-size:17px;min-height:44px;margin-top:6px}small{font-size:14px}.sss button{font-size:17px}#sen .pn{padding-left:16px;padding-right:16px}}
+@media(max-height:620px){.ub{padding-top:52px}#sen .ub p{margin-top:0}.pn p{margin-top:5px;line-height:1.26}.foto.alt .pn{padding-bottom:56px}#kapak .pn{padding-bottom:56px}#sen .pn{padding-bottom:54px}#kz{height:46px}.zam li{margin-bottom:5px}.zam{margin-top:6px}}
+/* geniş fotoğraflarda panda kesilmesin: resim kareye yakın kalır */
+@media(max-aspect-ratio:3/4){.kareli .pn{min-height:calc(100% - var(--fy,100vw) + 48px)}#saldiri{--fy:108vw}#nerede{--fy:112vw}#son{--fy:110vw}}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Leonardo da Vinci</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fondamento&family=Ysabeau+Office:wght@550;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="leonardo/kart.css">
+</head>
+<body>
+<div id="k" tabindex="0" aria-label="Leonardo’nun defteri. Sayfaları ok tuşlarıyla da çevirebilirsin.">
+  <section id="s0"><canvas></canvas><h1><span id="ad">Leonardo</span></h1><p class="alt">Defterini açtık. Sayfaları çevir, çizimlerine dokun.</p></section>
+
+  <section id="s1"><canvas></canvas><h2>Yazısı ters</h2><p class="alt" id="ayaz" aria-live="polite">Solaktı, sağdan sola yazardı. Aynayı tut, kırmızı yazının üstüne götür.</p></section>
+
+  <section id="s2"><canvas></canvas><h2>Hava vidası</h2><div class="alt"><p id="vyaz" aria-live="polite">1480’lerin sonunda çizdi. İpi aşağı çek, döndür bakalım kalkacak mı.</p><button class="tb" id="motor">Motor tak</button></div></section>
+
+  <section id="s3"><canvas></canvas><h2>Yarasa kanadı</h2><p class="alt" id="kyaz" aria-live="polite">Bu onun kendi çizimi. Kanadı tutup yukarı aşağı çırp.</p></section>
+
+  <section id="s4"><canvas></canvas><h2>Haliç’e köprü</h2><div class="alt"><p id="pyaz" aria-live="polite">1502’de Osmanlı padişahı II. Bayezid’e tek kemerli bir köprü önerdi. Yapılsaydı zamanının en uzun köprüsü olurdu.</p><button class="tb" id="tas">Taşları diz</button></div></section>
+
+  <section id="s5"><canvas></canvas><h2>Tek adam,<br>iki duruş</h2><p class="alt" id="uyaz" aria-live="polite">Kollarını tutup yukarı kaldır.</p></section>
+
+  <section id="s6"><canvas></canvas><h2>Doğmamış<br>bebek</h2><div class="alt"><p id="byaz" aria-live="polite">1511 dolayları. Rahmin içini kimse göremezken böyle çizdi, kıvrılışını da doğru bildi.</p><button class="tb" id="kalp">Kalbini duy</button></div></section>
+
+  <section id="s7" class="koyu"><img data-s="leonardo/melekler.webp" alt="Verrocchio’nun tablosundan iki figür"><h2 id="mbas">Çırağın<br>çizdiği hangisi?</h2><button class="melek" id="m1" aria-label="Soldaki figür"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M52 4C24 2 5 22 5 50c0 29 20 47 47 46 26-1 44-20 43-47C94 20 74 3 44 7"/></svg></button><button class="melek" id="m2" aria-label="Sağdaki figür"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M52 4C24 2 5 22 5 50c0 29 20 47 47 46 26-1 44-20 43-47C94 20 74 3 44 7"/></svg></button><p class="alt" id="myaz" aria-live="polite">Tablo ustası Verrocchio’nun. İki figürden birini genç Leonardo boyadı. Dokun.</p></section>
+
+  <section id="s8"><img data-s="leonardo/yemek.webp" alt="Son Akşam Yemeği" id="yem"><canvas></canvas><h2>Duvardaki çivi</h2><p class="alt" id="cyaz" aria-live="polite">Son Akşam Yemeği’nin bütün çizgileri tek noktadan çıkar. Aşağı çek, uzaklaş.</p></section>
+
+  <section id="s9" class="koyu"><img data-s="leonardo/mona-b.webp" alt=""><img data-s="leonardo/mona.webp" alt="Mona Lisa’nın yüzü" id="net"><h2>Gülüyor mu?</h2><p class="alt" id="gyaz" aria-live="polite">Parmağın onun baktığın yeri. Gözlerinden dudağına in.</p></section>
+
+  <section id="s10"><h2>Kenar notları</h2><div id="notlar"></div></section>
+
+  <section id="s11"><canvas></canvas><h2>Sayfa senin</h2><div class="alt"><p>Defterleri öğrencisi Melzi’ye kaldı. Sen de bir şey yaz, yanında ters ikizi çıksın.</p><div class="sira"><button class="tb" id="sil">Sil</button><button class="tb" data-git="0">Başa dön</button><button class="tb" id="kac">Görseller</button></div></div></section>
+
+  <canvas id="cv" aria-hidden="true"></canvas>
+  <button id="kose" aria-label="Sayfayı çevir"></button>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5C9 9 14 14.6 19 19M18.6 4.6C14 9 9.500 14 5.200 19.400"/></svg></button>
+</div>
+<script src="leonardo/kart.js"></script>
+</body>
+</html>

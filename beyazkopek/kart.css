@@ -1,0 +1,35 @@
+/* Ters gölgelenme: köpekbalığının sırtı koyu, karnı beyazdır. Yazı alanları bu beyaz karındır, kenarı da böğründeki kırık çizgidir. */
+#k{--s:#02262c;--b:#eef7f6;--y1:#06333b;--v:#ff3f62;background:var(--s);color:#fff;font:400 18.500px/1.4 Kanit,system-ui,sans-serif}.s{background:var(--s)}
+h1,h2,h3{font-family:Kanit,system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.025em}
+h2{font-size:min(9.600vw,6vh,62px);text-wrap:balance}@media(min-aspect-ratio:3/4){h2{font-size:min(6.200vh,54px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.4}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 3px #0119)}
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}
+small{display:block;margin-top:8px;font-size:15px;line-height:1.3;opacity:.8}
+/* kapak */
+#kapak .f{object-position:50% 0}#kapak h1{position:absolute;z-index:2;left:20px;right:14px;top:44.5%;font-size:min(15vw,9.200vh,118px);font-weight:900;line-height:.92;letter-spacing:-.028em;text-shadow:0 2px 30px #01181dcc}#kapak h1 span{display:block}
+#kapak .pn{bottom:0;padding:0 24px 66px}#kapak .pn p{margin:0}
+/* fotoğraf sayfaları */
+.foto:not(#kapak) .pn{--c1:var(--b);color:var(--y1);padding-left:24px;padding-right:24px}.foto:not(#kapak) .pn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c1)}.foto:not(#kapak) .pn::after{content:"";position:absolute;left:0;right:0;z-index:-1;height:34px;background:var(--c1)}
+.foto h2{color:#063b45}.foto.alt .pn{padding-top:8px;padding-bottom:64px}.foto.ust .pn{padding-top:60px;padding-bottom:4px}
+.foto.alt .pn::after{top:-33px;-webkit-mask:var(--m1) 0 0/100% 100% no-repeat;mask:var(--m1) 0 0/100% 100% no-repeat;--m1:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 34' preserveAspectRatio='none'%3E%3Cpath d='M0 34V19l14-5 9 4 17-9 8 6 22-3 11-7 13 5 19-1 7 6 21-4 16-8 10 6 26 2 12-6 9 7 24-3 15 5 8-7 25 1 13-6 11 8 20-2 9-7 18 6 14-3 7 5 12-5V34Z'/%3E%3C/svg%3E")}
+.foto.ust .pn::after{bottom:-33px;-webkit-mask:var(--m2) 0 0/100% 100% no-repeat;mask:var(--m2) 0 0/100% 100% no-repeat;--m2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 34' preserveAspectRatio='none'%3E%3Cpath d='M0 0V14l16 6 10-5 19 9 12-7 21 4 9 6 24-8 13 3 18-5 11 9 22-3 8-7 25 5 14 6 10-8 23 2 16-6 9 8 21-1 12-7 19 5 15-4 8 6 35-5V0Z'/%3E%3C/svg%3E")}
+.foto.alt:not(#kapak) .f{height:calc(100% - var(--ph,240px) + 4px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,240px) + 4px)}
+.foto:not(#kapak) .i{color:#c4133a}
+/* köpekbalığının gözü */
+#bak canvas{touch-action:none}.ub{position:absolute;z-index:3;left:0;right:0;top:0;padding:58px 24px 0;pointer-events:none}#bak h2{font-size:min(8.200vw,5.200vh,54px);text-shadow:0 1px 16px #0009}.ub p{margin-top:7px;max-width:540px;min-height:2.8em;text-wrap:pretty;text-shadow:0 1px 10px #000c,0 0 3px #0008}
+#bak::before{content:"";position:absolute;z-index:1;left:0;right:0;top:0;height:42%;background:linear-gradient(#000e12d0 40%,#000e1200);pointer-events:none}
+.gz{position:absolute;z-index:2;left:0;top:0;width:128px;height:150px;margin:-75px 0 0 -64px;border-radius:50%}.gz::after{content:"";position:absolute;inset:4px;border-radius:50%;border:4px solid #0000;transition:border-color .2s}.gz.sec::after{border-color:#fff}.gz.fok::after{border-color:var(--v)}.gz:focus-visible{outline:3px solid #fff}
+.ad{position:absolute;z-index:2;left:0;top:0;font-weight:700;font-size:21px;line-height:1;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .5s;text-shadow:0 1px 8px #012,0 0 3px #012}.insan .ad{opacity:1}.insan .gz{pointer-events:none}.insan .gz::after{border-color:#0000}
+#alt{position:absolute;z-index:3;left:24px;right:24px;bottom:12px;pointer-events:none}#alt small{margin:0 0 8px;font-size:16px;opacity:1;text-shadow:0 1px 6px #000c}#dg{display:flex;gap:9px;min-height:50px;align-items:center}#dg button{pointer-events:auto;min-height:48px;padding:0 18px;border-radius:9px 22px 9px 22px;background:var(--v);color:#fff;font-weight:700;font-size:18px;white-space:nowrap}#dg button+button{position:absolute;right:-6px;bottom:58px;min-height:44px;background:#02262cd9}#nk{display:flex;gap:8px}#nk i{width:15px;height:15px;border-radius:50%;border:2.5px solid #fff}#nk i.d{background:#fff}#nk i.y{background:linear-gradient(45deg,#0000 42%,#fff 42% 58%,#0000 58%)}
+.glsiz{background:url(kan.webp) 50% 40%/cover}.glsiz canvas,.glsiz .gz,.glsiz .ad,.glsiz #alt{display:none}
+/* listeler */
+.akr-s,.zam-s{background:var(--b)!important;color:var(--y1)}.akr-s h2,.zam-s h2{color:#063b45}.akr-s>.kay,.zam-s>.kay{top:56px;padding-top:6px;bottom:62px;padding-bottom:12px}
+.akr-s article{margin-bottom:20px!important}.akr-s article img{height:auto!important;aspect-ratio:4/3}.akr-s article:first-of-type img{aspect-ratio:1/1.04}h3{font-size:min(6.600vw,29px)}#akraba h3{color:#063b45}#akraba article p{margin-top:4px}
+.zam{margin-top:14px;--g:12px}.zam li{position:relative;padding-left:26px;margin-bottom:min(11px,1.300vh)}.zam li::before{content:"";position:absolute;left:0;top:3px;width:15px;height:19px;background:#063b45;clip-path:polygon(0 0,100% 0,56% 100%)}.zam b{font-weight:800;font-size:min(5.500vw,23px);line-height:1.12;color:#c4133a;letter-spacing:-.02em}.zam span{line-height:1.3}
+.akr-s~#geri,.zam-s~#geri{filter:none}
+#sss{background:#04464d;--st:max(110px,min(27vw,130px))}.sss button{text-wrap:balance;font-weight:600;font-size:min(5.100vw,20.500px)}.sss button::after{width:15px;height:19px;border-radius:0;clip-path:polygon(0 0,100% 0,56% 100%);background:#fff}.sss button[aria-expanded=true]::after{background:var(--v)}.sss div p{opacity:0;transition:opacity .25s}.sss div.a p{opacity:1}
+#liste{background:#02262c}#liste button{font-weight:600;font-size:min(20px,2.600vh);line-height:1.1}#liste [aria-current=true]{color:#ff7f96}#kaynak{background:#02262c}#kaynak h3{font-size:26px}
+@media(max-width:360px){#k{font-size:16px}h2{font-size:min(9.200vw,5.400vh)}.gz{width:104px;height:116px;margin:-58px 0 0 -52px}#dg button{font-size:15px;padding:0 11px}.ad{font-size:18px}}
+@media(max-height:620px){.ub{padding-top:52px}.ub p{margin-top:4px;line-height:1.3}.foto.alt .pn{padding-bottom:58px}#kapak .pn{padding-bottom:58px}.pn p{margin-top:6px;line-height:1.34}.zam{margin-top:8px}.zam li{margin-bottom:5px}.zam span{line-height:1.22}#alt small{margin-bottom:3px}}
+/* beyaz panel üstünde düğmeler koyu */
+#k:is([data-s=akraba],[data-s=zaman]):not(.liste,.kay-acik) :is(#kapat,#menu,#geri,#ileri),#k:is([data-s=disi],[data-s=goz],[data-s=kan],[data-s=ada],[data-s=yas],[data-s=son]):not(.liste,.kay-acik) :is(#geri,#ileri),#k:is([data-s=elektrik],[data-s=sayi],[data-s=akdeniz]):not(.liste,.kay-acik) :is(#kapat,#menu){color:#063b45;filter:none}

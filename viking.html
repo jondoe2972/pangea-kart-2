@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Vikingler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Grenze:wght@800&family=Alegreya+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="viking/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Vikingler"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label=""></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Kalkanını yap</h2><p>Vikinglerin soyadı yoktu, “kimin çocuğu” oldukları söylenirdi. Adını yaz, rünlerle kalkana işleyelim.</p><form><input id="ad" maxlength="12" placeholder="Adın" autocomplete="off" spellcheck="false" aria-label="Adın"><input id="ata" maxlength="12" placeholder="Babanın ya da annenin adı" autocomplete="off" spellcheck="false" aria-label="Babanın ya da annenin adı"><div class="iki"><button class="dug" value="son">Oğluyum</button><button class="dug" value="dóttir">Kızıyım</button></div></form></div>
+  <div class="ust"></div>
+  <div class="sonuc"><h2 id="vad"></h2><p id="vac"></p><div class="dibi"><button class="dug paylas">Paylaş</button><button class="dug baska">Yeni kalkan</button><button class="dug" data-git="3">Devam</button></div></div>
+</template>
+<script src="viking/kart.js"></script>
+<script src="paylas.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

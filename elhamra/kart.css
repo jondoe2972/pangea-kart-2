@@ -1,0 +1,31 @@
+#k{background:#0b2f45;color:#fdf6e6;font:500 19.500px/1.36 Vollkorn,Georgia,serif}.s{background:#0b2f45}
+h1,h2,h3,.zam b{font-family:"Reem Kufi",Vollkorn,sans-serif;font-weight:700;line-height:1.02}
+h2{font-size:min(11vw,7vh,68px)}@media(min-aspect-ratio:3/4){h2{font-size:min(6.8vh,62px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.3}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 4px #000c)}
+canvas.cn{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#desen canvas,#su canvas{touch-action:none}
+#kapak h1{position:absolute;z-index:2;left:0;right:0;bottom:max(76px,11.500vh);text-align:center;font-size:min(20.500vw,14.500vh,160px);line-height:1;color:#fff;text-shadow:0 3px 20px #000b,0 1px 3px #0009}#kapak p{position:absolute;z-index:2;left:0;right:0;bottom:44px;text-align:center;padding:0 74px;font-weight:600;font-size:20px;text-shadow:0 1px 6px #000,0 0 16px #000}
+.ub{position:absolute;z-index:2;left:0;right:0;top:0;padding:62px 24px 38px;pointer-events:none;background:linear-gradient(#071d2cf5 70%,#071d2c00)}.ub p{margin-top:4px;text-wrap:balance}
+.alt2{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:60px 24px 74px;pointer-events:none;background:linear-gradient(#0000,#07090fe6 44%)}.alt2 p{margin-top:6px}
+.ub.su{background:none}.dg{position:absolute;z-index:3;left:18px;right:112px;bottom:15px;display:flex;gap:8px}.dg input{min-width:0;flex:1 1 90px;width:90px;height:52px;border-radius:6px;border:0;background:#fdf6e6;color:#0b2f45;padding:0 14px;font:700 20px "Reem Kufi",sans-serif;outline:none;-webkit-user-select:text;user-select:text}.d{min-height:52px;padding:0 16px;border-radius:6px;background:#f0c04c;color:#0b2230;font:700 19px/1 "Reem Kufi",sans-serif;white-space:nowrap;box-shadow:0 3px 12px #0007}.d.y{min-width:52px;padding:0;background:#fdf6e6}.d.y[aria-pressed=true]{background:#0f6f5c;color:#fff}.d:active{scale:.95}
+/* pano: diş diş Elhamra tepeliği */
+.pn{padding:0 24px;--ds:22px}.pn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c1,#0f5a4c)}.pn::after{content:"";position:absolute;left:0;right:0;height:26px;z-index:-1;background:var(--c1,#0f5a4c);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='26' viewBox='0 0 44 26'%3E%3Cpath d='M0 26V17H7V11H13V5H18L22 0L26 5H31V11H37V17H44V26Z'/%3E%3C/svg%3E") 50% 0/44px 26px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='26' viewBox='0 0 44 26'%3E%3Cpath d='M0 26V17H7V11H13V5H18L22 0L26 5H31V11H37V17H44V26Z'/%3E%3C/svg%3E") 50% 0/44px 26px repeat-x}
+.alt .pn{padding-top:16px;padding-bottom:70px}.alt .pn::after{top:-25px}.ust .pn{padding-top:62px;padding-bottom:16px}.ust .pn::after{bottom:-25px;transform:scaleY(-1)}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 4px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) + 4px)}
+#aslan{--c1:#8a3b1c}#tavan{--c1:#7a4a12}#yazi{--c1:#123f7a}#onyedi{--c1:#0f5a4c}#kule{--c1:#5a1f33}#son{--c1:#9a4a1c}
+#akraba{background:#0f4a40}#akraba article{margin-bottom:18px}#akraba article img{height:min(50vw,250px)}#akraba h3{font-size:min(7.6vw,33px);color:#f6cf6a}
+#zaman{background:#123a6e}.zam li{display:grid;grid-template-columns:min(23vw,100px) 1fr;gap:10px;margin-bottom:min(14px,1.9vh)}.zam b{font-size:min(8vw,34px);color:#f6cf6a}
+#sss{background:#6d2412;--st:max(112px,min(29vw,142px))}.sss button::after{background:#f6cf6a;border-radius:0;width:18px;height:18px;clip-path:polygon(50% 0,64% 15%,85% 15%,85% 36%,100% 50%,85% 64%,85% 85%,64% 85%,50% 100%,36% 85%,15% 85%,15% 64%,0 50%,15% 36%,15% 15%,36% 15%)}
+#liste{background:#0b2f45}#liste button{font:700 min(24px,3.1vh)/1.1 "Reem Kufi",sans-serif}#liste [aria-current=true]{color:#f6cf6a}#kaynak{background:#0b2f45}#kaynak h3{font-size:29px;color:#f6cf6a}
+@media(max-width:360px){#k{font-size:17.500px}.dg{left:12px;right:104px;gap:6px}.d{padding:0 12px;font-size:16.500px}.d.y{min-width:44px}#kapak p{font-size:17px;bottom:36px}}
+#k:is([data-s=kapak],[data-s=desen],[data-s=ad],[data-s=tavan],[data-s=onyedi]):not(.liste,.kay-acik) :is(#geri,#ileri){background:#071d2cd9;border-radius:50%;scale:.86}#k:is([data-s=kapak]):not(.liste,.kay-acik) :is(#kapat,#menu){background:#071d2cd9;border-radius:50%;scale:.86}
+@media(max-width:360px){#kapak p{bottom:24px;font-size:16px;padding:0 50px}#kapak h1{bottom:74px}}
+
+#kapak h1{bottom:max(106px,14vh)}#kapak p{bottom:30px;padding:0 64px;line-height:1.25;text-wrap:balance}
+@media(max-height:600px){#kapak h1{bottom:92px}#kapak p{bottom:22px;padding:0 56px}}
+
+#kapak h1{bottom:max(112px,15vh)}#kapak p{padding:0 58px;font-size:16.5px;bottom:28px}@media(max-height:600px){#kapak h1{bottom:104px}#kapak p{font-size:15.5px;bottom:24px;padding:0 54px}}
+/* on iki aslan: başlık üstte, fotoğrafın altında kale dişleri (simge.js) */
+#onikiaslan,#onikiaslan .sgk{background:#0d5648}#onikiaslan .sgk{position:absolute;inset:0;padding:62px 0 70px}#onikiaslan h2{order:-1;padding:0 24px;margin-bottom:14px;font-size:min(10vw,6.200vh,60px);text-wrap:balance}
+#onikiaslan .sg-f{flex:none;height:min(38.500vh,73vw)}.dis{display:block;flex:none;width:100%;height:26px;object-fit:cover;object-position:0 0;margin:-25px 0 14px;position:relative;pointer-events:none}
+#onikiaslan .sg-y p{font-size:1.050em}#onikiaslan .sg-y b{font:700 min(7.200vw,3.900vh,34px)/1.1 "Reem Kufi",sans-serif;color:#f6cf6a;margin-bottom:3px}#onikiaslan .sg-i{position:absolute;left:0;bottom:24px;font-size:16px;line-height:1.2}
+@media(max-width:360px){#onikiaslan .sgk{padding:56px 0 58px}#onikiaslan h2{margin-bottom:8px}#onikiaslan .sg-f{height:38vh}#onikiaslan .dis{margin-bottom:8px}#onikiaslan .sg-i{bottom:20px;font-size:14.500px}}

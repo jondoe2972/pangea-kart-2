@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Kral Kelebeği</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;700&family=Bodoni+Moda:ital,opsz,wght@1,6..96,500..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kelebek/kart.css">
+</head>
+<body>
+<div id="k">
+  <div id="sahne" aria-hidden="true">
+    <div class="z" id="z0"><img src="kelebek/kapak.webp" alt=""></div>
+    <div class="z g" id="z1"></div>
+    <div class="z g2" id="z2"><img data-s="kelebek/gol.webp" alt=""></div>
+    <div class="z" id="z3"><img class="gok" alt=""><img class="gok" alt=""><i id="ilik"></i><img id="gunes" src="kelebek/gunes.webp" alt=""></div>
+    <div class="z" id="z4"><img data-s="kelebek/teksas.webp" alt=""></div>
+    <div class="z g3" id="z5"><img data-s="kelebek/gece.webp" alt=""></div>
+    <div class="z g3" id="z6"><img data-s="kelebek/orman.webp" alt=""><i id="isik"></i></div>
+    <div class="z" id="z7"><img data-s="kelebek/harita.webp" alt=""></div>
+    <div class="z" id="z8"><img data-s="kelebek/zemin8.webp" alt=""></div>
+    <div class="z" id="z9"><img data-s="kelebek/zemin9.webp" alt=""></div>
+    <div class="z" id="z10"><img data-s="kelebek/tohum.webp" alt=""></div>
+    <div class="z g3" id="z11"><img data-s="kelebek/son.webp" alt=""></div>
+  </div>
+  <canvas id="suru" aria-hidden="true"></canvas>
+  <div id="ucus" aria-hidden="true"><img id="golge" src="kelebek/golge.webp" alt=""><div id="uc"><img id="sol" src="kelebek/sol.webp" alt=""><img id="sag" src="kelebek/sag.webp" alt=""><img id="gv" src="kelebek/govde.webp" alt=""></div></div>
+
+  <main id="yol" tabindex="0" aria-label="Kral kelebeğinin yolculuğu">
+    <section id="s0"><h1>Kral<br>Kelebeği</h1><p class="alt">17 Eylül, Kanada.<br>Bu fotoğraftaki kelebek birazdan havalanacak.</p><button class="ok" data-git="2.0" aria-label="Aşağı in"><svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>Kaydır, uçsun</button></section>
+
+    <section id="s1"><h2>Otuz gün önce<br>bir noktaydı</h2><div class="alt"><p class="gun"><b id="gsay">1</b><span><small>gün</small><i id="gad" style="font-style:normal">Yumurta</i></span></p><p id="gyaz" aria-live="polite"></p><label class="cetvel"><i id="cizgi"></i><input id="gsur" type="range" min="1" max="30" value="1" step="1" aria-label="Kaçıncı gün"></label></div></section>
+
+    <section id="s2"><h2>Önünde<br>4.000 kilometre</h2><div class="alt"><p>Bu yolu daha önce hiç uçmadı. Gösteren de yok: anne babası çoktan öldü.</p><dl><div><dt>Kanat</dt><dd>9–10 cm</dd></div><div><dt>Ağırlık</dt><dd>0,5 gram</dd></div><div><dt>Ömür</dt><dd>8 aya kadar</dd></div></dl></div></section>
+
+    <section id="s3"><h2>Pusulası güneş</h2><div class="alt"><p class="saat"><b id="ssaat">09.00</b></p><p id="syaz" aria-live="polite"></p><input id="ssur" class="gizli" type="range" min="0" max="100" value="22" aria-label="Güneşi gökte gezdir"><button id="duy" class="dugme" aria-pressed="false">Duyargasını kapat</button></div></section>
+
+    <section id="s4"><div class="alt"><h2>Kanadı yırtık,<br>yolu yarım</h2><p>23 Eylül, Teksas. Kuzeyden gelen yollar burada huni gibi birleşir. Mola verip çiçek özü içer. Bu yağ ona bütün kış yetecek.</p></div></section>
+
+    <section id="s5"><div class="alt"><h2>Gece yalnız<br>uyumaz</h2><p>Gün batınca yüzlercesi aynı dala konar. Birbirine sokulan kelebek hem daha az üşür hem daha az göze batar.</p></div></section>
+
+    <section id="s6"><h2>Hiç görmediği<br>ormanı buldu</h2><div class="alt"><p id="oyaz">Meksika’da, 3.000 metrede. Büyük dedesi de bu ağaçlarda kışlamıştı. Kasım başında, Ölüler Günü’nde varırlar: halk onları dönen ruhlar sayar.</p><button id="dogsun" class="dugme dolu">Güneşi dala vur</button></div></section>
+
+    <section id="s7"><div class="alt"><div id="aylar" tabindex="0" role="listbox" aria-label="Ay seç"></div><p id="ayaz" aria-live="polite"></p><p class="kusak" id="kusak"></p></div></section>
+
+    <section id="s8"><h2>Hangisi kral?</h2><div id="dort"></div><p id="dyaz" class="ilk" aria-live="polite">Kuşlar da karıştırır. Birine dokun.</p></section>
+
+    <section id="s9"><h2>Soy ağacı</h2><div id="agac"></div><p id="tyaz" aria-live="polite"></p></section>
+
+    <section id="s10"><h2>Bir tohum üfle</h2><img id="ucan" src="kelebek/ucus.webp" alt=""><div id="sorular"></div></section>
+
+    <section id="s11"><h2>Mart gelince<br>kuzeye</h2><div class="alt"><p>Teksas’a kadar uçar, yumurtlar ve ölür. Kanada’ya onun torunları varır. Sonra eylül gelir, içlerinden biri yine buraya uçar.</p><div class="ikili"><button class="dugme dolu" data-git="0">Baştan uç</button><button class="dugme" id="kac">Fotoğraflar</button></div></div></section>
+  </main>
+
+  <p id="km" aria-hidden="true"><b>0</b> km</p>
+  <button id="kapat" aria-label="Kartı kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div id="kunye" role="dialog" aria-label="Fotoğraflar" hidden></div>
+</div>
+<script src="kelebek/kart.js"></script>
+</body>
+</html>

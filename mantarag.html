@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Orman mantar ağı</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Gantari:wght@450;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mantarag/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Orman mantar ağı"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Toprağın altı"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Ağaca su bul</h2><p>Parlak uçtan tut ve ipliği toprağın içinde sürükle. Ağaç her bulduğun şey için sana şeker gönderir, şeker geldikçe iplik uzar.</p><button class="dug basla">Başla</button></div>
+  <div class="ust"><p id="ipucu"></p><div class="kal"><i id="kal"></i></div></div>
+  <div class="sonuc"><h2 id="sb"></h2><p id="sy"></p><div class="ikili"><button class="basla">Yeniden dene</button><button data-git="5">Devam et</button></div></div>
+</template>
+<script src="mantarag/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

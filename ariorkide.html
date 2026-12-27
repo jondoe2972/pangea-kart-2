@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Arı orkidesi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Milonga&family=Be+Vietnam+Pro:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ariorkide/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Arı orkidesi"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Arı gözü"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Arı mı, çiçek mi?</h2><p>Arının gözü binlerce küçük altıgenden oluşur ve dünyayı bizim kadar net görmez. Görüntü netleşmeden karar ver. Altı deneme var.</p><button class="dug basla">Arı gözüyle bak</button></div>
+  <div class="ust"><p id="ipucu"></p><p class="say" id="say"></p></div>
+  <div class="sec"><button data-c="0">Arı</button><button data-c="1">Çiçek</button></div>
+  <div class="sonuc"><h2 id="sb"></h2><p id="sy"></p><p>Arının işi daha da zor. Çünkü çiçek dişi arı gibi kokar.</p><div class="ikili"><button class="dug basla">Yeniden bak</button></div></div>
+</template>
+<script src="ariorkide/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

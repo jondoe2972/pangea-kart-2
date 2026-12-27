@@ -1,0 +1,71 @@
+'use strict';
+const $=(s,e=document)=>e.querySelector(s),FOT=[["Kapak, Madagaskar", "deshawn wilson, Unsplash"], ["Yapraksız baobab", "Grace Anne Bobadilla, Unsplash"], ["Oyun, gece göğü", "Justin Wolff, Unsplash"], ["Oyun, yarasa", "Original photo: אורן פלס Oren Peles Derivative work: User:MathKnight, CC BY 2.5, Wikimedia Commons"], ["Çiçek", "Atamari, CC BY-SA 3.0, Wikimedia Commons"], ["Sunland baobabının kapısı", "SAplants, CC BY-SA 4.0, Wikimedia Commons"], ["Yaşlı gövde", "Francesca Fabian, Unsplash"], ["Baobablar Yolu", "Elle Leontiev, Unsplash"], ["Meyve", "JackyR, CC BY 2.5, Wikimedia Commons"]],OY=2,NOT='Fotoğraflar ekrana göre kırpıldı, bazılarının üst ve alt kenarı uzatıldı. Oyundaki yarasa ve çiçek kendi fotoğraflarından kesildi.';
+const Z=(a,b,c)=>`linear-gradient(#26111f00 ${a}%,#26111fe0 ${b}%,#26111ffa ${c}%)`;
+const S=[
+['kapak','<h1 aria-label="Baobab"><span aria-hidden="true"><i style="--i:0">B</i><i style="--i:1">A</i><i style="--i:2">O</i></span><span aria-hidden="true"><i style="--i:3">B</i><i style="--i:4">A</i><i style="--i:5">B</i></span></h1><div class="alt"><b>Kökleri havada sanırsın</b><p>Afrika’nın ve Madagaskar’ın şişman ağacı. İçine su da doldurdular, bar da açtılar.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x','none'],
+['ters','<h2>Bu ağaç ters mi dikilmiş?</h2><p>Yılın sekiz ayı kadar yapraksız durur. Çıplak dalları köke benzer. Bir Afrika masalında ağaç yerinden sökülüp baş aşağı dikilir.</p><p>İşin aslı susuzluk. Yaprağını döker, gövdesindeki suyla bekler. Büyük bir baobabın içinde 100 tondan fazla su durabilir.</p><p>Gövdesi yağmurda şişer, kurakta incelir.</p>','a',Z(40,60,80)],
+['','','a',''],
+['cicek','<h2>Çiçeği tek gecelik</h2><p>Akşamüstü tomurcuk çatlar. O kadar hızlı açılır ki yaprakların kıpırdadığını gözünle görürsün. Ertesi gün kahverengiye döner, leş gibi kokar.</p><dl><div><dt>Batı Afrika’da kim gelir?</dt><dd>İri meyve yarasaları. Çiçeğe asılıp bal özünü yalarlar.</dd></div><div><dt>Güney Afrika’da?</dt><dd>Yarasa pek uğramaz, işi gece kelebekleri yapar.</dd></div><div><dt>Ya Madagaskar’da?</dt><dd>Oradaki bir türe lemurlar gelir, yüzleri toz içinde kalır.</dd></div></dl>','a',Z(34,54,72)],
+['kapi','<h2>Kapıdan gir, içerisi bar</h2><p>Güney Afrika’daki Sunland baobabının gövdesine 1993’te bir bar kuruldu, 15 kişi sığıyordu. Ağacın o yanı 2017’de çöktü.</p><dl><div><dt>İçi neden boş?</dt><dd>Yaşlı baobab tek gövde değildir. Kökten çıkan gövdeler halka olup kaynaşır, ortası boş kalır.</dd></div><div><dt>Su deposu olur mu?</dt><dd>Sudan’da oldu. Köylüler gövdeyi kuyu gibi oydu, yağmur suyunu kovayla doldurup kurak aylara sakladı.</dd></div></dl>','a',Z(36,56,74)],
+['yas','<h2>Yaşını halkasından okuyamazsın</h2><p>Bazı yıl iki halka yapar, bazı yıl hiç. Yaşını bulmak için odunundaki karbona bakılır.</p><p>Zimbabve’deki Panke 2.400 yılı aşkın yaşadı. O filizlenirken Roma henüz küçük bir şehirdi. 2011’de öldü.</p><p>Yalnız değil. En yaşlı 13 baobabın 9’u 2005’ten sonra öldü ya da en eski gövdesi çöktü. Sebebi hâlâ kesin değil, kuraklık ve ısınmadan şüpheleniliyor.</p>','a',Z(40,60,78)],
+['yol','<h2>Afrika’ya yüzerek geldi</h2><p>Dünyada 8 tür baobab var, 6’sı yalnız Madagaskar’da. Genlerini okuyan bilim insanlarına göre ağaç burada doğdu.</p><p>Bir türü Afrika’ya, biri Avustralya’ya ulaştı. Büyük ihtimalle 12 milyon yıl kadar önce, denizde sürüklenen bitki yığınlarıyla.</p><p>Fotoğraftaki yer Madagaskar’daki Baobablar Yolu. İnsanları gövdelerle kıyasla.</p>','a',Z(52,68,84)],
+['meyve','<h2>Meyvesinin içi pudra</h2><p>Sert kabuğu kırınca ekşi, beyaz, kupkuru bir öz çıkar. Suya karıştırıp içerler. Maymunlar da bayılır, bir adı da “maymun ekmeği”.</p><p>Yaprağı sebze gibi pişer, kabuğundan ip örülür. Kabuğu soyulan baobab ölmez, yarasını kapatır.</p><p>Kuraklıkta filler de gövdesini yer, çünkü odunu sulu.</p><div class="ikili"><button data-git="2">Yarasa ol</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a',Z(34,52,66)]];
+/* geçiş: alttan bir baobab yükselir, dalları açılır, gövdesi şişip ekranı doldurur; yeni sayfa gövdenin içinden görünür */
+const ara=(a,b,x)=>sin(0,1,(x-a)/(b-a));
+let DAL_;const DAL=()=>DAL_||(DAL_=(()=>{const o=[],f=(x,y,a,u,k)=>{const b=[x+Math.cos(a)*u,y+Math.sin(a)*u];o.push([x,y,b[0],b[1],k,a]);if(k<5)for(const s of k?[-1,1]:[-1,0,1])f(b[0],b[1],a+s*(.42+rast(o.length)*.2)+(rast(o.length+9)-.5)*.2,u*(.62+rast(o.length+3)*.14),k+1)};for(const[x,a]of[[-.42,-2.62],[-.16,-1.95],[.16,-1.2],[.42,-.5]])f(x,0,a,.92,1);return o})());
+function govde(e,W,H){const y=yum(ara(0,.52,e)),s=ara(.42,1,e)**2.1,w=W*(.10+.05*y)+s*W*1.05,t=H+30-y*H*.66-s*H*.62;return[w/1,t,y,s]}
+function kes(z,yeni,e,n,W,H){if(!yeni){z.style.setProperty('--k',e*.45);return}const[w,t]=govde(e,W,H),x=W/2,b=H+40,f=n=>n.toFixed(1);z.style.clipPath=`path("M${f(x-w*.86)} ${f(t)}C${f(x-w*1.12)} ${f(t+(b-t)*.3)} ${f(x-w*1.02)} ${f(t+(b-t)*.72)} ${f(x-w*1.45)} ${f(b)}L${f(x+w*1.45)} ${f(b)}C${f(x+w*1.02)} ${f(t+(b-t)*.72)} ${f(x+w*1.12)} ${f(t+(b-t)*.3)} ${f(x+w*.86)} ${f(t)}Q${f(x)} ${f(t-w*.22)} ${f(x-w*.86)} ${f(t)}Z")`;z.style.setProperty('--k',0)}
+function ust(c,e,n,W,H){const[w,t,y,s]=govde(e,W,H);if(y<=0)return;c.save();c.translate(W/2,t+3);c.fillStyle='#26111f';const u=W*.24*(.35+.65*ara(.15,.5,e))+s*W*.5;c.globalAlpha=1-ara(.58,.78,e);const yo=new Path2D;for(const[x0,y0,x1,y1,k]of DAL()){const g=ara(.02+k*.085,.105+k*.085,e);if(g<=0)continue;const ax=kok(x0,u,w),bx=kok(x1,u,w),ay=y0*u,by=y1*u,q=[0,.40,.17,.085,.045,.02],g0=w*q[k],g1=g0+(w*q[k+1]-g0)*g,X=ax+(bx-ax)*g,Y=ay+(by-ay)*g,n=Math.hypot(X-ax,Y-ay)||1,nx=-(Y-ay)/n,ny=(X-ax)/n,eg=(rast(k*7+x1*31)-.5)*n*.22;yo.moveTo(ax+nx*g0,ay+ny*g0);yo.quadraticCurveTo((ax+X)/2+nx*(g0+g1)*.45+nx*eg,(ay+Y)/2+ny*(g0+g1)*.45+ny*eg,X+nx*g1,Y+ny*g1);yo.lineTo(X-nx*g1,Y-ny*g1);yo.quadraticCurveTo((ax+X)/2-nx*(g0+g1)*.45+nx*eg,(ay+Y)/2-ny*(g0+g1)*.45+ny*eg,ax-nx*g0,ay-ny*g0);yo.closePath();yo.moveTo(X+g1,Y);yo.arc(X,Y,g1,0,Math.PI*2,true);yo.closePath();if(k===1){yo.moveTo(ax+g0,ay);yo.arc(ax,ay,g0,0,Math.PI*2,true);yo.closePath()}}
+c.fill(yo);c.restore();/* gövdenin kenarı */c.save();c.globalAlpha=1-ara(.8,1,e);c.strokeStyle='#26111f';c.lineWidth=5;const x=W/2,b=H+40;for(const q of[-1,1]){c.beginPath();c.moveTo(x+q*w*.86,t);c.bezierCurveTo(x+q*w*1.12,t+(b-t)*.3,x+q*w*1.02,t+(b-t)*.72,x+q*w*1.45,b);c.stroke()}c.restore()}
+const kok=(x,u,w)=>x*u+Math.sign(x)*Math.min(1,Math.abs(x)/.42)*Math.max(0,w*.72-.42*u);
+/* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
+const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
+S.forEach(([f,h,yer,g],i)=>{const z=document.createElement('section'),m=i===OY?document.createElement('canvas'):new Image;if(i===OY)m.id='oyun';else m.alt='';z.className=yer;z.style.zIndex=20-i;if(g)z.style.setProperty('--g',g);z.append(m);
+  const t=document.createElement('article');t.innerHTML=i===OY?$('#oyunyazi').innerHTML:h;z.append(t);sah.append(z);L.push({z,m,f,t});yol.append(document.createElement('i'))});
+const gec=document.createElement('canvas'),kx=gec.getContext('2d');gec.id='gec';sah.append(gec);
+const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,behavior:yumusak?'smooth':'instant'})}};
+const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
+function ciz(){
+  const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
+  const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
+}
+addEventListener('resize',()=>{KB.p=-1});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(b)KB.git(+b.dataset.git,Math.abs(+b.dataset.git-KB.p)<1.5)});
+$('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Fotoğraflar</h2><p>${NOT}</p><ul></ul>`;FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
+$('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
+const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
+/* ---- yarasa: dokun kanat çırp, çiçekten çiçeğe toz taşı ---- */
+const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',x:0,y:0,v:0,k:0,yol:0,F:[],toz:[],n:0,z:0,kanat:0};let W=0,H=0,gd=1;
+const res=f=>{const i=new Image;i.src=KLS+'/'+f+'.webp';return i},BG=res('oyun'),YA=res('yarasa'),CI=res('cicek-k');
+const N=9,HIZ=175,ARA=235;
+function mod(m){U.mod=K.dataset.mod=m;const o=m==='oyna';yol.style.overflowY=o?'hidden':'';yol.style.touchAction=o?'none':''}
+function kur(){U.F=[];for(let i=0;i<N;i++){let h=.30+rast(i*3.7+U.tur*5.1)*.36;if(i){const p=U.F[i-1].h;h=Math.min(p+.24,Math.max(p-.24,h))}U.F.push({x:W*1.35+i*ARA,h,al:0,s:rast(i+4)*6})}}
+function basla(){U.tur=(U.tur||0)+1;Object.assign(U,{y:H*.42,v:-120,yol:0,n:0,z:0,k:0,toz:[]});kur();$('#tsy').textContent=0;KB.git(OY);mod('oyna')}
+function bitir(){if(U.mod==='bitti')return;mod('bitti');const n=U.n;$('.sonuc h2',K).textContent=n>=N?'Hiçbirini kaçırmadın':n>1?`${n} çiçeğe uğradın`:n?'Bir çiçeğe uğradın':'Bu gece çiçekler bekledi';
+$('.sonuc p',K).textContent=(n>1?`${N} çiçekten ${n}’${['','','sine','üne','üne','ine','sına','sine','ine','una'][n]} değdin. İlkinde toza bulandın, ${n-1===1?'birini':n-1+' tanesini'} aşıladın. `:'')+'Aşılanan çiçek aylar sonra kadife kabuklu, iri bir meyveye döner. Yarasa gelmezse çiçek sabah boşuna düşer.'}
+KB.gec=()=>{if(U.mod==='oyna'){bitir();return true}};
+K.addEventListener('click',e=>{if(e.target.closest('.basla')){e.stopPropagation();basla()}});
+function cirp(){if(U.mod!=='oyna')return;U.v=-330;U.kanat=1}
+document.addEventListener('pointerdown',e=>{if(U.mod==='oyna'&&!e.target.closest('button'))cirp()});
+document.addEventListener('keydown',e=>{if(U.mod==='oyna'&&(e.key===' '||e.key==='Enter')){e.preventDefault();cirp()}});
+const TEP=()=>H*.10,TAB=()=>H*.86;
+function yarasa(c,x,y,b,a,k){if(!YA.naturalWidth)return;const w=b*YA.naturalWidth/YA.naturalHeight;c.save();c.translate(x,y);c.rotate(a);/* kanat ekseni ~48 derece */c.rotate(.86);c.scale(.74+.26*Math.cos(k),1-.10*Math.sin(k));c.rotate(-.86);c.drawImage(YA,-w*.53,-b*.60,w,b);c.restore()}
+function cicek(c,f,x,t){const y=f.h*H,s=Math.sin(t*1.3+f.s)*.05;c.save();c.translate(x,0);c.rotate(s*.5);c.strokeStyle='#5c6b3a';c.lineWidth=4;c.beginPath();c.moveTo(0,-20);c.quadraticCurveTo(8,y*.5,0,y-52);c.stroke();c.strokeStyle='#8da05a';c.lineWidth=1.4;c.stroke();if(f.al){const g=c.createRadialGradient(0,y,4,0,y,80);g.addColorStop(0,`rgba(255,236,170,${.55*f.al})`);g.addColorStop(1,'rgba(255,236,170,0)');c.fillStyle=g;c.fillRect(-90,y-90,180,180)}const b=128*(1+.12*f.al*Math.sin(Math.min(1,f.al)*3.1)),w=b*CI.naturalWidth/CI.naturalHeight;if(CI.naturalWidth)c.drawImage(CI,-w*.42,y-b*.52,w,b);c.restore()}
+function oyunCiz(d){const c=ox;c.setTransform(gd,0,0,gd,0,0);if(!BG.naturalWidth)return;U.t=(U.t||0)+d;const k=Math.max(W/BG.naturalWidth,H/BG.naturalHeight)*1.12,kx_=Math.min(1,U.yol/2600);c.drawImage(BG,(W-BG.naturalWidth*k)*kx_,(H-BG.naturalHeight*k)/2,BG.naturalWidth*k,BG.naturalHeight*k);
+/* yer: uzak ağaç çizgisi */c.fillStyle='#0c0713';c.beginPath();c.moveTo(0,H);for(let x=0;x<=W+8;x+=8){const q=(x+U.yol*.35)/46;c.lineTo(x,H*.905-14*Math.abs(Math.sin(q))*Math.sin(q*.37)**2-5*rast(Math.floor((x+U.yol*.35)/8)))}c.lineTo(W,H);c.fill();
+if(U.mod==='bekle'){if(!U.F.length){U.tur=1;kur()}cicek(c,{h:.30,s:1,al:0},W*.74,U.t);yarasa(c,W*.33+Math.sin(U.t*.8)*12,H*.36+Math.sin(U.t*2.2)*14,190,-.1,U.t*7);return}
+if(U.mod==='oyna'){U.yol+=HIZ*d;U.v+=820*d;U.y+=U.v*d;if(U.y<TEP()){U.y=TEP();U.v=Math.max(0,U.v)}if(U.y>TAB()){U.y=TAB();U.v=-250;U.kanat=1}
+const bx=W*.30;for(const f of U.F){const x=f.x-U.yol,y=f.h*H;if(f.al===0&&Math.hypot(x-bx,(y-U.y)*.95)<62){f.al=.01;U.n++;$('#tsy').textContent=U.n;if(navigator.vibrate)navigator.vibrate(14);for(let i=0;i<26;i++)U.toz.push([bx+30+(Math.random()-.5)*50,U.y+(Math.random()-.5)*60,(Math.random()-.7)*120,(Math.random()-.5)*110,1])}if(f.al)f.al=Math.min(1,f.al+d*3)}
+if(U.n&&Math.random()<.35)U.toz.push([bx-10,U.y+10+(Math.random()-.5)*36,-70-Math.random()*60,20*Math.random(),.8]);
+const son=U.F[N-1].x-U.yol;if(son<-90)bitir()}
+for(const f of U.F){const x=f.x-U.yol;if(x>-110&&x<W+110)cicek(c,f,x,U.t)}
+if(U.kanat>0)U.kanat=Math.max(0,U.kanat-d*2.2);U.z+=d*(U.kanat>0?26:9);if(U.mod==='oyna')yarasa(c,W*.30,U.y,150,Math.max(-.35,Math.min(.4,U.v/900)),U.z);
+for(const p of U.toz){p[0]+=p[2]*d;p[1]+=p[3]*d;p[3]+=50*d;p[4]-=d*1.1;c.fillStyle=`rgba(255,226,140,${Math.max(0,p[4])})`;c.beginPath();c.arc(p[0],p[1],1.8,0,7);c.fill()}U.toz=U.toz.filter(p=>p[4]>0);
+if(U.mod==='oyna'){const g=c.createLinearGradient(0,0,0,H*.16);g.addColorStop(0,'#26111fc0');g.addColorStop(1,'#26111f00');c.fillStyle=g;c.fillRect(0,0,W,H*.16)}}
+hazir=i=>{if(U.mod==='oyna'&&i!==OY)mod('bekle')};
+function olc(){gd=Math.min(2,devicePixelRatio||1);W=yol.clientWidth;H=yol.clientHeight;O.width=W*gd;O.height=H*gd;if(U.mod!=='oyna')U.F=[]}
+mod('bekle');olc();addEventListener('resize',olc);let once=0;
+(function don(z){const d=Math.min(.05,(z-once)/1000||0);once=z;ciz();if(!document.hidden&&Math.abs(KB.p-OY)<1)oyunCiz(d);requestAnimationFrame(don)})(0);
+yol.focus({preventScroll:true});

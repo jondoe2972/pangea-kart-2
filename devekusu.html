@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Devekuşu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Red+Hat+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="devekusu/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Devekuşu"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Yarış"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="pist"><div>Devekuşu<i><u id="pd"></u></i><s id="md">0 m</s></div><div>Sen<i><u id="ps"></u></i><s id="ms">0 m</s></div></div>
+  <div class="alt"><h2 id="kb">Onunla 100 metre yarış</h2><p id="ky">Koşmak için sol ve sağ düğmelere sırayla, elinden geldiğince hızlı bas.</p><button class="dug basla">Yarışı başlat</button></div>
+  <div class="ayaklar" hidden><button data-a="0">Sol</button><button data-a="1">Sağ</button></div>
+</template>
+<script src="devekusu/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

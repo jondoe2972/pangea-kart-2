@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Tower Bridge</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tower/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Tower Bridge"></main>
+  <div id="sahne"></div>
+  <div id="gaz" hidden role="button" tabindex="0" aria-label="Gaz: basılı tut"><b>Gaz</b><span>basılı tut</span></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Sen de atla</h2><p>Basılı tutunca gaz verirsin. Az gelirse nehre düşersin, çok gelirse kuleye çarparsın. Her seferinde köprü biraz daha açılır.</p><button class="dug basla">Otobüse bin</button></div>
+  <div class="ust"><b class="hiz">19</b><span>km/sa</span><em class="sev"></em></div>
+  <div class="sonuc"><h2></h2><p></p><button class="dug basla"></button></div>
+</template>
+<script src="tower/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

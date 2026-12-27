@@ -1,0 +1,61 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#1e0818;overflow:hidden;overscroll-behavior:none}
+body{font:500 16.5px/1.5 "Be Vietnam Pro",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;background:#1e0818}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+#gec{position:absolute;inset:0;width:100%;height:100%;z-index:50}
+h1,h2{line-height:1}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(11cqw,6cqh);letter-spacing:-.035em;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:400 23px/1.1 "Milonga",serif;color:#ffb3e4}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#ffffff}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=oyna] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:90px 7cqw max(30px,4.6cqh);background:linear-gradient(#1e081800,#1e0818f0 40%)}.sonuc{animation:gel .6s both}@keyframes gel{from{opacity:0;transform:translateY(20px)}}.dug{margin-top:16px}
+.ust{position:absolute;left:7cqw;top:max(20px,3.4cqh);text-shadow:0 1px 10px #04101a}.var{font:400 min(38cqw,18cqh)/.86 "Milonga",serif;font-variant-numeric:tabular-nums}.ust span{font-weight:600;margin-left:8px;font-size:19px}
+#el{position:absolute;inset:80px 0 0;z-index:3;touch-action:none;cursor:pointer}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#1e0818f7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i,.sonuc{animation:none}}
+/* Arı orkidesi */
+#k{color:#fff6fb}
+section::after{background:#14030f}
+h2,.var,h1,dt{font-family:"Milonga",serif;font-weight:400}
+h2{font-size:min(11.2cqw,5.4cqh);line-height:1.04;margin:0 0 11px;text-wrap:balance;color:#fff}
+article p+p{margin-top:9px}article p{font-size:min(16.5px,2.02cqh);line-height:1.5;font-weight:500}
+b{font-weight:700;color:#ffb3e4}
+#kaydir{font-weight:700;font-size:17px}
+dl{gap:min(12px,1.4cqh)}dt{font-size:min(23px,2.75cqh);line-height:1.1;color:#ffb3e4}dd{font-size:min(15.5px,1.88cqh);line-height:1.42;margin-top:2px}
+.ikili button,.dug{background:#d6f04a;color:#1d2600;font-weight:700}.ikili button+button{background:#ffffff24;color:#fff}
+#kapat{filter:none;background:#ffffffb8;border-radius:50%;color:#1e0818}#k.ak>#kapat{background:#1e081880;color:#fff}
+section.x article{inset:0}
+.alt{position:absolute;left:7cqw;right:7cqw;bottom:max(30px,4.6cqh)}.yuk{position:absolute;left:7cqw;right:7cqw;top:max(26px,4.2cqh)}.yuk h2{padding-right:50px}
+/* kapak */
+h1{position:absolute;left:6cqw;right:0;top:max(24px,4cqh);margin:0;color:#fff;line-height:.86}h1 span{display:block}
+h1 .a{font-size:min(45cqw,22cqh)}h1 .o{font-size:min(20.4cqw,10cqh);margin:.06em 0 0 .06em}
+.gor h1 .a{animation:ac 1.1s cubic-bezier(.2,.7,.2,1) both}.gor h1 .o{animation:ac 1.2s .25s cubic-bezier(.2,.7,.2,1) both}@keyframes ac{from{clip-path:inset(-20% 100% -20% -10%)}to{clip-path:inset(-20% -10% -20% -10%)}}
+.kapakk p{font-size:min(18px,2.2cqh)}
+/* oyun: arı gözü */
+.gozlu{background:#1e0818}#oyun{display:none}
+#mercek{position:absolute;left:50%;top:46.5%;width:min(86cqw,48cqh);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;z-index:1;box-shadow:0 0 0 6px #3a1530,0 0 70px #ffb3e42e;background:#2a0c22}
+#mercek i{position:absolute;inset:0;background-size:100% 500%;opacity:0;transition:opacity .38s linear}#mercek i.v{opacity:1}
+[data-mod=bekle]~#mercek,.gozlu.bek #mercek{top:32%}
+.gozlu article{z-index:4}.gozlu::before{z-index:0}
+.once,.sonuc{background:linear-gradient(#1e081800,#1e0818f5 26%);padding-top:80px}
+.ust{left:7cqw;right:78px}.ust p{font-size:min(25px,3cqh);line-height:1.14;font-family:"Milonga",serif}.ust .say{font:600 15px/1.3 "Be Vietnam Pro",sans-serif;opacity:.8;margin-top:4px}
+.sec{position:absolute;left:7cqw;right:7cqw;bottom:max(34px,5cqh);gap:12px}[data-mod=oyna]>.sec{display:flex!important}.sec button{flex:1;height:64px;border-radius:32px;font-weight:700;font-size:20px;background:#fff;color:#1e0818}.sec button+button{background:#ffb3e4}.sec.kapali button{opacity:.28}
+.sonuc h2{font-size:min(12cqw,5.8cqh)}.sonuc .ikili{margin-top:14px}.sonuc .ikili button{margin:0}
+@media(prefers-reduced-motion:reduce){.gor h1 span{animation:none!important}}

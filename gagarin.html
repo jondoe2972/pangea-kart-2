@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Yuri Gagarin</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tektur:wght@800&family=Geologica:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gagarin/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Yuri Gagarin"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Nabız alanı"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Kalkışa yarım saat kala nabzı 64’tü</h2><p>Yakıt dolu bir roketin tepesinde oturuyordu. Kalbi ise evde dinlenen biri gibi atıyordu.</p><p>Seninki şu an kaç?</p><button class="dug basla">Nabzımı ölç</button></div>
+  <div class="ust"><div class="nab"><div class="yuk"><h2>Parmağını boynuna koy</h2><p>Kalbinin her atışında kırmızı düğmeye bas.</p></div><button class="kalpbtn"><span id="kac0">BAS</span></button><p class="bilgi" id="bilgi">10 atış yeter</p></div></div>
+  <div class="sonuc"><div class="sayi"><div><strong id="ben">0</strong><span>Sen</span></div><div><strong>64</strong><span>Gagarin</span></div></div><h2 id="sb"></h2><p id="sy"></p><div class="ikili"><button class="dug" id="paylas">Paylaş</button><button class="dug basla">Yeniden ölç</button></div></div>
+</template>
+<script src="gagarin/kart.js"></script>
+<script src="paylas.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+#k{background:#120500;color:#fff4e0;font:500 20px/1.34 "Barlow Semi Condensed",system-ui,sans-serif}.s{background:#120500}
+h1,h2,h3,.zam b{font-family:"Grenze Gotisch","Barlow Semi Condensed",serif;font-weight:900;line-height:.9}
+h2{font-size:min(13.4vw,8.6vh,84px)}@media(min-aspect-ratio:3/4){h2{font-size:min(8.4vh,76px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.4}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 4px #000)}
+canvas.at{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#ciz canvas{touch-action:none}
+#kapak h1{position:absolute;z-index:2;left:0;right:0;top:max(92px,15vh);text-align:center;font-size:min(23.5vw,17vh,190px);line-height:.80;color:transparent;pointer-events:none}.glsiz#kapak h1{color:#ffb13d}#kapak p{position:absolute;z-index:2;left:0;right:0;bottom:28px;text-align:center;padding:0 60px;font-weight:600;font-size:21px;text-shadow:0 1px 8px #000}
+.ub{position:absolute;z-index:2;left:0;right:0;top:0;padding:63px 24px 10px;pointer-events:none}.ub p{margin-top:8px;text-wrap:balance;text-shadow:0 1px 6px #000,0 0 18px #000}#yak h2,#ciz h2{color:#ffc35c;text-shadow:0 2px 12px #000b}
+.dg{position:absolute;z-index:3;left:18px;right:112px;bottom:15px;display:flex;gap:8px}.dg input{min-width:0;flex:1 1 90px;width:90px;height:52px;border-radius:3px;border:0;background:#f4ead2;color:#1b2a63;padding:0 12px;font:700 27px/1 Caveat,cursive;outline:none;-webkit-user-select:text;user-select:text}.dg input::placeholder{color:#1b2a63;opacity:.6}.d{min-height:52px;padding:0 17px;border-radius:3px;background:#ffb52e;color:#2a0c00;font:800 19px/1 "Barlow Semi Condensed",sans-serif;white-space:nowrap}.d:active{scale:.96}
+/* pano: yanık kâğıt kenarı */
+.pn{padding:0 24px;--ky:polygon(0 24px,4% 15px,9% 23px,13% 8px,19% 19px,25% 11px,30% 26px,37% 13px,43% 21px,50% 5px,56% 18px,62% 12px,69% 25px,75% 10px,82% 20px,88% 7px,94% 22px,100% 12px,100% 100%,0 100%)}.pn::before,.pn::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--c1,#6e1500);clip-path:var(--ky)}.pn::after{z-index:-2;background:#ff8a1c;transform:translateY(-5px);filter:none}
+.alt .pn{padding-top:38px;padding-bottom:70px}#sss h2{margin-top:5px}.ust .pn{padding-top:63px;padding-bottom:42px}.ust .pn::before,.ust .pn::after{transform:scaleY(-1)}.ust .pn::after{transform:scaleY(-1) translateY(-5px)}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 30px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) + 30px)}
+#kim{--c1:#7b4a1e}#inen{--c1:#14264d}#son1{--c1:#3d0f2a}#son{--c1:#8a1c00}
+#akraba{background:#2a0a04}#akraba article{margin-bottom:16px}#akraba article img{height:min(46vw,230px)}#akraba h3{font-size:min(9vw,38px);color:#ffc35c}
+#zaman{background:#3a1408}.zam li{display:grid;grid-template-columns:min(29vw,124px) 1fr;gap:10px;margin-bottom:min(14px,1.9vh)}.zam b{font-size:min(8.8vw,38px);color:#ffb52e;line-height:.95}
+#sss{background:#5a1200;--st:max(112px,min(29vw,142px))}.sss button::after{background:#ffb52e;border-radius:50% 0 50% 50%;rotate:-45deg}
+#liste{background:#120500}#liste button{font:900 min(27px,3.5vh)/1 "Grenze Gotisch",serif}#liste [aria-current=true]{color:#ffb52e}#kaynak{background:#120500}#kaynak h3{font-size:34px;color:#ffb52e}
+@media(max-width:360px){#k{font-size:18px}.dg{left:12px;right:104px;gap:6px}.d{padding:0 11px;font-size:16px}#kapak p{font-size:18px}.dg input{font-size:22px}}
+
+#sss h2{white-space:nowrap}@media(max-width:360px){#sss h2{font-size:10.6vw}}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Dev bambu</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Afacad:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="bambu/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Dev bambu"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label=""></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+<div class="once"><h2>Seni kaç günde geçer?</h2><p>Boyunu seç ve yanında büyüyen bambuyu izle.</p><button class="dug" id="bas">Boyumu seç</button></div><div class="ust"><div id="byu"><div id="boyl"><div><small>Boyun</small><b id="cm"></b></div><input type="range" id="ky" min="60" max="210" step="1" aria-label="Boyun, santimetre"><button class="dug" id="buy">Bambuyu büyüt</button></div><div id="say"><small>Geçen süre</small><b id="sr"></b></div></div></div><div class="sonuc"><h2 id="scv"></h2><p id="sz"></p><div class="dibi"><button class="dug paylas">Paylaş</button><button class="dug" data-git="3">Devam</button><button class="dug baska">Yeniden</button></div></div>
+</template>
+<script src="bambu/kart.js"></script>
+<script src="paylas.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

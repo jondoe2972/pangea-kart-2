@@ -1,0 +1,94 @@
+'use strict';
+/* Pamuk */
+const B=(r,m)=>`<div class="b"><b>${r}</b><p>${m}</p></div>`;
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" ${id==='kapak'?'src':'data-src'}="pamuk/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const F=(f,alt)=>`<img class="f f2" data-src="pamuk/${f}.webp" alt="${alt}">`;
+Kur('pamuk','M12 21v-6M12 15c-5 0-8-3-7-6 1-2 3-2 4-1 0-3 1-5 3-5s3 2 3 5c1-1 3-1 4 1 1 3-2 6-7 6z',[
+Y('kapak','Pamuk','kapak','Açık gökyüzünün altında, beyaz kozalarla dolu bir pamuk tarlası','<h1><img id="ad" src="pamuk/baslik.webp" alt="Pamuk"></h1>','<p class="yan">Pamuklu tişörtün bir tarlada büyüdü. Her pamuk lifi, tohumun üstünde uzayan tek bir hücredir.</p>'),
+['cek','Kozadan ip çek',{ek:'bel',html:`<canvas id="ip" data-tut="yan" role="img" aria-label="Açılmış bir pamuk kozası. Yana çekince lifler bükülüp ip olur, ip kumaşa, kumaş tişörte dönüşür."></canvas><img id="yedek" class="f" alt="Açılmış bir pamuk kozası" data-src="pamuk/ipzemin.webp"><div class="yz"><div class="u" aria-live="polite"><h2 id="gb"></h2><p id="gs"></p></div></div><div id="say" aria-hidden="true"><b></b><span></span></div><small class="et" id="cet">Canlandırma. Koza ve tişört gerçek fotoğraftan.</small>`}],
+Y('lif','Pamuk aslında nedir?','acik','Kabuğu yarılmış bir pamuk kozası, içinden beyaz lif yumakları taşıyor','<h2>Pamuk aslında nedir?</h2><p>Beyaz yumak çiçek değildir. Pamuk bitkisinin olgunlaşıp açılmış meyvesidir. Bu meyveye koza denir.</p>',B('500.000’den çok lif','Tek bir kozada yaklaşık yarım milyon ile 750 bin arasında lif vardır.')+B('2-3 santimetre','Çoğu lif bu boydadır. Tek bir hücre için bu dev bir uzunluktur.')),
+Y('cicek','Çiçeği neden renk değiştirir?','cicek','Krem beyazı yapraklı bir pamuk çiçeği','<h2>Çiçeği neden renk değiştirir?</h2>','<div class="iki">'+B('İlk gün krem','Çiçek sabah açılır. Böcekler o gün gelir.')+B('Ertesi gün pembe','Taç yapraklarda antosiyanin adlı boya birikir. Çiçek solar ve düşer.')+'</div><p>Bunun bitkiye ne kazandırdığı kesin bilinmiyor. Bir görüşe göre renk, böcekleri yeni açılan çiçeklere yönlendirir.</p>','Çiçek gerçek, pembe rengi temsilî.',F('pembe','Aynı çiçek pembeleşmiş')),
+['koza','Koza nasıl patlar?',{ek:'bel',html:`<h2>Koza nasıl patlar?</h2>${[['koza','Kapalı, kızıl yeşil bir pamuk kozası','Büyür','Çiçek düşünce koza şişer. İçinde lifler ilk üç hafta uzar, sonra kalınlaşır.'],['catlak','Yarılmaya başlamış koza, aralıktan beyaz lifler görünüyor','Kurur ve çatlar','Çiçekten yaklaşık <span class="tk">50-60</span> gün sonra kabuk kurur ve dikiş yerlerinden yarılır.'],['acik','Tamamen açılmış koza, lifler dışarı taşmış','Kabarır','Sıkışık lifler kuruyunca kabarıp dışarı taşar. Hasat bundan sonra başlar.']].map(([f,a,b,m],i)=>`<div class="kat k${i}"><img data-src="pamuk/${f}.webp" alt="${a}">${B(b,m)}</div>`).join('')}`}],
+Y('su','Bir tişört ne kadar su ister?','ozbek','Özbekistan’da bir pamuk tarlasında açılmış beyaz koza ve yanında yeşil kozalar','<h2>Bir tişört ne kadar su ister?</h2>'+B('Yaklaşık 2.500 litre','En çok kullanılan tahmin budur. Tarladaki yağmur ve sulama ile kirlenen su da hesaba katılır.'),B('Neden kesin değil?','Yağmurla büyüyen tarla az sulanır, kurak yerde çok su gerekir. Bu yüzden tahminler birbirinden çok farklıdır.')+B('Aral Gölü','Gölü besleyen iki ırmağın suyu, başta pamuk, tarlalara çevrildi. Göl büyük ölçüde kurudu.'),'Özbekistan, 2009'),
+Y('giyim','İnsan ne zamandır pamuk giyiyor?','peru','Sarı zemin üstüne siyah ve kiremit renkli hayvanlar dokunmuş eski bir Peru kumaşı','<h2>İnsan ne zamandır pamuk giyiyor?</h2><p>En az 6.000 yıldır. Birbirinden uzak iki halk, pamuk ipini ayrı ayrı buldu.</p>',B('Bugünkü Pakistan','Mehrgarh’da 7.000 yıldan eski bir bakır boncuğun içinde pamuk ipliği kaldı. İpliği bakırın pası korudu.')+B('Peru','Huaca Prieta’da 6.000 yıldan eski, maviye boyanmış pamuklu kumaş bulundu.'),'Peru, 12-15. yüzyıl. Pamuk ve alpaka benzeri yün.'),
+Y('circir','Çırçır makinesi neyi değiştirdi?','circir','Müzede, silindirleri ve dişli çarkı görünen küçük ahşap çırçır makinesi','<h2>Çırçır makinesi neyi değiştirdi?</h2><p>Lifi tohumdan ayırmak çok yavaş bir işti. Eli Whitney 1793’te bunu hızlandıran makineyi yaptı.</p>',B('Yarım kilodan 23 kiloya','Bir kişi elle günde yaklaşık yarım kilo pamuk temizlerdi. Makineyle bu 23 kiloya çıktı.')+B('Kölelik büyüdü','Makine pamuk tarlalarını çoğalttı, pamuğu köleleştirilmiş insanlar topladı. ABD’de sayıları 1790’da 700 bine yakındı, 1860’ta 4 milyona yaklaştı.'),'Müzedeki makine modeli, ABD'),
+Y('turkiye','Türkiye’de nerede yetişir?','harran','Uzaydan Harran Ovası: yüzlerce yeşil tarla ve ortalarında Harran','<h2>Türkiye’de nerede yetişir?</h2>',B('Harran Ovası','Şanlıurfa, Türkiye pamuğunun yaklaşık yüzde 40’ını verir. Fırat’ın suyu gelince ova yeşerdi.')+B('Söke ve Ege','Söke Ovası, Ege pamuğunun en bilinen yeridir.')+B('Çukurova','1980’lerde pamuk denince ilk burası akla gelirdi. Bugün payı daha küçüktür.'),'Harran, uzaydan. Ağustos 2024','<i id="har">Harran</i>'),
+['soru','Merak edilenler',{ek:'bel',html:`<img class="f" alt="Gün batımında pembe gökyüzünün altında pamuk tarlası" data-src="pamuk/son.webp"><div class="yz"><div class="a"><h2>Merak edilenler</h2><div class="kay sss">${[['Paranın içinde pamuk var mı?','Evet. Türk lirasının kâğıdı yüzde 100 pamuk lifidir. Avro da pamuktan yapılır. Dolar yüzde 75 pamuk, yüzde 25 ketendir.'],['Pamuk hep beyaz mı olur?','Hayır. Kahverengi ve yeşil lifli pamuklar da vardır. Peru’da eskiden beri yetiştirilir. Bu kumaşa boya gerekmez.'],['Ay’da pamuk filizlendi mi?','Evet. Ocak 2019’da Çin’in Chang’e 4 aracında, kapalı bir kutuda bir pamuk tohumu filizlendi. Ay gecesinin soğuğunda öldü.'],['Tohumu ne işe yarar?','Yağı çıkarılır, kalan küspesi hayvan yemi olur. Tohumun bir bölümü yeniden ekilir.'],['Tişört pamuğu neden esner?','Tişört kumaşı ilmek ilmek örülür. İlmekler çekilince uzar, bırakınca toparlanır.']].map(([q,a])=>`<button aria-expanded="false">${q}</button><div><p>${a}</p></div>`).join('')}</div><button class="i" id="kay">Kaynaklar ve fotoğraflar</button></div></div>`}]
+],{k:['Texas Üniversitesi, Cotton Genomics: lifin tek hücre oluşu, kozadaki lif sayısı','UC Davis, Rost Laboratuvarı: pamuk çiçeği, lifi ve kozası','Annals of Botany / PMC2759220: lif gelişimi ve boyu','International Journal of Molecular Sciences, 2022, 23, 10137 ve PLoS ONE, 2013, 8, e72364: çiçek rengi','Florida Üniversitesi (AG235) ve Missouri Üniversitesi (G4268) tarım yayınları: kozanın gelişimi','Bayer Crop Science koza ağırlığı denemesi: koza başına 1,45-1,83 gram lif','Chapagain ve Hoekstra (UNESCO-IHE), UCSB Bren Okulu ve UNCCD: tişörtün su ayak izi','NASA Earth Observatory: Aral Gölü','Moulherat ve ekibi, Journal of Archaeological Science, 2002: Mehrgarh boncuğu','Splitstoser ve ekibi, Science Advances, 2016: Huaca Prieta kumaşları','ABD Ulusal Arşivi ve OpenStax U.S. History: çırçır makinesi; CUNY, ABD nüfus sayımları','Tarım ve Orman Bakanlığı TEPGE pamuk raporları, Ankara Üniversitesi açık ders notları, Anadolu Ajansı: Türkiye’de pamuk','TCMB, Alman Bankalar Birliği, ABD Basım Bürosu (BEP): banknot kâğıdı','MIT Lemelson ve PieceWork: renkli pamuk','NPR ve Dawn, Ocak 2019: Ay’daki pamuk filizi','Feedipedia ve ABD Ulusal Pamuk Tohumu Ürünleri Birliği (NCPA): tohumun yağı ve küspesi'],
+n:'Hesaplar yaklaşıktır. İp: 1,6 gram lif, yüzde 10 eğirme kaybı, kilometresi 19,7 gram gelen ince tişört ipliği; sonuç yaklaşık 73 metre. Kumaş: 1,45 gram lif, metrekaresi 150 gramlık kumaş; sonuç yaklaşık 10 × 10 santimetre. Tişört: 150 gram; sonuç yaklaşık 100 koza. Canlandırmada ip ve ilmekler olduğundan çok daha kalın ve seyrek gösterildi.',
+f:['Kapak: roy.luck, Wallis yakınları, Teksas, 2012, Flickr, CC BY 2.0','İp çekilen koza: t-mizo, Matsudo, Japonya, 2011, Flickr, CC BY 2.0','Çatlayan ve açılmış koza: Drew Avery, ABD Ulusal Arboretumu, 2009, Flickr, CC BY 2.0','Kapalı koza: a m lewis, ABD Ulusal Arboretumu, 2010, Flickr, CC BY 2.0','Çiçek: TANAKA Juuyoh (田中十洋), Japonya, 2008, Flickr, CC BY 2.0','Özbekistan’daki koza: abbeyman2002, 2009, Flickr, CC BY 2.0','Tişört: Tim Sheerman-Chase, 2013, Flickr, CC BY 2.0','Kumaş: Chimú tuniği parçası, Peru, 12-15. yüzyıl, Metropolitan Müzesi 1979.206.395, CC0','Çırçır makinesi modeli: ellenm1, The Henry Ford müzesi, 2010, Flickr, CC BY 2.0','Harran Ovası: işlenmiş Copernicus Sentinel-2 verisi, 19 Ağustos 2024','Gün batımı: kateausburn, Maules Creek, Avustralya, 2012, Flickr, CC BY 2.0'],
+fn:'Fotoğraflar kırpıldı, Flickr fotoğrafları büyütülüp keskinleştirildi. İp çekilen koza fotoğrafının üstü ve altı bulanık olarak uzatıldı. Tişörtün sırtındaki baskı silindi, zemini çıkarıldı, rengi beyazlatıldı. Çiçeğin pembe hâli aynı fotoğrafın renklendirilmesidir. Kapaktaki yazı bilgisayarda lif lif çizildi.'});
+let M;const SK=!!sakin,cip=$('#ip'),G=new Iplik(cip),glv=!!G.g;
+if(!glv){cip.hidden=true;$('#say').hidden=true;$('#cet').textContent='Matsudo, Japonya'}else $('#yedek').remove();
+const sy=$('#say b'),sa=$('#say span');
+/* ---- büyük etkileşim. ev 0 çek, 1 ör, 2 tişört */
+const YZ=[['Bir kozadan ip çek','Tişörtün ipi bu liflerin bükülmesiyle olur. Pamuğa dokun ve yana çek.'],['Lifler bükülüp ip oluyor','Tek bir kozadan yaklaşık 70 metre ince tişört ipi çıkar. Çekmeyi sürdür.'],['Şimdi bu ipi ör','Tişört kumaşı ilmek ilmek örülür. Parmağını sağa sola götür.'],['Avuç içi kadar kumaş','Bir kozanın ipinden 10 × 10 santimlik kumaş çıkar.'],['Bir tişört, 100 koza','Bir tişört için yaklaşık 100 koza gerekir. Bu sayıya sırt ve kollar da girer.']];
+const S={hazir:0,or:1,ev:0,yz:-1,
+ yaz(n){if(this.yz===n)return;const ilk=this.yz<0;this.yz=n;if(ilk){$('#gb').textContent=YZ[n][0];$('#gs').textContent=YZ[n][1]}else{dal($('#gb'),YZ[n][0]);dal($('#gs'),YZ[n][1])}},
+ bastan(){Object.assign(this,{ev:0,t:0,ce:0,hz:0,kay:0,cik:0,p:0,sg:0,q:0,mi:0,bos:0,tut:0,yz:-1,ses:0,sir:0,fx:0,B:null,ck:0,al:0});this.yaz(0);sy.textContent='';sa.textContent='';$('#say').classList.remove('g');$('#cek').classList.remove('ac')},
+ boyut(){if(!glv||!M)return;G.boy(M.W,M.H,Math.min(devicePixelRatio||1,2)*this.or)},
+ async yukle(){if(this.hazir||!glv)return;const k=$('#kapak .f');await(k.complete?0:new Promise(o=>k.onload=o));await G.yukle(k);this.hazir=1},
+ cek(dx){if(this.ev===2)return;this.ce+=Math.abs(dx);this.hz=this.hz*.6+Math.abs(dx)*.4;this.bos=0;this.al=1;const t=performance.now();if(t-this.ses>95&&Math.abs(dx)>1.5){this.ses=t;this.ev?Ses.vur(1500+R()*500,3,.03,.05,'bandpass'):Ses.vur(500+Math.min(900,Math.abs(dx)*30),.7,.05,.22,'bandpass',0,300)}},
+ adim(dt){const W=M.W;this.t+=dt;this.bos+=dt;if(!this.tut)this.ce+=this.hz*Math.min(1,dt*9),this.hz*=Math.exp(-dt*3.2);
+  /* parmak durunca iş ağır ağır kendi sürer, hiç başlanmadıysa beklenir */
+  if(!this.tut&&this.al&&this.bos>2.2&&this.ev<2)this.ce+=W*.22*dt;
+  const al=this.ce;this.ce=0;
+  if(this.ev===0){this.p=Math.min(1,this.p+al/(W*2.7));this.kay+=al*(this.cik?1:.55);if(this.p>.04)this.yaz(1);const m=Math.round(70*this.p);$('#say').classList.toggle('g',this.p>.02);sy.textContent=m;sa.textContent=' metre ip';if(this.p>=1){this.w=(this.w||0)+dt;if(this.w>1.5&&!this.tut||this.w>2.2){this.w=0;this.ev=1;this.p=0;this.yaz(2);$('#say').classList.remove('g');Ses.ton(520,.05,.3,'sine',0,780)}}}
+  else if(this.ev===1){this.mi=Math.min(1,this.mi+dt*1.15);if(this.mi>.4)$('#cek').classList.add('ac');const az=this.sg<5?W*.62:W*.24;this.sg=Math.min(17,this.sg+al/az);this.kay+=al;if(this.sg>=17){this.w=(this.w||0)+dt;if(this.w<2.4)this.yaz(3);else{this.w=0;this.ev=2;this.q=0;this.yaz(4);$('#say').classList.add('g')}}}
+  else{this.q=Math.min(9,this.q+dt);const d=kis((this.q-1.1)/3.6),n=Math.max(1,Math.round(100*d*d*(3-2*d)));if(sy.textContent!=n){sy.textContent=n;if(d<1&&performance.now()-this.ses>70){this.ses=performance.now();Ses.ton(300+n*4,.018,.07,'sine')}}sa.textContent=' koza'}},
+ ciz(){if(!this.hazir||!M)return;const W=M.W,H=M.H,t=this.t,an=G.im(.60,.545);G.basla();
+  /* ipin ucu: önce parmakta, bir kez çekilince ekranın dışında */
+  const son=[W+40,H*.36],ilk=[an[0]-W*.30,an[1]-H*.09+Math.sin(t*1.6)*4];let hd=this.cik?son:ilk;if(this.tut&&this.par&&!this.cik)hd=[this.par[0],this.par[1]-14];
+  if(!this.B)this.B=ilk.slice();const kk=this.tut&&!this.cik?.45:.10;this.B[0]+=(hd[0]-this.B[0])*kk;this.B[1]+=(hd[1]-this.B[1])*kk;if(!this.cik&&this.p>.13)this.cik=1;
+  const a0=an,b0=this.B,dx=b0[0]-a0[0],dy=b0[1]-a0[1],L=Math.hypot(dx,dy)||1,ger=Math.min(1,this.hz/14);
+  if(this.ev===0||this.mi<1){const m=yum(0,1,this.mi),r=Math.min(1,L/90);G.zemin(a0,[dx/L*(10+16*ger)*r,dy/L*(10+16*ger)*r],this.ev?1:this.p*.85,m,1);
+   if(m<.5){const s=1-m*2;G.ip({A:a0,B:b0,C:[a0[0]+dx*.5+Math.sin(t*2)*2,a0[1]+dy*.5+(1-ger)*L*.07],RT:lerp(8,W*.075,r)*s+.1,RY:lerp(2,W*.021,Math.min(1,L/60))*s+.3,kay:this.kay,tw:.078,n:SK?1300:2100,fw:.55,golge:0,uc:this.cik?0:this.tut?.35:1})}}
+  else G.zemin(a0,[0,0],1,1,0);
+  if(this.ev>0){/* örgü: önce sıra sıra, sonra uzaklaşarak */
+   const sg=this.sg,q=kis((sg-5)/12),n=sg<5?sg:5*Math.pow(32.4,q),s0=W/6.3;let s=s0*Math.pow((W*.66/130)/s0,q);const gir=yum(.35,1,this.mi);
+   let alt=H*.60+W*.33,or=[W/2-65*s,alt+lerp(12,0,q)];const w=130*s,h=n*.8*s;
+   const C=this.ev===2?yum(0,1.25,this.q):0;
+   const gw=Math.min(W*.96,(H*.60)*1006/901),gh=gw*901/1006,gx=(W-gw)/2,gy=H*.60-gh/2,me=[520,330],ks=128/1006*gw;
+   if(C>0){const dk=yum(4.5,5.5,this.q),d=kis((this.q-1.1)/3.6);G.gomlek([gx,gy,gw,gh],me,C<1?0.001:d*d*(3-2*d)+.001,dk,yum(.2,1.1,this.q)*(1),1,-.3+(this.q-4.6)*.9)}
+   if(C<1){const cx=lerp(W/2,gx+me[0]/1006*gw,C),cy=lerp(alt-W*.33,gy+me[1]/901*gh,C),z=Math.pow(ks/(W*.66),C);
+    if(this.ev===2){const w2=W*.66*z;G.kumas(cx-w2/2,cy-w2/2,w2,w2,[130,162],1,10*z+1)}
+    else{const yo=Math.floor(sg)%2?-1:1,fr=sg-Math.floor(sg),x0=kis(-or[0]/s,0,130),x1=kis((W-or[0])/s,0,130);let fx=yo>0?lerp(x0-1,x1+1,fr):lerp(x1+1,x0-1,fr);if(sg>=17)fx=130;
+     const T=yum(26,15,s),nn=sg<5?Math.floor(sg)+(fr>0?1e-3:0):Math.floor(n);
+     if(sg<17&&s>0){const ax=kis(or[0]+fx*s,-20,W+20),ay=or[1]-(nn+.15)*.8*s,cz=[W+36,H*.33],Rr=Math.max(.8,s*.165)*gir+.05,O={RT:0,RY:Rr,kay:this.kay*.4,tw:.62/Math.max(2.4,s*.165),n:s>25?1700:600,fw:s>25?.55:.45,golge:0,re:[.36,.27,.24]},dal_=Math.sin(t*1.3)*10;
+      if(this.tut&&this.par){const bx=this.par[0],by=Math.min(ay-H*.07,this.par[1]-18);G.ip({...O,A:[ax,ay],C:[lerp(ax,bx,.3),lerp(ay,by,.5)+16],B:[bx,by]});G.ip({...O,A:[bx,by],C:[lerp(bx,cz[0],.5),lerp(by,cz[1],.5)+22],B:cz})}
+      else G.ip({...O,A:[ax,ay],C:[lerp(ax,cz[0],.35),lerp(ay,cz[1],.75)+30+dal_],B:cz})}
+     if(T>0)G.kumas(or[0],or[1]-nn*.8*s,w,nn*.8*s,[130,nn],T*gir,Math.min(9,s*.6));
+     if(T<1)G.ilmek(or,s,nn,fx,yo,(1-T)*gir);}}}
+ }};
+if(glv){const P={id:null},yer=e=>{const r=cip.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+ cip.addEventListener('pointerdown',e=>{if(P.id!==null)return;P.id=e.pointerId;S.par=yer(e);P.x=S.par[0];S.tut=1;S.hz=0});
+ cip.addEventListener('pointermove',e=>{if(e.pointerId!==P.id)return;S.par=yer(e);S.cek(S.par[0]-P.x);P.x=S.par[0]});
+ const b=e=>{if(e.pointerId===P.id){P.id=null;S.tut=0;S.bos=0}};cip.addEventListener('pointerup',b);cip.addEventListener('pointercancel',b)}
+else{$('#gb').textContent='Bir kozadan ne çıkar?';$('#gs').textContent='Bir kozanın lifleri bükülünce yaklaşık 70 metre tişört ipi olur. Bu ipten avuç içi kadar kumaş örülür. Bir tişört için yaklaşık 100 koza gerekir.'}
+/* ---- geçiş: sayfa örgü kumaşa döner, ilmek ilmek sökülür, sökülen ip savrulur */
+let gT=null,gG=null,ilm=null;
+const gecis=GecGL(`uniform sampler2D T;
+vec3 kum(vec2 q,float N,float R){vec2 c=vec2((floor(q.x)+.5)/N,(floor(q.y)+.5)/R);return texture(a,clamp(vec2(c.x,y>0.?c.y:1.-c.y),0.,1.)).rgb;}
+void main(){float N=24.,R=floor(N*en.y/en.x/.8);vec2 u=vec2(v.x,y>0.?v.y:1.-v.y);
+ float q=max(0.,(p-.17)/.83),F=q*(R+16.)-1.,k=F/8.,i=floor(k),f=k-i;bool sg=mod(i,2.)<.5;float X=sg?u.x:1.-u.x;
+ float fx=f*1.5-.25,E=8.*(i+smoothstep(fx+.25,fx-.25,X));E-=.30*abs(sin(3.14159*u.x*N));
+ float yy=u.y*R,d=yy-E;float ya=exp(-max(d,0.)/3.)*step(.001,q);
+ vec2 g=vec2(u.x*N+ya*.22*sin(yy*1.7+t*46.),yy+ya*.35*sin(u.x*17.+t*34.));
+ float l=pow(clamp(texture(T,vec2(g.x/4.,(y>0.?g.y:-g.y)/5.)).r*1.24,0.,1.),1.3);vec3 es=texture(a,v).rgb,ks=kum(g,N,R);
+ vec3 or=ks*(.28+1.02*l)+.05*l;float m=smoothstep(.0,.15,p);vec3 c=mix(es,or,m);c*=1.-.30*ya;
+ float al=smoothstep(-.12,.12,d);if(q<=0.)al=1.;vec4 r=vec4(c,1.)*al;
+ r=max(r,vec4(0.,0.,0.,.30*exp(-max(-d,0.)/1.6)*step(.001,q)*(1.-al)));
+ /* sökülen ip: kıvırcık kalır, yana savrulur */
+ float b=sg?fx:1.-fx,yn=sg?1.:-1.;for(int j=0;j<3;j++){float jj=float(j);float E0=8.*(i+.5)-jj*5.,h=E0-yy;if(h<-.5||q<=0.)continue;
+  float xx=b-jj*.21*yn+yn*(.05*h+.0028*h*h)*(.55+.25*jj)+.05*sin(h*.30-t*17.+jj*2.),kv=.020*sin(h*2.5+jj)*exp(-h*.02);xx+=kv;float eg=yn*(.05+.0056*h)*.6+.05*cos(h*2.5+jj);
+  float w=.0098,z=(u.x-xx)/sqrt(1.+pow(eg*N*.8,2.));float bo=1.-smoothstep(w*.72,w,abs(z));if(bo<=0.)continue;float bk=sin((h*2.2+z/w*1.3)*3.1),yv=sqrt(max(0.,1.-z*z/(w*w)));
+  vec3 rc=kum(vec2(clamp(b,0.02,.98)*N,E0+1.),N,R);rc=mix(rc,vec3(.96,.94,.92),.35);vec3 ic=rc*(.42+.62*yv+.10*bk)*(1.-.2*z/w);r=mix(r,vec4(ic,1.),bo*smoothstep(60.,34.,h)*smoothstep(1.,.93,p));}
+ o=vec4(min(r.rgb,r.a),r.a);}`,1350,()=>{for(let i=0;i<13;i++)Ses.vur(900+R()*900,2.5,.045,.06,'bandpass',.2+i*.075);Ses.vur(500,.6,.05,.9,'bandpass',.15,1100)},(g,u)=>{if(gG!==g){gG=g;g.activeTexture(g.TEXTURE1);gT=GL.doku(g,ilm,{mip:true,tekrar:true})}g.activeTexture(g.TEXTURE1);g.bindTexture(g.TEXTURE_2D,gT);u.T&&g.uniform1i(u.T,1);g.activeTexture(g.TEXTURE0)});
+/* Harran adı, uydu fotoğrafında kentin altına gelir */
+const yerles=()=>{if(!M||!M.W)return;const g=M.H*1840/2640,e=$('#har');e.style.left=(g>M.W?(M.W-g)*.74+g*.617:M.W*.617)+'px';e.style.top=M.H*.462+'px'};
+/* yavaş telefonda çözünürlük düşer */
+const hiz=dt=>{S.yn=(S.yn||0)+1;S.ya=(S.ya||0)+dt;if(S.yn>=40){const f=S.ya/S.yn;S.yn=S.ya=0;if(f>.027&&S.or>.62){S.or=Math.max(.62,S.or*.84);S.boyut()}}};
+const sn={kapak:{async yukle(){await 0;while(!M)await bekle(5);if(!ilm)ilm=await GL.yuk('pamuk/ilmek.webp').catch(()=>null)}},
+ cek:{oyun:glv?1:0,async yukle(){while(!M)await bekle(5);try{await S.yukle()}catch(e){}S.boyut()},gir(){if(glv&&!S.once)S.bastan();S.once=0},boyut(){S.boyut()},on(){if(glv&&S.hazir){S.boyut();S.bastan();S.once=1;S.ciz()}},dur(){S.ciz()},
+  her(z,dt){if(!glv||!S.hazir)return;dt=Math.min(dt||.016,.05);S.adim(dt);S.ciz();hiz(dt)}}};
+new Motor({sn,async gec(e,n,...a){this.sn[n]?.on?.();if(!ilm)ilm=await GL.yuk('pamuk/ilmek.webp');return gecis.call(this,e,n,...a)},boyut(){yerles()},async on(){window.M=M=this;yerles();kaynakBagla(this);await Promise.race([Promise.all(['400 34px Gabriela','400 18px Andika','700 18px Andika'].map(f=>document.fonts.load(f,'Şğıİ'))),bekle(2500)]).catch(()=>{})}});

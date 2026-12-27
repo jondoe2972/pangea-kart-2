@@ -1,0 +1,57 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#c8de78;overflow:hidden;overscroll-behavior:none}
+body{font:600 18.5px/1.36 "Ysabeau Office",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;background:#c8de78}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+#gec{position:absolute;inset:0;width:100%;height:100%;z-index:50}
+h1,h2{line-height:1}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(11cqw,6cqh);letter-spacing:-.035em;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:700 19px/1.15 "Ysabeau Office",sans-serif;color:#6d0f3f}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#3a0a24}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=oyna] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:90px 7cqw max(30px,4.6cqh);background:linear-gradient(#c8de7800,#c8de78f0 40%)}.sonuc{animation:gel .6s both}@keyframes gel{from{opacity:0;transform:translateY(20px)}}.dug{margin-top:16px}
+.ust{position:absolute;left:7cqw;top:max(20px,3.4cqh);text-shadow:0 1px 10px #04101a}.var{font:400 min(17cqw,9cqh)/1 "Berkshire Swash",serif;font-variant-numeric:tabular-nums}.ust span{font-weight:600;margin-left:8px;font-size:19px}
+#el{position:absolute;inset:80px 0 0;z-index:3;touch-action:none;cursor:pointer}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#c8de78f7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i,.sonuc{animation:none}}
+/* Dev Amazon nilüferi */
+#k{color:#3a0a24}
+section::after{background:#1c0412}
+.koyu{color:#fdeaf3}
+h1{display:block;font:400 min(15.4cqw,8cqh)/.98 "Berkshire Swash",serif;letter-spacing:-.022em;margin:0 0 16px -.02em;text-shadow:none}
+h2{font:400 min(9.6cqw,4.9cqh)/1.04 "Berkshire Swash",serif;letter-spacing:-.012em;margin-bottom:12px;text-wrap:balance}
+article p+p{margin-top:9px}article p{font-size:min(18.5px,2.3cqh);line-height:1.36}
+b{font-weight:700}
+#kaydir{font-weight:700;font-size:18px}
+dl{gap:min(13px,1.55cqh)}dt{font-size:min(19px,2.35cqh)}dd{font-size:min(17.5px,2.15cqh);line-height:1.3}
+.ikili button,.dug{background:#cfe85f;color:#2c0719;font-weight:700}.ikili button+button{background:#ffffff24;color:#fdeaf3}
+#kapat{filter:none;background:#ffffff94;border-radius:50%}#k.ak>#kapat{background:#0005;color:#fff}
+#L0img{will-change:transform}.on>.kb{animation:kb 16s ease-in-out infinite alternate}@keyframes kb{from{transform:none}to{transform:scale(1.07)}}
+#acik{opacity:0}.on>#acik{animation:acik 9s 1.6s ease-in-out infinite alternate both}@keyframes acik{0%,22%{opacity:0;transform:translateY(-1.5cqh) scale(.62)}52%,100%{opacity:1;transform:none}}
+.on>.kapali{animation:kapali 9s 1.6s ease-in-out infinite alternate both}@keyframes kapali{0%,22%{transform:none}52%,100%{transform:scale(1.5)}}
+section>.kapali,section>.kb{transform-origin:50% 33%}
+section.x article{inset:0}section.x h2{position:absolute;left:7cqw;top:max(30px,4.6cqh);max-width:74cqw;padding:0}
+.sar{--r:min(66cqw,31cqh);--m:54.5cqh;position:absolute;left:0;right:6.5cqw;top:17.2cqh;bottom:0;overflow:hidden}.sar p{font-size:min(19.5px,2.42cqh);line-height:1.4;margin-left:7cqw}.sar p+p{margin-top:11px}
+.yay{float:left;width:54cqw;height:78cqh;margin-right:-7cqw;shape-outside:circle(calc(var(--r) + 14px) at -20cqw calc(var(--m) - 17.2cqh))}
+#altyuz{--r:min(66cqw,31cqh);position:absolute;width:calc(var(--r)*2);height:calc(var(--r)*2);left:calc(-20cqw - var(--r));top:calc(54.5cqh - var(--r));object-fit:contain;transform:rotate(118deg);will-change:transform}
+.on>#altyuz{animation:don 13s ease-in-out infinite alternate}@keyframes don{from{transform:rotate(112deg)}to{transform:rotate(136deg)}}
+.once,.sonuc{background:linear-gradient(#04060900,#040609eb 38%);padding-top:90px}.once p,.sonuc p{font-size:min(18.5px,2.3cqh)}
+.ust{right:7cqw;text-shadow:0 1px 12px #000}.ust p{font:400 min(6.6cqw,3.4cqh)/1.12 "Berkshire Swash",serif;max-width:min(66cqw,17em);text-wrap:balance}
+#rul{position:absolute;inset:0;width:100%;height:100%;z-index:49;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.on>.kb,.on>#altyuz{animation:none}.on>#acik,.on>.kapali{animation-duration:1ms;animation-iteration-count:1}}

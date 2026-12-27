@@ -1,0 +1,56 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#0b0d10;overflow:hidden;overscroll-behavior:none}
+body{font:500 16.6px/1.47 Quicksand,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#fff}
+#sahne,section{position:absolute;inset:0}
+#sahne{z-index:2;pointer-events:none}
+section{overflow:hidden;visibility:hidden;transform-origin:100% 100%;background:#0b0d10}
+section>img,section>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+section::before{content:"";position:absolute;inset:0;z-index:1;background:var(--g,none)}section::after{content:"";position:absolute;inset:0;z-index:3;background:#000;opacity:var(--k,0)}
+#yol{position:absolute;inset:0;overflow:hidden scroll;scroll-snap-type:y mandatory;scrollbar-width:none;outline:0}#yol::-webkit-scrollbar{display:none}
+#yol i{display:block;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always}
+#gec{position:absolute;inset:0;width:100%;height:100%;z-index:50}
+h1,h2{line-height:1}
+article{position:absolute;z-index:2;left:7cqw;right:7cqw}section.a article{bottom:max(30px,4.6cqh)}section.u article{top:max(34px,5cqh)}
+section.on article button{pointer-events:auto}
+h2{font-size:min(11cqw,6cqh);letter-spacing:-.035em;margin-bottom:12px;text-wrap:balance}section.u h2{padding-right:52px}
+p{text-wrap:pretty;max-width:33em}
+#kaydir{display:flex;align-items:center;gap:12px;font-weight:700;padding:10px 0;margin-top:4px}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#kaydir svg{animation:in 2.2s ease-in-out infinite}@keyframes in{50%{transform:translateY(-5px)}}
+dl{display:grid;gap:14px}dt{font:400 18.5px/1.1 Coiny,sans-serif;color:#ffa14a}dd{margin-top:3px;font-size:17px;line-height:1.36}
+.ikili{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.ikili button,.dug{padding:13px 21px;border-radius:99px;font-weight:700;background:#fff;color:#ffffff}.ikili button+button{background:#ffffff2e;color:#fff}
+/* oyun */
+section article[data-mod]{inset:0}[data-mod]>div{display:none}[data-mod=bekle] .once,[data-mod=oyna] .ust,[data-mod=bitti] .sonuc{display:block}
+.once,.sonuc{position:absolute;left:0;right:0;bottom:0;padding:90px 7cqw max(30px,4.6cqh);background:linear-gradient(#0b0d1000,#0b0d10f0 40%)}.sonuc{animation:gel .6s both}@keyframes gel{from{opacity:0;transform:translateY(20px)}}.dug{margin-top:16px}
+.ust{position:absolute;left:7cqw;top:max(20px,3.4cqh);text-shadow:0 1px 10px #04101a}.var{font:400 min(38cqw,18cqh)/.86 Coiny,sans-serif;font-variant-numeric:tabular-nums}.ust span{font-weight:600;margin-left:8px;font-size:19px}
+#el{position:absolute;inset:80px 0 0;z-index:3;touch-action:none;cursor:pointer}
+#kapat{position:absolute;right:10px;top:max(12px,2.4cqh);width:48px;height:48px;display:grid;place-items:center;filter:drop-shadow(0 0 5px #0008);z-index:5}
+#kunye{position:absolute;inset:0;z-index:4;background:#0b0d10f7;overflow:auto;padding:max(30px,5cqh) 7cqw 40px}#kunye ul{list-style:none;margin-top:16px;display:grid;gap:8px;font-size:16px}
+[hidden]{display:none!important}:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:8px}
+@media(prefers-reduced-motion:reduce){#kaydir svg,h1 i,.sonuc{animation:none}}
+/* Palyaço balığı */
+#k{color:#eef0f2}
+section::after{background:#050608}
+h1,h2{font-family:Coiny,sans-serif;font-weight:400}
+h2{font-size:min(9.4cqw,4.6cqh);line-height:1.02;margin:0 0 10px;text-wrap:balance;color:#fff}
+article p+p{margin-top:9px}article p{font-size:min(16.6px,2.02cqh);line-height:1.47;font-weight:500}
+b{font-weight:700;color:#ffa14a}
+#kaydir{font-weight:700;font-size:17px}
+dl{gap:min(12px,1.4cqh)}dt{font:400 min(18.5px,2.25cqh)/1.1 Coiny,sans-serif;color:#ffa14a}dd{font-size:min(15.4px,1.87cqh);line-height:1.4;margin-top:2px;font-weight:500}
+.ikili button,.dug{background:#ff8427;color:#120900;font-weight:700}.ikili button+button{background:#ffffff22;color:#fff}
+#kapat,#k.ak>#kapat{filter:none;background:#05060890;border-radius:50%;color:#fff}
+section.x article{inset:0}
+.alt{position:absolute;left:7cqw;right:7cqw;bottom:max(30px,4.6cqh)}.yuk{position:absolute;left:7cqw;right:7cqw;top:max(26px,4.2cqh)}.yuk h2{padding-right:46px}
+/* kapak: harfler balık gibi tek tek yüzerek gelir */
+h1{position:absolute;left:0;right:0;top:9cqh;margin:0;text-align:center;font-size:min(20.6cqw,10cqh);line-height:.86;color:#fff}
+h1 span{display:block}h1 span+span{font-size:1.06em;color:#ff8f36}
+h1 i{font-style:normal;display:inline-block}.gor h1 i{animation:yuz 1s cubic-bezier(.2,.9,.3,1) both;animation-delay:calc(var(--n)*.05s + .1s)}@keyframes yuz{0%{transform:translate(110cqw,14px) rotate(16deg)}70%{transform:translate(-2cqw,-5px) rotate(-5deg)}100%{transform:none}}
+/* çizgi sayısı */
+.say{position:absolute;right:6cqw;font:400 min(24cqw,11.5cqh)/1 Coiny,sans-serif;color:#fff;text-shadow:0 2px 18px #000a}
+/* sıra */
+.aile article{position:absolute;inset:0;padding:0;max-width:none}.aile article>div{display:block}.aile .alt p{min-height:4.5em}.aile .dug{margin-top:12px}
+@media(prefers-reduced-motion:reduce){.gor h1 i{animation:none!important}}
+/* kısa ekran (Claude uygulamasında kart alanı 393x739) */
+@container (min-aspect-ratio:49/100){section:has(h1)::before{background:linear-gradient(#0000 62%,#120616e6 84%)}}

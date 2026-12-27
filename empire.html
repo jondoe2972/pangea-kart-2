@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Empire State Binası</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fascinate&family=Unica+One&family=Urbanist:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="empire/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Empire State Binası"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Çelik kirişte bir perçin"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div><button id="kv" aria-label="Tuğla koy"></button><div class="alt"><h2>Ne kadar hızlısın?</h2><p id="ps">Bu binada 10 milyon tuğla var. 10 saniye boyunca ekrana hızla bas, hepsini kaç günde bitireceğini gör.</p><button id="bs" hidden>Bir daha dene</button></div></div>
+</template>
+<script src="empire/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

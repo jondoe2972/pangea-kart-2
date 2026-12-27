@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Mirket</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Paytone+One&family=Spline+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mirket/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Mirket"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label="Dikilen mirketler"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <button id="nob" aria-label="Alarm ver"></button><div class="alt"><h2>Nöbet sende</h2><p id="ps">Gökten kuşlar geçecek. Kartalı görünce ekrana dokun, leyleğe dokunma.</p><button id="yn" hidden>Yeniden nöbet tut</button></div>
+</template>
+<script src="mirket/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

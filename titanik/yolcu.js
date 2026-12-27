@@ -1,0 +1,27 @@
+'use strict';
+/* ad, yaş, sınıf (0 mürettebat), liman, kim/neden, kurtuldu mu, sonu */
+const YOLCU=[
+['Margaret Brown','44',1,'Cherbourg','Torunu hastaydı, eve dönüyordu.',1,'Filikada “Geri dönelim” dedi, dinlemediler. Sonra yoksul kazazedeler için para topladı.'],
+['Isidor Straus','67',1,'Southampton','Macy’s mağazasının ortağı, karısıyla eve dönüyordu.',0,'Kadınlar beklerken filikaya binmeyi reddetti.'],
+['Ida Straus','63',1,'Southampton','Kocasıyla New York’a dönüyordu.',0,'Yerini almadı. Kürkünü hizmetçisine verdi, kocasının yanında kaldı.'],
+['Madeleine Astor','18',1,'Cherbourg','Balayından dönüyordu, hamileydi.',1,'4 numaralı filikaya bindi. Oğlu ağustosta doğdu, kocası dönmedi.'],
+['Lawrence Beesley','34',2,'Southampton','Fen öğretmeniydi ve tatile çıkmıştı.',1,'13 numaralı filikadan her şeyi izledi, sonra kitabını yazdı.'],
+['Eva Hart','7',2,'Southampton','Ailesi Kanada’ya taşınıyordu.',1,'Annesi içine doğduğu için geceleri uyumamıştı. Babası gemide kaldı.'],
+['Masabumi Hosono','41',2,'Southampton','Japon bir memurdu ve evine dönüyordu.',1,'Sağ kaldığı için ülkesinde ayıplandı.'],
+['Michel Navratil','3',2,'Southampton','Babası onu annesinden kaçırmıştı, takma adla biniyordu.',1,'Son filikalardan birine kondu. Annesi onu gazetedeki fotoğraftan buldu.'],
+['Joseph Laroche','25',2,'Cherbourg','Haitili mühendisti. Eşi ve iki kızıyla yolculuk ediyordu.',0,'Hamile eşini ve kızlarını filikaya bindirdi, kendisi kaldı.'],
+['Annie Funk','38',2,'Southampton','Hindistan’da öğretmendi, hasta annesine gidiyordu.',0,'Gemide 38 yaşına basmıştı. Annesine yetişemedi.'],
+['Thomas Byles','42',2,'Southampton','Kardeşinin nikâhı için New York’a gidiyordu.',0,'Filikaya binmesini en az iki kez istediler, kabul etmedi.'],
+['Millvina Dean','2 aylık',3,'Southampton','Babası Kansas’ta tütüncü açacaktı.',1,'En küçük yolcuydu. 2009’da öldüğünde son tanıktı.'],
+['Rhoda Abbott','39',3,'Southampton','İki oğluyla Amerika’ya gidiyordu.',1,'Suya düştü, katlanır filikaya çekildi. İki oğlu dönmedi.'],
+['Sidney Goodwin','19 aylık',3,'Southampton','Sekiz kişilik ailesi Niagara’ya taşınıyordu.',0,'Mezarında yıllarca “Bilinmeyen Çocuk” yazdı. Adı 2007’de DNA ile bulundu.'],
+['Margaret Rice','39',3,'Queenstown','Beş oğluyla Amerika’ya gidiyordu.',0,'Cebindeki ilaç kutusundan tanındı. Oğulları da dönmedi.'],
+['Eugene Daly','29',3,'Queenstown','İrlandalı gaydacı. Limandan çıkarken çalmıştı.',1,'Ters dönmüş filikaya tutundu. Sonradan gaydası için 50 dolar istedi.'],
+['Marie Baclini','5',3,'Cherbourg','Osmanlı Suriyesi’nden babasının yanına gidiyordu.',1,'Annesi ve iki kardeşiyle kurtuldu. Kimsesini kaybetmeyen az çocuktan biriydi.'],
+['Neşan Krekoryan','25',3,'Cherbourg','Bingöl Kiğı’dan yola çıkmıştı.',1,'İndirilen 10 numaralı filikaya atladı.'],
+['Mapriededer Zakaryan','22',3,'Cherbourg','Kiğı’dan arkadaşı Krekoryan’la yola çıkmıştı.',0,'Gemide öldü. Arkadaşı Krekoryan kurtuldu.'],
+['Jack Phillips','25',0,'Southampton','Geminin baş telsizcisi.',0,'Sona dek yardım çağrısı yolladı. Carpathia onu duyup geldi.'],
+['Wallace Hartley','33',0,'Southampton','Orkestra şefi. Kemanı nişanlısının armağanıydı.',0,'Sekiz müzisyen sona dek çaldı, hiçbiri dönmedi. Kemanı bulundu.'],
+['Violet Jessop','24',0,'Southampton','Gemide hostesti.',1,'Dört yıl sonra kardeş gemi Britannic de battı. Ondan da kurtuldu.'],
+['Thomas Andrews','39',1,'Belfast','Gemiyi tasarlayan adam.',0,'Yolculara can yeleği giydirdi. Son görenler salonda tek başına durduğunu anlattı.'],
+['Edward Smith','62',0,'Southampton','Geminin kaptanı.',0,'Gemisinden ayrılmadı.']];

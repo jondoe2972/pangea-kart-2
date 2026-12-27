@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Pisa Kulesi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&family=Hanken+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pisa/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Pisa Kulesi"></main>
+  <div id="sahne"></div>
+  <div id="kaz" hidden aria-label="Toprağı kaz"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Kuleyi sen kurtar</h2><p>Sol taraf havaya kalkmış. Oranın altından parmağınla toprak çek, kule geri otursun. Beş kepçe hakkın var, kule geç tepki verir.</p><button class="dug basla">Kazmaya başla</button></div>
+  <div class="ust"><b class="derece"></b><span>Hedef 3,97°</span><div class="hak"></div><button class="birak">Burada bırak</button></div>
+  <div class="sonuc"><h2></h2><p></p><button class="dug basla">Baştan dene</button></div>
+</template>
+<script src="pisa/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

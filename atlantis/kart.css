@@ -1,0 +1,29 @@
+/* Atlantis: Yunan vazosu. Pişmiş toprak kızılı, siyah sır, orikalkum parıltısı. Büyük yazılar kart için çizilen Vazo yazı tipiyle. */
+@font-face{font-family:Vazo;src:url(vazo.woff2) format("woff2");font-display:block}
+#k{--al:#ffb45e;--kr:#ffe6c8;background:#140605;color:var(--kr);font:400 17.500px/1.44 Alata,system-ui,sans-serif}.s{background:#140605}
+h2,.b>b,.say b{font-family:Vazo,Georgia,serif;font-weight:400;color:var(--al)}
+h2{font-size:min(10.400vw,6vh,62px);line-height:1.12;text-wrap:balance;max-width:11em;padding-top:.14em}
+h3{font:400 min(1.340em,25px)/1.2 Vazo,Georgia,serif;color:var(--al);letter-spacing:.01em;margin-bottom:3px}
+#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 0 2px #140605c0) drop-shadow(0 1px 5px #140605a0)}
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}canvas.zm{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.yz{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:56px 24px 66px;pointer-events:none;text-shadow:0 1px 8px #140605b0}.yz p{text-wrap:pretty}.yz :is(button,input){pointer-events:auto}
+.b{max-width:540px}.b+.b{margin-top:min(14px,1.800vh)}.u p,.u .b{margin-top:8px}.b>b{display:block;font-size:min(13.200vw,7.600vh,84px);line-height:1.06;padding-top:.12em}
+.et{position:absolute;z-index:3;left:24px;bottom:21px;font-size:13.500px;line-height:1.25;color:#f0c7a4;text-shadow:0 0 6px #140605,0 0 12px #140605;pointer-events:none;max-width:calc(100% - 150px)}
+.dg{min-height:48px;padding:0 22px;border-radius:2px;background:linear-gradient(#ffcf8a,#e8803a 60%,#c4541f);color:#240a06;font:400 19px/1 Vazo,sans-serif;padding-top:4px;text-shadow:none;white-space:nowrap;box-shadow:inset 0 1px 0 #ffeccb,0 2px 14px #14060580}
+.i{color:var(--kr);margin-top:4px;font-weight:400}
+/* kapak */
+#kapak .yz{justify-content:flex-end;padding-bottom:26px}#kapak h1{font:400 min(20.800vw,13.400vh,160px)/1.06 Vazo,Georgia,serif;margin:0 0 8px -1px;white-space:nowrap;background:linear-gradient(178deg,#fff0d2 18%,#ffbe6a 46%,#d9682a 74%,#ffc887 96%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 2px 8px #000a)}#kapak .a{padding-right:0}#kapak p{padding-right:52px}
+/* kent */
+.yd{opacity:0}.glsiz .yd{opacity:1}#kent h2{font-size:min(9.200vw,5.400vh,56px)}.say b{display:block;font-size:min(16vw,8.800vh,96px);line-height:1;font-variant-numeric:tabular-nums}.say small{display:block;font-size:1em}
+#gece{-webkit-appearance:none;appearance:none;display:block;width:100%;height:50px;margin:4px 0 0;background:none}#gece::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#ffb45e,#c33a17 24%,#2a0b10 40%,#150508 78%,#b8401c 95%,#ffb45e);box-shadow:0 0 0 1.500px #ffb45e90}#gece::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;margin-top:-12px;border-radius:50%;background:radial-gradient(circle,#fff0d2 30%,#ffb45e 62%,#c4541f);box-shadow:0 0 18px #ffb45ea0}#gece::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#ffb45e,#c33a17 24%,#2a0b10 40%,#150508 78%,#ffb45e)}#gece::-moz-range-thumb{width:34px;height:34px;border:0;border-radius:50%;background:#ffb45e}
+#kbas{margin-top:10px}#kent .uc{display:flex;justify-content:space-between;font-size:15px}#kent .u p{min-height:4.320em}#kent[data-e="kur"] #gec_,#kent[data-e="bat"] #kbas,#kent[data-e="son"] #gec_{display:none}#kent.glsiz :is(.a,.et){display:none}
+#oyku{background:radial-gradient(circle at 50% 38%,#5a1710,#2a0a07 46%,#140605 80%)}#oyku h2{font-size:min(9.100vw,6vh,60px);white-space:nowrap}#nerede h2,#varmi h2{font-size:min(8.200vw,5.600vh,56px);white-space:nowrap}
+#buldum .f{-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 88%,transparent)}
+/* harita */
+
+/* sorular */
+#sss{--st:max(116px,min(33vw,150px));background:#2b0c08}.sss-s h2{z-index:2}.sss button{font-size:18px;font-weight:400;padding:10px 0;text-wrap:balance;color:var(--kr)}.sss button::after{background:var(--al);width:13px;height:13px;border-radius:0;rotate:45deg;margin-right:4px}.sss button[aria-expanded=true]::after{rotate:0deg;scale:.7}.sss div p{opacity:0;transition:opacity .25s;color:#ffd3a6}.sss div.a p{opacity:1}
+#sss .f{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#liste{background:#140605}#liste button{font:400 min(24px,3.300vh)/1.1 Vazo,sans-serif}#liste [aria-current=true]{color:var(--al)}#kaynak{background:#140605}#kaynak h3{color:var(--al)}
+@media(max-width:360px){#k{font-size:15.500px;line-height:1.36}.yz{padding:48px 18px 56px}.et{left:18px;bottom:16px;font-size:12.500px}.sss button{font-size:16.500px;padding:7px 0;min-height:43px}#sss{--st:104px}.sss-s h2{top:46px!important;left:18px!important}.sss{padding-left:18px!important}.dg{font-size:17px;padding:3px 16px 0;min-height:46px}.u p,.u .b{margin-top:5px}#kapak .yz{padding-bottom:20px}#oyku .yz,#varmi .yz{padding-bottom:60px}h2{font-size:min(10vw,5.600vh)}}
+@media(min-height:840px) and (max-aspect-ratio:3/4){#k{font-size:18.500px}}

@@ -1,0 +1,29 @@
+#k{background:#07131d;color:#eef4f6;font:400 18.500px/1.45 "Libre Caslon Text",Georgia,serif}.s{background:#07131d}
+h1,h2,h3,.zam b,#st{font-family:"Libre Caslon Display","Libre Caslon Text",serif;font-weight:400;line-height:1.02}
+h2{font-size:min(12.6vw,8vh,80px);letter-spacing:-.01em}@media(min-aspect-ratio:3/4){h2{font-size:min(7.6vh,70px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.2}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 4px #000c)}
+canvas.dz{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#geceyi canvas{touch-action:none}
+#kapak h1{position:absolute;z-index:2;left:0;right:0;top:43.5%;text-align:center;font-size:min(27vw,17vh,200px);line-height:1;color:#fff;text-shadow:0 2px 22px #021a28,0 0 50px #021a28}#kapak p{position:absolute;z-index:2;left:0;right:0;bottom:30px;text-align:center;padding:0 60px;font-size:20px;text-shadow:0 1px 6px #000,0 0 16px #000}
+.ub{padding:64px 24px 0}.ub p{margin-top:6px}#bilet{background:radial-gradient(120% 70% at 50% 58%,#1d4a5e,#07131d)}
+#bl{position:absolute;left:22px;right:22px;top:max(172px,24vh);bottom:86px;display:grid;place-items:center}
+.bi{width:100%;max-width:430px;color:#1c2730;background:#efe3c8;padding:18px 20px 14px;rotate:-2deg;box-shadow:0 16px 40px #000a;border:9px double #1f4d63;outline:7px solid #efe3c8;position:relative}.bi.s1{border-color:#8c1c24}.bi.s2{border-color:#1f4d63}.bi.s3{border-color:#2f5d34}.bi.s0{border-color:#6b4a17}
+.bi small{display:block;font-size:15.500px;color:#5d5140;line-height:1.2}.b1{display:flex;justify-content:space-between;align-items:baseline}.b1 small{font-size:18px;color:#1c2730}.b1 em{font-style:normal;color:#a5282c;font-size:19px}.bi .ad{display:block;font:400 min(11.500vw,50px)/1.05 "Libre Caslon Display",serif;margin:12px 0 14px;padding-bottom:10px;border-bottom:1.500px solid #1c273066}.b2{display:flex;gap:26px;font-size:21px;margin-bottom:12px}.bi p{font-size:18.500px;line-height:1.4}.b3{display:flex;justify-content:space-between;margin-top:14px;padding-top:9px;border-top:2px dashed #1c273066;font-size:15.500px}.bi i{display:block;font-size:14px;color:#5d5140;margin-top:4px}
+.dg{position:absolute;z-index:3;left:18px;right:112px;bottom:15px;display:flex;gap:8px}.d{min-height:52px;padding:0 20px;border-radius:26px;background:#e8c37a;color:#10222c;font:400 19px/1 "Libre Caslon Text",serif;white-space:nowrap;box-shadow:0 4px 14px #0007}.d:active{scale:.96}
+.sa{position:absolute;z-index:2;left:24px;right:24px;top:58px;pointer-events:none;text-shadow:0 1px 8px #000,0 0 20px #000}#st{display:block;font-size:min(25vw,15vh,170px);line-height:1;font-variant-numeric:lining-nums tabular-nums;color:#fff}.sa p{font-size:20px;max-width:21em;min-height:3em;text-wrap:balance}
+#cu{position:absolute;z-index:3;left:26px;right:26px;bottom:78px;height:64px;touch-action:none;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-end;font-size:17px;color:#cfe0e8;--k:0}#cu::before{content:"";position:absolute;left:0;right:0;top:19px;height:3px;border-radius:2px;background:linear-gradient(90deg,#e8c37a calc(var(--k)*100%),#ffffff50 0)}#cu i{position:absolute;top:4px;left:calc(var(--k)*100% - 17px);width:34px;height:34px;border-radius:50%;background:#e8c37a;box-shadow:0 0 22px #e8c37a90,inset 0 0 0 4px #10222c30}#cu span{line-height:1.2}
+#sonuc{background:linear-gradient(#0a2230,#04101a)}#sonuc.kr{background:linear-gradient(#5a3a18,#1a1626)}#sonuc .ic{position:absolute;left:24px;right:24px;top:max(84px,15vh)}#sonuc h2{font-size:min(19vw,12vh,120px);margin:4px 0 18px;color:#9fc4d6}#sonuc.kr h2{color:#ffd991}#s0{font-size:22px}#s2{font-size:22px;line-height:1.42}#s3{margin-top:22px;padding-top:18px;border-top:1px solid #ffffff40}
+/* pano: su çizgisi */
+.pn{padding:0 24px}.pn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c1,#0b2b3b)}.pn::after{content:"";position:absolute;left:0;right:0;height:70px;z-index:-1;background:linear-gradient(#0000,var(--c1,#0b2b3b))}
+.alt .pn{padding-top:4px;padding-bottom:70px}.alt .pn::after{top:-69px}.ust .pn{padding-top:62px;padding-bottom:4px}.ust .pn::after{bottom:-69px;transform:scaleY(-1)}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 4px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) + 4px)}
+#filika{--c1:#17303a}#buz{--c1:#2a4a5a}#liman{--c1:#3a3226}#ressam{--c1:#3b1f22}#enkaz{--c1:#051633}#son{--c1:#22313f}
+#akraba{background:#10323f}#akraba article{margin-bottom:16px}#akraba article img{height:min(44vw,220px)}#akraba h3{font-size:min(8.6vw,37px);color:#e8c37a}
+#zaman{background:#2b1a20}.zam li{margin-bottom:min(12px,1.7vh)}.zam b{display:block;font-size:min(7.6vw,32px);color:#e8c37a}
+#sss{background:#0a2a22;--st:max(112px,min(29vw,142px))}.sss button::after{background:none;border:3px solid #e8c37a;border-radius:50%;width:18px;height:18px;box-sizing:border-box}
+#liste{background:#07131d}#liste button{font:400 min(24px,3.1vh)/1.12 "Libre Caslon Display",serif}#liste [aria-current=true]{color:#e8c37a}#kaynak{background:#07131d}#kaynak h3{font-size:29px;color:#e8c37a}
+@media(max-width:360px){#k{font-size:16.500px}#bl{top:150px;bottom:78px}.bi{padding:12px 15px 10px}.bi p{font-size:16.500px}.b2{font-size:18px;margin-bottom:8px}.bi .ad{margin:7px 0 9px;padding-bottom:7px}.sa p{font-size:17.500px}#s2,#s0{font-size:19px}}
+
+#akraba article:first-of-type img{height:min(104vw,52vh);object-position:50% 12%!important}
+
+#kapak p{padding:0 56px;font-size:18px;line-height:1.3;text-wrap:balance}
+#kapak::after{content:"";position:absolute;z-index:1;inset:auto 0 0;height:34%;background:linear-gradient(#0000,#031019e0 60%);pointer-events:none}

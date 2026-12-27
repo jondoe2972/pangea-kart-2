@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Dağ gorili</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Schibsted+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="goril/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Dağ gorili"></main>
+  <div id="sahne"></div>
+  <div id="el" hidden aria-label=""></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+<div class="once"><h2>Göğsünü yumrukla</h2><p>Bir kilometre ötede bir rakip var. Sağa sola sırayla vur, sesin ona ulaşsın. Durursan ses söner.</p><button class="dug basla">Başla</button></div><div class="ust"><div class="pist"><i></i><b>sen</b><b>rakip</b></div><div class="met"><span id="mt">0</span> <small>m</small></div></div><div class="sonuc"><h2></h2><p></p><div class="ikili"><button class="dug basla">Yeniden</button><button data-git="3">Devam</button></div></div>
+</template>
+<script src="goril/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

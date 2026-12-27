@@ -1,0 +1,44 @@
+/* Big Ben: opal cam beyazı zemin, kadran mavisi yazı, küçük altın yaldız */
+#k{--op:#eef0ec;--mv:#132c57;--al:#96690f;--u:var(--mv);--d:var(--mv);background:var(--op);color:var(--mv);font-family:Manuale,Georgia,serif;font-weight:500;font-feature-settings:"lnum"}
+.s{background:var(--op)}
+h1,h2{font-family:"New Rocker",Georgia,serif;font-weight:400}
+h1{font-size:min(112px,26vw);line-height:.86;letter-spacing:-.02em;margin:0 0 0 -3px}
+h2{font-size:38px;line-height:1;letter-spacing:-.005em;text-wrap:balance}
+.yz{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:space-between;padding:66px 24px 72px;pointer-events:none}
+.yz p{font-size:17.5px;line-height:1.3;text-wrap:pretty;margin-top:9px}
+.b{margin-top:13px}.b b{display:block;font-size:21.5px;font-weight:750;line-height:1.1;color:var(--al)}.b p{margin-top:2px}
+.et{position:absolute;z-index:3;left:24px;bottom:22px;max-width:calc(100% - 146px);font-size:13px;line-height:1.2;pointer-events:none}
+#kapat,#menu,#gecd{color:var(--u)}#geri,#ileri,.et{color:var(--d)}
+.zm{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#kapak .f,#dur .f,#renk .f{object-position:50% 0}
+#kapak .yan{font-size:21px;line-height:1.25;margin-top:17px;max-width:15em}
+/* etkileşim */
+#sahne,#kad{position:absolute;inset:0;width:100%;height:100%}
+#saat .u p{margin-top:6px}#saat .u :is(h2,p){animation:gel .6s both}
+#k[data-s=saat] #gecd{filter:none}#k[data-s=saat] #gecd::before{background:#eef0ecb0}
+#k[data-s=saat]{--d:#f4efe2}#saat .et{text-shadow:0 0 3px #1a1006,0 0 6px #1a1006,0 0 9px #1a1006}#k[data-s=saat] :is(#geri,#ileri){filter:drop-shadow(0 0 2px #1a1006) drop-shadow(0 0 5px #1a1006)}
+#hal{position:absolute;left:0;top:0;z-index:3;width:0;height:0;pointer-events:none;transition:opacity .3s}#hal::before{content:"";position:absolute;left:-46px;top:-33px;width:92px;height:66px;border-radius:50%;border:2px solid #fff3d6;box-shadow:0 0 12px #ffdf9a90;animation:hal 1.9s ease-out infinite}
+@keyframes hal{from{scale:.72;opacity:0}35%{opacity:.95}to{scale:1.28;opacity:0}}
+@keyframes gel{from{opacity:0;translate:0 7px}}
+.dg{position:absolute;z-index:4;left:50%;bottom:62px;translate:-50% 0;white-space:nowrap;min-height:54px;padding:2px 30px;border-radius:8px;background:var(--mv);color:#fbf7ea;font-size:20px;font-weight:700;box-shadow:0 0 0 2px #c79a3c,0 8px 26px #0008;transition:opacity .5s}.dg:active{scale:.97}.yok{opacity:0;pointer-events:none}
+/* çarklar */
+#kur .f{top:auto;bottom:-3%;height:88%;object-position:50% 100%}#k[data-s=kur]{--d:#fff}
+/* çatlak */
+#catlak{background:#2a2016;color:#fbf5e8}#k[data-s=catlak]{--u:#fff;--d:#fff}#catlak .b b{color:#f4c870}#k[data-s=catlak] :is(#kapat,#menu){filter:drop-shadow(0 0 4px #1a1006)}
+#ad .f{object-position:50% 100%}#ad{background:#f7f7f7}#k[data-s=ad]{--d:#fff}
+/* kadran */
+#k[data-s=kadran] :is(#kapat,#menu),#k[data-s=renk] :is(#kapat,#menu){color:#fff;filter:drop-shadow(0 0 3px #071226) drop-shadow(0 0 6px #071226)}
+/* savaş */
+#savas{background:#2c1a3c;color:#fff6ee}#k[data-s=savas]{--u:#fff;--d:#fff}#savas .b b{color:#ffc58c}#savas .f{object-position:50% 100%;top:auto;bottom:-6%;height:106%}#savas .u{text-shadow:0 1px 10px #21102ec0}
+/* sorular */
+#k[data-s=soru] #geri{background:radial-gradient(circle,#eef0ec 38%,#eef0ec00 70%)}#k[data-s=soru]:has(button[aria-expanded=true]) #geri{background:none}#ad .et{text-shadow:0 0 4px #10141c,0 0 8px #10141c,0 0 2px #10141c}#k[data-s=ad] :is(#geri,#ileri){filter:drop-shadow(0 0 3px #10141c)}#k[data-s=kur] :is(#geri,#ileri){filter:drop-shadow(0 0 3px #0e2228)}
+#soru .f{top:auto;bottom:0;height:38%;object-position:50% 0;z-index:0;transition:opacity .3s}#soru:has(button[aria-expanded=true]) .f{opacity:0}#soru .zm{z-index:0}
+#soru .yz{padding:64px 0 72px}#soru .a{display:flex;flex-direction:column;min-height:0;flex:1;pointer-events:auto}#soru h2{padding:0 24px}
+#soru .sss{position:relative;top:0;bottom:auto;flex:0 1 auto;min-height:0;margin-top:8px;padding:0 24px 4px}.sss button{font-size:19px;text-wrap:balance;line-height:1.15;padding:11px 0 9px;font-weight:700}.sss button::after{background:#c79a3c}.sss button[aria-expanded=true]::after{scale:.5}
+.sss div p{margin-top:0;opacity:0;transition:opacity .25s}.sss div.a p{opacity:1}
+#kay{margin:8px 24px 0;align-self:flex-start;font-size:16px;font-weight:700;color:var(--mv);text-decoration-color:#c79a3c;pointer-events:auto}
+#kaynak{line-height:1.36}#kaynak,#liste{background:var(--op);color:var(--mv)}#liste button[aria-current=true]{color:var(--al)}
+.liste :is(#kapat,#menu),.kay-acik #kapat{color:var(--mv)!important;filter:none!important}
+@media(min-height:840px){#renk .f{height:110%}h2{font-size:43px}.yz p{font-size:19.5px}.b b{font-size:24.5px}.b{margin-top:17px}#kapak .yan{font-size:24px}.sss button{font-size:21.5px;padding:14px 0 12px}}
+@media(max-width:360px),(max-height:620px){h2{font-size:28px}.yz{padding:58px 20px 58px}.yz p{font-size:14.75px;line-height:1.24;margin-top:5px}.b{margin-top:8px}.b b{font-size:17.5px}.b p{margin-top:1px}#kapak .yan{font-size:17.5px;margin-top:14px}.dg{font-size:17px;min-height:46px;bottom:52px}.et{left:20px;font-size:11.75px;bottom:18px}#soru .yz{padding:58px 0 58px}#soru h2,#soru .sss{padding-left:20px;padding-right:20px}.sss button{font-size:16px;padding:7px 0 5px;min-height:38px}#kay{margin-left:20px;font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){#saat .u :is(h2,p),#hal::before{animation:none}}

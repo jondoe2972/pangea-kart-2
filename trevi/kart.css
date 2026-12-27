@@ -1,0 +1,28 @@
+#k{background:#0a5f68;color:#fff;font:600 18.500px/1.4 Cabin,system-ui,sans-serif}.s{background:#0a5f68}
+h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.012em}
+h2{font-size:min(9.2vw,5.9vh,62px);text-wrap:balance}@media(min-aspect-ratio:3/4){h2{font-size:min(6vh,56px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.2}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 4px #012a30cc)}
+canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#at canvas{touch-action:none}
+#kapak{background:url(kapak.webp) 50% 0/cover}#at.duz{background:url(kapak.webp) 50% 0/cover}.duz canvas,.duz .et{display:none}
+#kapak h1{position:absolute;z-index:2;left:0;right:0;top:max(58px,7.6vh);text-align:center;white-space:nowrap;font-size:min(13.6vw,9vh,104px);line-height:1;text-shadow:0 2px 22px #06315e99;pointer-events:none}#kapak::after{content:"";position:absolute;inset:auto 0 0;height:168px;background:linear-gradient(#02363c00,#02363cc4 66%);pointer-events:none}#kapak p{text-shadow:0 1px 8px #02363c;position:absolute;z-index:2;left:22px;right:76px;bottom:26px;font-size:19px;line-height:1.32}
+.ub{position:absolute;z-index:2;left:0;right:0;top:0;padding:56px 24px 0;pointer-events:none;text-align:center;text-shadow:0 1px 3px #033c5a,0 2px 16px #033c5a}.ub::before{content:"";position:absolute;z-index:-1;inset:0 0 -60px;background:linear-gradient(#02405ab0,#02405a80 60%,#02405a00)}#at h2{font-size:min(11vw,6.6vh,64px)}.ub p{margin-top:6px;font-size:19.500px;line-height:1.32;text-wrap:balance}
+#sy{position:absolute;z-index:3;left:24px;bottom:78px;pointer-events:none;line-height:1.1;opacity:0;transition:opacity .5s;text-shadow:0 2px 14px #02363c}#sy::before{content:"";position:absolute;z-index:-1;inset:-46px -70px -60px -60px;background:radial-gradient(closest-side,#02363cb8,#02363c70 55%,#02363c00)}#sy.var{opacity:1}#sy b{display:block;font:400 min(22vw,13vh,120px)/.84 "Yeseva One",serif;color:#ffd769}#sy span{font-weight:700;font-size:20px}
+.et{position:absolute;z-index:3;left:24px;bottom:26px;width:88px;font:600 14px/1.2 Cabin,sans-serif;opacity:.86;pointer-events:none;text-shadow:0 1px 5px #02363c}
+/* pano kenarı: paranın çevresindeki inci dizisi */
+.pn{padding:0 24px}.pn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--c1)}.pn::after{content:"";position:absolute;left:0;right:0;height:12px;background:#ffd769;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M3 6a5 5 0 0 1 10 0a5 5 0 0 1-10 0Z'/%3E%3C/svg%3E") 50% 0/16px 12px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='12'%3E%3Cpath d='M3 6a5 5 0 0 1 10 0a5 5 0 0 1-10 0Z'/%3E%3C/svg%3E") 50% 0/16px 12px repeat-x}
+.alt .pn{padding-top:30px;padding-bottom:74px}.alt .pn::after{top:8px}
+.ust .pn{padding-top:60px;padding-bottom:30px}.ust .pn::after{bottom:8px}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 2px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) + 2px)}
+#yardim{--c1:#8b2434}#kenar{--c1:#0b7079}#okeanos{--c1:#1c3350}#su{--c1:#0a5a8c}#yapim{--c1:#46553a}#gece{--c1:#141d52}#son{--c1:#a33a2a}
+#kenar h2,#su h2,#gece h2{font-size:min(8.6vw,5.4vh,56px)}
+#akraba{background:#0b6d76}#akraba article{margin-bottom:16px}#akraba article img{height:min(46vw,240px)}#akraba h3{font-size:min(7.4vw,33px);color:#ffd769}
+#zaman{background:#1c3350}.zam li{margin-bottom:min(11px,1.4vh)}.zam b{display:block;font:400 min(7vw,30px)/1.05 "Yeseva One",serif;color:#ffd769}
+#sss{background:#7c2030;--st:max(112px,min(29vw,142px))}.sss button::after{background:#ffd769;width:16px;height:16px;border-radius:50%}#sss h2{white-space:nowrap}
+#liste{background:#0a5f68}#liste button{font:400 min(22px,2.9vh)/1.08 "Yeseva One",serif}#liste [aria-current=true]{color:#ffd769}#kaynak{background:#0a4a52}#kaynak h3{font-size:28px;color:#ffd769}
+@media(max-width:360px){#k{font-size:16px}#kapak p{text-shadow:0 1px 8px #02363c;font-size:16.500px}.ub{padding-top:54px}.ub p{font-size:17px}}
+/* atlar: açık traverten sayfa, fotoğrafın altında para kenarı gibi inci dizisi (simge.js) */
+#atlar,#atlar .sgk{background:#f2e5cd}#atlar .sgk{position:absolute;inset:0;color:#1c3350;padding-bottom:70px}#atlar .sg-f{flex:none;height:min(47vh,89vw)}
+.inci{display:block;width:100%;height:12px;object-fit:cover;object-position:0 0;margin:8px 0 10px;pointer-events:none}
+#atlar h2{padding:0 24px;margin-bottom:10px;font-size:min(10.600vw,6vh,60px)}#atlar .sg-y p{font-size:1.090em}#atlar .sg-y b{font:400 min(7.800vw,4.300vh,38px)/1.1 "Yeseva One",Georgia,serif;color:#8b2434;margin-bottom:3px}#atlar .sg-i{position:absolute;left:0;bottom:26px;font-size:15px;line-height:1.2}
+#k[data-s=atlar]:not(.liste,.kay-acik) :is(#geri,#ileri){color:#1c3350;filter:none}
+@media(max-width:360px){#atlar .sg-f{height:44vh}#atlar h2{margin-bottom:5px}#atlar .sgk{padding-bottom:56px}.inci{margin:6px 0 7px}#atlar .sg-i{bottom:20px;font-size:14px}}

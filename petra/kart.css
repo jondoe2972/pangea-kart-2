@@ -1,0 +1,113 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#0a0504;overflow:hidden;overscroll-behavior:none}
+body{font:400 17px/1.45 "Hanken Grotesk",system-ui,sans-serif;color:#fff;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+#k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;background:#0a0504;user-select:none;-webkit-user-select:none}
+#sahne,#cv,#yol,#oda{position:absolute;inset:0}
+#sahne{overflow:hidden}#cv{width:100%;height:100%;pointer-events:none}
+.z{position:absolute;inset:0;overflow:hidden;opacity:0;visibility:hidden;will-change:opacity}
+.z>img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+#oda{overflow:hidden}
+#oda img{position:absolute;left:0;top:0;max-width:none;transform-origin:0 0;will-change:transform,opacity;display:block}
+#hzn{position:absolute;inset:0;transform-origin:0 0;will-change:transform;transition:transform .9s cubic-bezier(.3,.75,.2,1)}
+#oda #kup{inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}
+#oda::after{content:"";position:absolute;inset:0;background:linear-gradient(#0a0504a0,#0a050400 26%,#0a050400 62%,#0a0504b8 82%,#0a0504e0);opacity:var(--g,0)}
+#z1 img{position:absolute;max-width:none;inset:auto;width:auto;height:auto;object-fit:fill;transform-origin:0 0;will-change:transform,opacity}
+#z1::after{content:"";z-index:20;position:absolute;inset:0;background:linear-gradient(#0a050470,#0a050400 30%,#0a050400 50%,#0a0504c8 76%,#0a0504ee)}
+#z4::after{content:"";position:absolute;inset:0;background:linear-gradient(#2a0d0899,#2a0d0800 32%,#2a0d0800 60%,#1c0705c0 80%,#1c0705ea);pointer-events:none}
+#kum,#mum{position:absolute;inset:0;width:100%;height:100%}
+#z5>img{object-position:0 50%}
+#z5::after{content:"";position:absolute;inset:0;background:linear-gradient(#1d0d068c,#1d0d0600 30%,#1d0d0600 56%,#0b1a1dd0 78%,#0b1a1df2)}
+#z6{background:#c26a1e}#z6>img{width:auto;max-width:none;object-fit:fill;will-change:transform}
+#z6::after{content:"";position:absolute;inset:0;background:linear-gradient(#5b1f0050,#5b1f0000 34%,#3a120000 50%,#260b01d8 74%,#260b01 86%)}
+#z7 .hh,#cz img{position:absolute;left:0;top:0;width:auto;height:auto;max-width:none;object-fit:fill;transform-origin:0 0}
+#cz{position:absolute;inset:0;overflow:hidden;background:#bda58a}
+#cizgi{position:absolute;top:0;bottom:0;left:0;width:3px;margin-left:-1.5px;background:#fff}
+#cizgi::after{content:"";position:absolute;left:50%;top:62%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 46' fill='none' stroke='%23301009' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 15l-8 8 8 8M28 15l8 8-8 8'/%3E%3C/svg%3E")}
+#z7::after{content:"";position:absolute;inset:0;background:linear-gradient(#1a0a06a8,#1a0a0600 28%,#1a0a0600 66%,#1a0a06c8 84%,#1a0a06ec);pointer-events:none}
+#z8::after{content:"";position:absolute;inset:0;background:linear-gradient(#04060f80,#04060f00 26%,#04060f00 74%,#050203d0 90%,#050203e8);pointer-events:none}
+#z9>img{width:auto;height:auto;max-width:none;object-fit:fill;transform-origin:0 0;will-change:transform}
+#z9::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d1c3c70,#0d1c3c00 30%,#1a0c0500 66%,#1a0c05b8 82%,#1a0c05e6);pointer-events:none}
+#z10::after{content:"";position:absolute;inset:0;background:#3a100bcc;mix-blend-mode:multiply}
+#z11>img{object-position:55% 50%}
+#z11::after{content:"";position:absolute;inset:0;background:linear-gradient(#0b1018c8,#0b1018a0)}
+#z12::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 50%,#080302d0 74%,#080302f2)}
+#yol{overflow-y:scroll;overflow-x:hidden;scroll-snap-type:y mandatory;outline:0;scrollbar-width:none;overscroll-behavior:contain}
+#yol::-webkit-scrollbar{display:none}
+section{position:relative;height:100cqh;scroll-snap-align:start;scroll-snap-stop:always;padding:0 6.2cqw;overflow:hidden}
+h1,h2,#metre b{font-family:"League Gothic","Arial Narrow",sans-serif;font-weight:400}
+h2{font-size:min(17.6cqw,9.2cqh);line-height:.92;padding-top:max(58px,8.4cqh);letter-spacing:.002em;text-shadow:0 2px 26px #0a050480;text-wrap:balance}
+/* kapak: harfler yarığın yanında, ışık alan bir kaya gibi üst üste durur */
+h1{position:absolute;right:6.4cqw;top:max(52px,7.4cqh);width:32cqw;font-size:min(16.8cqh,36cqw);line-height:.775;display:grid;justify-items:center;background:url(kaya.webp) 40% 30%/330% auto;-webkit-background-clip:text;background-clip:text;color:#0000;filter:brightness(1.5) saturate(1.05)}
+h1 span{display:block;transform:scaleX(1.28)}
+.alt{position:absolute;left:6.2cqw;right:6.2cqw;bottom:max(26px,4.2cqh)}
+.alt p{text-shadow:0 1px 12px #0a0504b0;text-wrap:pretty}
+#s0 .alt{left:59cqw;right:5cqw;bottom:max(84px,12cqh);font-weight:500;font-size:16px;line-height:1.35}
+.ok{position:absolute;left:59cqw;bottom:max(22px,3.6cqh);height:46px;display:flex;align-items:center;gap:8px;font-weight:700}
+.ok svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation:in 1.7s ease-in-out infinite}
+@keyframes in{0%,100%{transform:translateY(-4px)}50%{transform:translateY(5px)}}
+/* 1 yürüyüş */
+#s1{touch-action:pan-y}
+#metre{position:absolute;left:6.2cqw;top:max(50px,7.4cqh);display:flex;align-items:baseline;gap:10px;text-shadow:0 2px 26px #0a050490}
+#metre b{font-size:min(38cqw,20cqh);line-height:.8;font-variant-numeric:tabular-nums}#metre span{font-weight:700;font-size:20px}
+#yyaz{min-height:4.4em;display:flex;align-items:flex-end}
+#yuru{position:relative;display:block;width:100%;height:64px;margin-top:16px;overflow:hidden;background:#f6d9c426;text-align:center;font-weight:700;font-size:18px;touch-action:none;clip-path:polygon(0 12%,3% 0,38% 5%,71% 0,98% 7%,100% 88%,95% 100%,55% 95%,22% 100%,1% 92%)}
+#yuru i{position:absolute;inset:0;background:#e2704a;transform-origin:0 50%;transform:scaleX(0)}
+#yuru span{position:relative}
+#yuru.bas{background:#f6d9c43d}
+/* 2 hazine */
+#noktalar{position:absolute;inset:0;pointer-events:none}
+#noktalar button{position:absolute;width:52px;height:52px;margin:-26px;pointer-events:auto;transition:opacity .4s}
+#noktalar button::before{content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-6.5px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 #fff,0 0 14px #0a0504;animation:nok 2.4s infinite}
+@keyframes nok{0%{box-shadow:0 0 0 0 #fffc,0 0 14px #0a0504}70%,100%{box-shadow:0 0 0 16px #fff0,0 0 14px #0a0504}}
+.yakin #noktalar button{opacity:0;pointer-events:none}
+.yakin #hbas{opacity:0}#hbas{transition:opacity .4s}
+#hyaz b,#nisyaz b{display:block;font:400 32px/1 "League Gothic",sans-serif;margin-bottom:6px}
+#hyaz button{display:block;font-weight:700;margin-top:8px;height:44px;text-decoration:underline;text-underline-offset:4px}
+.gizli{position:absolute;width:44px;height:44px;opacity:0;pointer-events:none;bottom:0;left:0}
+section:has(.gizli:focus-visible){outline:3px solid #fff;outline-offset:-4px}
+#s3{touch-action:none}#s4{touch-action:pan-y}#s7{touch-action:pan-y}
+#oyaz{min-height:3em}
+.dugme{min-height:50px;padding:0 24px;font-weight:700;background:#fff;color:#2a0f08;clip-path:polygon(0 8%,2% 0,45% 5%,97% 0,100% 90%,96% 100%,40% 95%,1% 100%)}
+.dugme:active{transform:scale(.97)}.dugme:not(.dolu){background:#ffffff2b;color:#fff}
+#suac{margin-top:14px;background:#7fdce4;color:#06262b}
+#syaz{min-height:4.4em}
+/* 6 kervan */
+#s6{touch-action:pan-y}
+#dyaz{min-height:5.9em}
+#duraklar{display:flex;margin-top:12px;position:relative}
+#duraklar button{flex:1;font-weight:700;font-size:15px;height:48px;opacity:.62;transition:opacity .3s;border-top:3px dotted #fff9;text-align:left}
+#duraklar button.on{opacity:1;border-top:3px solid #fff}
+#duraklar .gec{border-top-style:solid}
+/* 10 oyuklar */
+#z10 img{object-position:30% 50%}
+#nisler{position:absolute;left:6.2cqw;right:6.2cqw;top:max(172px,26cqh);bottom:max(20px,3cqh);display:grid;grid-template:repeat(2,minmax(0,1fr))/repeat(3,minmax(0,1fr));gap:min(2.4cqh,20px) 4cqw}
+#nisler button{display:flex;flex-direction:column;min-height:0;text-align:center}
+#nisler span{position:relative;flex:1;min-height:0;overflow:hidden;clip-path:polygon(0 100%,0 22%,12% 22%,12% 15%,24% 15%,24% 8%,36% 8%,36% 0,64% 0,64% 8%,76% 8%,76% 15%,88% 15%,88% 22%,100% 22%,100% 100%);background:#1b0604}
+#nisler img{position:absolute;left:7%;top:5%;width:93%;height:95%;object-fit:cover;clip-path:polygon(0 100%,0 19%,12% 19%,12% 12%,24% 12%,24% 5%,36% 5%,36% 0,60% 0,60% 5%,73% 5%,73% 12%,87% 12%,87% 19%,100% 19%,100% 100%)}
+#nisler b{font-size:15px;line-height:1.2;padding-top:7px;text-shadow:0 1px 8px #1b0604}
+#oda2{position:absolute;inset:0;background:#160705;z-index:4}
+#oda2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#oda2::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 45%,#0e0403c8 70%,#0e0403f0)}
+#oda2 div{position:absolute;z-index:1;left:6.2cqw;right:6.2cqw;bottom:max(26px,4.2cqh)}
+#oda2 h3{font:400 min(15cqw,8cqh)/.95 "League Gothic",sans-serif}#oda2 small{display:block;font-size:16px;font-weight:700;margin:6px 0 8px}
+#oda2 button{margin-top:16px}
+/* 11 merdiven */
+#s11 h2{padding-bottom:14px}
+#basamak{position:absolute;left:0;right:0;top:max(118px,17.5cqh);bottom:0;display:flex;flex-direction:column}
+#basamak button,#basamak p{background:linear-gradient(color-mix(in srgb,var(--r) 62%,#0000),color-mix(in srgb,var(--r) 82%,#0000)),url(kaya.webp) 0 0/230% auto;clip-path:polygon(calc(var(--i)*6.4cqw) 0,100% 0,100% 100%,calc(var(--i)*6.4cqw) 100%);padding:0 6.2cqw 0 calc(5cqw + var(--i)*6.4cqw)}
+#basamak button{position:relative;flex:0 0 auto;height:16.6cqh;display:flex;align-items:center;font:400 min(8.6cqw,4.9cqh)/1.02 "League Gothic",sans-serif;text-shadow:0 1px 10px #1a0703;transition:height .35s}
+#basamak button::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;background:linear-gradient(#ffd8bdd9,#ffc49e80 60%,#1a070380)}
+#basamak p{max-height:0;overflow:hidden;transition:max-height .35s;font-size:16px;flex:0 1 auto}
+#basamak p.ac{max-height:190px}#basamak p span{display:block;padding:0 0 18px;text-shadow:0 1px 8px #1a0703}
+#basamak.acik button{height:11.4cqh}
+#basamak>:last-child{flex:0 0 auto}
+.ikili{display:flex;gap:12px;margin-top:18px}
+#kapat{position:absolute;right:10px;top:max(10px,env(safe-area-inset-top));width:48px;height:48px;z-index:6;display:grid;place-items:center}
+#kapat svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;filter:drop-shadow(0 1px 4px #000)}
+#kunye{position:absolute;inset:0;z-index:5;background:#160705f5;overflow:auto;padding:64px 6.2cqw 40px;font-size:15px;user-select:text;-webkit-user-select:text}
+#kunye h3{font:400 40px/1 "League Gothic",sans-serif;margin-bottom:12px}#kunye li{list-style:none;padding:7px 0;border-top:1px solid #ffffff26}#kunye p{margin-bottom:14px}#kunye a{color:inherit}
+button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@container (min-aspect-ratio:3/5){#s0 .alt,.ok{left:67cqw}}

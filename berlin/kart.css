@@ -1,0 +1,25 @@
+#k{background:#8d8a83;color:#fff;font:600 19px/1.38 Overpass,system-ui,sans-serif}.s{background:#8d8a83}
+h1,h2,h3,.zam b{font-family:"Big Shoulders Display",Overpass,sans-serif;font-weight:800;line-height:.94;text-transform:uppercase}
+h2{font-size:min(14vw,8.8vh,88px)}@media(min-aspect-ratio:3/4){h2{font-size:min(8vh,74px)}}
+#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.6}#kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 3px #000c)}
+.giz{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+canvas.dv{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout:none}#boya canvas,#yik canvas{touch-action:none}#p3{pointer-events:none}
+#kapak p{position:absolute;z-index:2;left:24px;right:70px;bottom:22px;font-weight:700;font-size:21px;line-height:1.25;color:#fff;text-shadow:0 1px 4px #000,0 0 14px #000a}
+#rs{position:absolute;z-index:3;left:18px;right:18px;bottom:138px;display:flex;justify-content:space-between}#rs button{width:46px;height:46px;border-radius:50%;background:var(--r);border:3px solid #fff;box-shadow:0 2px 8px #0009}#rs [aria-pressed=true]{scale:1.18;box-shadow:0 0 0 3px #141414,0 3px 10px #000a}
+.dg{position:absolute;z-index:3;left:14px;right:14px;bottom:74px;display:flex;gap:8px}.dg input{min-width:0;flex:1 1 90px;width:90px;height:52px;border-radius:4px;border:3px solid #141414;background:#fff;color:#141414;padding:0 14px;font:700 19px Overpass,sans-serif;outline:none;-webkit-user-select:text;user-select:text}.d{min-height:52px;padding:2px 16px 0;border-radius:4px;background:#fff;color:#141414;border:3px solid #141414;font:800 22px/1 "Big Shoulders Display",sans-serif;text-transform:uppercase;white-space:nowrap}.d.s1{background:#ffd400}.d:active{scale:.95}
+/* pano: sınır tabelası, beyaz levha siyah çerçeve */
+.pn,.tb{color:#141414;background:#fbfaf5;border-radius:7px;box-shadow:inset 0 0 0 4px #fbfaf5,inset 0 0 0 8px #141414,0 6px 20px #0008}.pn{left:12px!important;right:12px!important;padding:26px 24px 22px}.pn::before,.pn::after{content:none}
+.alt .pn{bottom:66px!important;padding:24px 24px 20px!important}.ust .pn{top:62px!important;padding:24px 24px 20px!important}.foto.alt .f{top:0;bottom:auto;height:calc(100% - var(--ph,220px) - 52px)!important}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) - 48px)!important}
+.tb{position:absolute;z-index:3;left:12px;right:12px;bottom:66px;padding:20px 24px 16px;pointer-events:none}.tb h2{font-size:min(11vw,7vh,66px)}
+.foto{--bosluk:1}#top{background:#0e0e0e}#top .in{position:absolute;left:24px;right:24px;top:max(76px,14vh);color:#f4f2ec}#top h2{margin-bottom:24px}#top p{font-size:min(22px,3vh);margin-bottom:18px}#top .b{color:#ffd400}
+#akraba{background:#2b4a63}#akraba article{margin-bottom:16px}#akraba article img{height:min(46vw,230px)}#akraba h3{font-size:min(9.5vw,40px);color:#ffd400}
+#zaman{background:#b3123f}.zam li{display:grid;grid-template-columns:min(22vw,96px) 1fr;gap:10px;margin-bottom:min(16px,2.2vh)}.zam b{font-size:min(10.500vw,44px);color:#ffd400}
+#sss{background:#141414;--st:max(112px,min(29vw,142px))}.sss button::after{background:#ff2f6d;border-radius:50%;width:18px;height:18px;box-shadow:0 0 6px #ff2f6d}
+#liste{background:#141414}#liste button{font:800 min(27px,3.4vh)/1.0 "Big Shoulders Display",sans-serif;text-transform:uppercase}#liste [aria-current=true]{color:#ffd400}#kaynak{background:#141414}#kaynak h3{font-size:32px;color:#ffd400}
+@media(max-width:360px){#k{font-size:17px}.pn{padding:22px 20px 18px}.d{padding:2px 11px 0;font-size:19px}#rs button{width:40px;height:40px}#rs{bottom:134px}}
+#gece{background:#1c3f8a}#kim{background:#0070b8}#serit{background:#1d6b3a}#osman{background:#b3123f}#cumle{background:#4b2a86}#trabi{background:#0a7684}#iz{background:#8a3b12}#son{background:#5a2a6b}
+
+#sss h2{white-space:nowrap}@media(max-width:360px){#sss h2{font-size:12.5vw}}
+.glsiz .giz{all:unset;position:absolute;left:24px;right:24px;top:90px;font:900 64px/.95 "Big Shoulders Display",sans-serif;text-transform:uppercase;color:#fff;text-shadow:0 3px 14px #000}
+
+#kapak p{text-wrap:balance}

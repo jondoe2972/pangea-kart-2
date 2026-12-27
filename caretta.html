@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Caretta</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="caretta/kart.css">
+</head>
+<body>
+<div id="k">
+  <main id="yol" tabindex="0" aria-label="Caretta"></main>
+  <div id="sahne"></div>
+  <div id="kum" hidden aria-label="Lambalara dokunup söndür"></div>
+  <div id="kunye" hidden></div>
+  <button id="kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+</div>
+<template id="oyunyazi">
+  <div class="once"><h2>Işıkları söndür</h2><p>Yavrular denizi arıyor ama lambalar daha parlak. Dokunarak söndür. Dikkat et, birileri yeniden yakıyor.</p><button class="dug basla">Yavruları kurtar</button></div>
+  <div class="ust"><b class="var">0</b><span>/ 60 denizde</span></div>
+  <div class="sonuc"><h2></h2><p></p><button class="dug basla">Yeniden dene</button></div>
+</template>
+<script src="caretta/kart.js"></script>
+<script src="gec.js"></script>
+</body>
+</html>

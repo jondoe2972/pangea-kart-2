@@ -1,0 +1,23 @@
+#k{background:#17589a;color:#fff;font:600 18px/1.38 "Wix Madefor Text",system-ui,sans-serif}
+.s{background:#17589a}
+h1,h2,h3,.zam b,#liste button,#ys{font-family:"Climate Crisis","Wix Madefor Text",sans-serif;font-weight:400;line-height:1.02;font-variation-settings:"YEAR" 1979}
+h2{font-size:min(7.6vw,4.7vh,43px)}@media(min-aspect-ratio:3/4){h2{font-size:min(4.6vh,40px)}}
+#kapat,#menu,#geri,#ileri{color:#fff;filter:drop-shadow(0 1px 3px #000c)}#kapat svg,#menu svg,#geri svg,#ileri svg{stroke-width:2.8;stroke-linejoin:round}
+/* pano: ahu duvarı, üstünde yuvarlak iri taşlar */
+.pn{background:var(--c);padding:0 24px;--tas:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 393 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V16Q3 6 17 5L46 3Q61 3 63 17Q65 9 78 9L104 11Q115 12 117 21Q119 7 136 5L171 2Q190 2 192 18Q195 10 207 10L231 8Q243 9 245 20Q248 6 264 5L289 4Q304 5 306 18Q309 11 321 11L340 9Q351 10 353 19Q356 7 371 6L385 6Q391 7 393 14V40Z'/%3E%3C/svg%3E")}
+.pn::before{content:"";position:absolute;left:0;right:0;height:40px;background:linear-gradient(#fff3,#0000 60%),var(--c);-webkit-mask:var(--tas) 0 0/100% 100%;mask:var(--tas) 0 0/100% 100%}.alt .pn{padding-top:16px;padding-bottom:66px}.alt .pn::before{top:-38px}.ust .pn{padding-top:64px;padding-bottom:10px}.ust .pn::before{bottom:-38px;transform:scaleY(-1)}
+.foto.alt .f{height:calc(100% - var(--ph,220px) + 8px)}.foto.ust .f{top:auto;bottom:0;height:calc(100% - var(--ph,220px) + 8px)}
+.acik .pn{animation:otur .62s cubic-bezier(.3,.7,.4,1) both}.acik.alt .pn{transform-origin:0 100%}.acik.ust .pn{transform-origin:100% 0}@keyframes otur{0%{rotate:3.2deg}45%{rotate:-1.2deg}75%{rotate:.5deg}100%{rotate:0deg}}
+/* kapak */
+#kapak .f{height:100%;object-position:50% 50%}#kapak h1{position:absolute;z-index:2;left:18px;bottom:max(82px,11.2vh);font-size:min(23.5vw,14.5vh,142px);letter-spacing:-.02em}#kapak p{position:absolute;z-index:2;left:22px;right:80px;bottom:24px;font-weight:700;font-size:min(20px,5.1vw);line-height:1.25}#kapak::before{content:"";position:absolute;z-index:1;inset:62% 0 0;background:linear-gradient(#1c260000,#1c2600cc)}
+/* yüzün tamamı görünsün: yatay fotoğraf tam en */
+@media(max-aspect-ratio:3/4){#goz .f{height:calc(75vw + 6px)}#yol .f{height:calc(66.7vw + 6px)}#goz .pn{height:calc(100% - 75vw)}#yol .pn{height:calc(100% - 66.7vw)}:is(#goz,#yol) .pn{display:flex;flex-direction:column;justify-content:flex-start;padding-top:min(5vh,40px);font-size:min(5.6vw,3.1vh,25px)}#goz h2,#yol h2{font-size:min(13.4vw,8vh,78px)}:is(#goz,#yol) .pn p{margin-top:16px}}
+/* yürüt */
+#yb,#yu{position:absolute;inset:0;width:100%;height:100%}#yu{touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}#yurut h2{position:absolute;left:22px;top:60px;pointer-events:none;color:#0f3f73}#yi{position:absolute;left:23px;right:22px;top:calc(68px + min(7.8vw,4.8vh,44px));font-weight:700;line-height:1.25;color:#0c2f57;pointer-events:none}#ys{position:absolute;left:22px;bottom:24px;font-size:min(20px,5.1vw);pointer-events:none;text-shadow:0 1px 6px #000a;white-space:nowrap}
+#yd{position:absolute;left:20px;bottom:62px;display:flex;gap:10px}.d{min-height:50px;padding:0 22px;background:#a5402a;color:#fff;font:800 17px/1 "Wix Madefor Text",sans-serif;border-radius:16px 20px 14px 19px}.d.iki{background:#f3ede0;color:#3a2c1a;border-radius:19px 14px 20px 15px}
+/* benzerleri, zaman, sorular */
+#akraba{background:#6f8a2f}.akr-s h3{font-size:min(5.6vw,24px);margin-bottom:5px}#zaman{background:#5b4a35}.zam li{display:grid;grid-template-columns:min(24vw,104px) 1fr;gap:12px;margin-bottom:min(16px,2.1vh)}.zam b{font-size:min(5.6vw,24px);line-height:1.25;color:#f2c879}
+#sss{background:#a5402a;--st:max(106px,min(27vw,130px))}#sss h2{font-size:min(6.6vw,4.4vh,38px)}.sss button::after{width:14px;height:22px;background:#f3ede0;clip-path:polygon(22% 0,78% 0,86% 38%,72% 50%,100% 60%,100% 100%,0 100%,0 60%,28% 50%,14% 38%)}.sss [aria-expanded=true]::after{rotate:-90deg}
+#liste{background:#3a2c1a}#liste button{font-size:min(18px,2.5vh)}#liste [aria-current=true]{color:#f2c879}#kaynak{background:#3a2c1a}
+
+/* kapak yazısına yer */#kapak h1{translate:0 -8px}
