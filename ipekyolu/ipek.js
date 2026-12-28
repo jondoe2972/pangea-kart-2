@@ -75,7 +75,7 @@ const GKV=`out vec2 v;void main(){v=vec2((gl_VertexID<<1)&2,gl_VertexID&2)*2.-1.
 const GKF=ORT+HAVA+`in vec2 v;out vec4 o;uniform mat3 yn;void main(){vec3 d=normalize(yn*vec3(v,1.));vec3 c=gok(d);float b=gu(d.xy/max(d.z+.05,.03)*1.1+4.)*.6+gu(d.xy/max(d.z+.05,.03)*2.7)*.4;c+=vec3(.08,.075,.055)*smoothstep(.5,.85,b)*smoothstep(.03,.25,d.z);o=vec4(c+(h1(gl_FragCoord.xy*.013)-.5)/255.,1.);}`;
 class S{
   constructor(cv){this.cv=cv;this.g=GL.ac(cv,{alpha:false,antialias:true,preserveDrawingBuffer:true});this.s=DUR[0];this.z=0;this.hiz=0;this.tut=[0,0,0,0];this.cek=[0,0,0];this.d=[0,0];this.cep=0;this.uc=0;cv.addEventListener('webglcontextlost',e=>{e.preventDefault();this.hazir=false})}
-  async yukle(){if(!this.g||this.hazir)return;const g=this.g,I=await Promise.all(['yer1','yer2','yer3','yuk','desen'].map(a=>GL.yuk('ipekyolu/'+a+'.webp')));if(this.hazir)return;
+  async yukle(){if(!this.g||this.hazir)return;const g=this.g,I=await Promise.all(['yer1','yer2','yer3','yuk','desen'].map(a=>GL.yuk('ipekyolu/'+a+'.avif')));if(this.hazir)return;
     g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);
     this.P={a:GL.prog(g,AV,AF),k:GL.prog(g,KV,KF),s:GL.prog(g,GKV,GKF)};for(const p of Object.values(this.P))if(!g.getProgramParameter(p.p,g.LINK_STATUS))throw new Error('gölgelendirici');
     this.T=I.slice(0,4).map(i=>GL.doku(g,i,{mip:1}));

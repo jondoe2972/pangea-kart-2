@@ -4,7 +4,7 @@ body{font:550 19px/1.34 "Ysabeau Office",system-ui,sans-serif;color:#2a1c15;-web
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #k{position:fixed;inset:0;margin:0 auto;max-width:560px;overflow:hidden;container-type:size;touch-action:none;user-select:none;-webkit-user-select:none;outline:0;background:#d6dcc2}
 canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-section{position:absolute;inset:0;overflow:hidden;visibility:hidden;background:#d6dcc2 url(kagit.webp) 0 0/100% 100%;will-change:clip-path}
+section{position:absolute;inset:0;overflow:hidden;visibility:hidden;background:#d6dcc2 url(kagit.avif) 0 0/100% 100%;will-change:clip-path}
 /* defterin sırtı solda: kâğıt oraya doğru karanlığa kıvrılır */
 section::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#2a1c1570,#2a1c1526 3%,#2a1c1500 11%,#2a1c1500 97%,#2a1c151f)}
 section>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
@@ -30,7 +30,7 @@ h1{position:absolute;left:0;right:0;bottom:15cqh;text-align:center;font-size:min
 #notlar p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s;color:#9a2412}#notlar p.ac{grid-template-rows:1fr}#notlar p span{overflow:hidden;clip-path:inset(0 0 0 100%);transition:clip-path .9s .15s}#notlar p.ac span{clip-path:inset(0 0 0 0)}
 #kose{position:absolute;right:0;bottom:0;width:84px;height:84px;z-index:12}
 #cv{z-index:10}
-#kunye{position:absolute;inset:0;z-index:20;overflow:auto;padding:max(26px,3.6cqh) 8cqw 40px;touch-action:pan-y;background:#d6dcc2 url(kagit.webp) 0 0/100% auto}
+#kunye{position:absolute;inset:0;z-index:20;overflow:auto;padding:max(26px,3.6cqh) 8cqw 40px;touch-action:pan-y;background:#d6dcc2 url(kagit.avif) 0 0/100% auto}
 #kunye h3{font:400 40px/1 "Fondamento",serif;padding-right:50px}#kunye p{margin:12px 0 16px}#kunye li{list-style:none;padding:9px 0;border-top:1px solid #2a1c1540;font-size:16.500px}
 #kapat{position:absolute;z-index:30;right:max(8px,2cqw);top:max(8px,1.4cqh);width:50px;height:50px;display:grid;place-items:center;transition:color .3s}#kapat.ak{color:#fff9ea}
 #kapat svg{width:27px;fill:none;stroke:currentColor;stroke-width:2.300;stroke-linecap:round}

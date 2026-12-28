@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Dalında limonlar (kapak)", "Alvesgaspar, Wikimedia Commons, CC BY-SA 4.0"], ["Kesik limon (kapak ve geçiş)", "terri_bateman, Wikimedia Commons, CC0"], ["Bütün limon (kapak)", "Evan-Amos, Wikimedia Commons, kamu malı"], ["Dalında tek limon", "Alvesgaspar, Wikimedia Commons, CC BY-SA 4.0"], ["Limon dilimi", "Çeken bilinmiyor, Wikimedia Commons, CC BY-SA 3.0"], ["HMS Victory’nin top güvertesi", "Andy Li, Wikimedia Commons, CC0"], ["James Lind, gravür", "Çeken bilinmiyor, Wikimedia Commons, CC BY 4.0"], ["Londra Kalesi", "Bob Collowan, Wikimedia Commons, CC BY-SA 3.0"], ["Eski ütü (oyun)", "Genet at de.wikipedia, Wikimedia Commons, CC BY-SA 3.0"], ["Sicilya’da limon ağacı", "Rosa-Maria Rinkl, Wikimedia Commons, CC BY-SA 4.0"], ["Ağaç kavunu çiçeği", "H. Zell, Wikimedia Commons, CC BY-SA 3.0"], ["Karda limon", "böhringer friedrich, Wikimedia Commons, CC BY-SA 2.5"], ["Limonla çalışan saat", "Nevit Dilmen ( talk ), Wikimedia Commons, CC BY-SA 3.0"], ["Enterdonat limonu, Adana", "Zeynel Cebeci, Wikimedia Commons, CC BY-SA 4.0"], ["Limon yığını", "Citron, Wikimedia Commons, CC BY-SA 3.0"]],OY=6,NOT='';
 const S=[
-['kapak','<h1 aria-label="Limon"><span class="tam"><img src="limon/g_harf.webp" alt=""><img src="limon/g_dil.webp" alt=""><img src="limon/g_lim.webp" alt=""></span></h1><div class="alt"><p>Bu ekşi meyve denizcileri kurtardı ve bir casusu yakalattı.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1 aria-label="Limon"><span class="tam"><img src="limon/g_harf.avif" alt=""><img src="limon/g_dil.avif" alt=""><img src="limon/g_lim.avif" alt=""></span></h1><div class="alt"><p>Bu ekşi meyve denizcileri kurtardı ve bir casusu yakalattı.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['melez','<h2>Limon aslında bir melez</h2><p>Bir zamanlar limon diye bir meyve yoktu. <b>Turunç</b> ile <b>ağaç kavunu</b> karıştı ve limon doğdu.</p><p>Bu büyük ihtimalle Hindistan’ın kuzeydoğusunda, 2.000 yıldan uzun süre önce oldu.</p>','a',''],
 ['eksi','<h2>Neden bu kadar ekşi?</h2><p>Suyunun yüzde <b>5-6’sı</b> asittir. Portakal suyunun yaklaşık <b>beş katı</b>.</p><p>Bakterilerin çoğu bu kadar asitte çoğalamaz. Kesilen elmayı karartmaması da aynı yüzden.</p>','a',''],
 ['gemi','<h2>Fırtınadan çok adam öldürdü</h2><p>Uzun yolda denizcilerin dişleri dökülüyor, yaraları açılıyordu. Hastalığın adı <b>iskorbüt</b>.</p><p>1500 ile 1800 arasında en az <b>iki milyon denizci</b> öldü. Sebep taze yiyeceğin, yani C vitamininin bitmesiydi.</p>','a',''],
@@ -17,7 +17,7 @@ const S=[
 ['son','<h2>Mutfağındaki küçük tarih</h2><p>Hindistan’da doğdu, gemilerle dünyayı dolaştı, hasta kurtardı, casus yakalattı.</p><p>Bir dahaki sefere sıkarken <b>bir damlasını kâğıda</b> ayır.</p><div class="ikili"><button data-git="6">Mektubu yeniden ütüle</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: limon dilimi yuvarlanıp gelir, dilimleri tek tek pencere olur */
-const TAU=Math.PI*2,ZA=[-97.3,-55.5,-10,23.3,67.1,107.9,152.8,181.5,224.4,262.7].map(a=>a*Math.PI/180),DIL=new Image();DIL.src='limon/g_dil.webp';
+const TAU=Math.PI*2,ZA=[-97.3,-55.5,-10,23.3,67.1,107.9,152.8,181.5,224.4,262.7].map(a=>a*Math.PI/180),DIL=new Image();DIL.src='limon/g_dil.avif';
 const dur=(e,W,H)=>{const g=kad(0,.34,e),b=kad(.7,1,e),R0=Math.min(W*.47,H*.3),R=R0*(1+b*(Math.hypot(W,H)/2/R0*1.35));return{x:W/2-W*.5*(1-g),y:H/2+(H/2+R0*1.1)*(1-g),R,a:-(1-g)*3.6,ac:kos(0,1,(e-.3)/.36),er:kad(.64,.76,e)}};
 /* tek dilim: iki zar arası, köşeleri yuvarlak */
 function parca(q,i,ek){const t=kos(0,1,q.ac*3.4-i*.3),g=yu(t);if(g<=.01)return'';const a=ZA[i]+q.a,b=ZA[i+1]+q.a,m=(a+b)/2,h=(b-a)/2,w=q.R*(.0168*(1-q.er)-.006*q.er+(1-g)*.05)-ek,r1=q.R*(.835+.09*q.er)*(.25+.75*g)+ek,r0=Math.max(w/Math.sin(h),q.R*.135*(1-q.er)),c=q.R*.09*g*(1-q.er*.9),P=(r,o)=>(q.x+Math.cos(o)*r).toFixed(1)+' '+(q.y+Math.sin(o)*r).toFixed(1),A=r=>a+Math.asin(Math.min(1,w/r)),B=r=>b-Math.asin(Math.min(1,w/r));
@@ -38,7 +38,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -50,7 +50,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- ütü: ısınan yerde limon suyuyla yazılmış satırlar kahverengi çıkar ---- */
-const C=L[OY].m,c2=C.getContext('2d'),R_=ad=>{const i=new Image();i.src='limon/'+ad+'.webp';return i},BG=R_('oyun'),MK=R_('g_mektup'),GZ=R_('g_gizli'),UT=R_('g_utu');
+const C=L[OY].m,c2=C.getContext('2d'),R_=ad=>{const i=new Image();i.src='limon/'+ad+'.avif';return i},BG=R_('oyun'),MK=R_('g_mektup'),GZ=R_('g_gizli'),UT=R_('g_utu');
 const YN=$('#yn'),yaz=t=>{$('#ps').innerHTML=t},ILK=$('#ps').textContent;
 const KX=60,KY=790,KW=960,KH=1130,GW=48,GH=56,isi=new Float32Array(GW*GH),yan=new Float32Array(GW*GH),hed=new Uint8Array(GW*GH);let hs=0;
 const mc=document.createElement('canvas');mc.width=GW;mc.height=GH;const mx=mc.getContext('2d'),md=mx.createImageData(GW,GH),yc=document.createElement('canvas');yc.width=GW;yc.height=GH;const yx=yc.getContext('2d'),yd=yx.createImageData(GW,GH),sc=document.createElement('canvas');sc.width=KW;sc.height=KH;const sx_=sc.getContext('2d');

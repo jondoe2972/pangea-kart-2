@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Somali devekuşu (kapak)", "Annika Lindqvist, iNaturalist, CC BY 4.0"], ["Yürüyen erkek devekuşu", "Jan Ebr & Ivana Ebrová, iNaturalist, CC BY 4.0"], ["Kanatlarını açan erkek", "Jan Ebr & Ivana Ebrová, iNaturalist, CC BY 4.0"], ["Koşan erkek devekuşu", "Jan Ebr & Ivana Ebrová, iNaturalist, CC BY 4.0"], ["Yumurtalarını çeviren dişi", "Jono, iNaturalist, CC BY 4.0"], ["Yakından göz ve gaga", "Tony Wills, Wikimedia Commons, CC BY-SA 3.0"], ["Yuvasındaki dişi", "Jono, iNaturalist, CC BY 4.0"], ["Dişi ve erkek yan yana", "Annika Lindqvist, iNaturalist, CC BY 4.0"], ["Dişi ve yavruları", "Caelio, Wikimedia Commons, CC BY-SA 3.0"], ["Otlayan erkek", "Dave Brown, iNaturalist, CC0"], ["Devekuşu çiftliği, 1900 civarı", "Çeken bilinmiyor, Wikimedia Commons, kamu malı"], ["Çayırda koşan erkek", "Andrew Allen, iNaturalist, CC BY 4.0"]],OY=3,NOT='Yarıştaki devekuşu gerçek bir fotoğraftır. Bacakları bilgisayarda hareket ettirildi. Yuva sayfasındaki gece renkleri de sonradan verildi.';
 const S=[
-['kapak','<h1>DEVE<br>KUŞU</h1><img class="onde" src="devekusu/on.webp" alt=""><div class="ort"></div><div class="alt"><p>Uçamayan ama saatte 70 kilometre hızla koşan, dünyanın en büyük kuşudur.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1>DEVE<br>KUŞU</h1><img class="onde" src="devekusu/on.avif" alt=""><div class="ort"></div><div class="alt"><p>Uçamayan ama saatte 70 kilometre hızla koşan, dünyanın en büyük kuşudur.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['boy','<h2>Evine girse başı tavana değer</h2><p>Erkek devekuşunun boyu <b>2 metre 80 santimi</b> bulur. Ağırlığı 100 kiloyu geçer.</p><p>Uzun boynu, iri gözleri ve sallanarak yürüyüşü deveye benzetilmiş. Adı da buradan gelmiş.</p>','a',''],
 ['kanat','<h2>Kanadı var ama uçamaz</h2><p>Kanatları açılınca 2 metreye ulaşır. Bu kanatlar o ağır gövdeyi havaya kaldıramaz.</p><p>Koşarken onları <b>dümen gibi</b> kullanır. Kanatlarıyla döner ve fren yapar.</p>','a',''],
 ['oyun','','yaris',''],
@@ -35,7 +35,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -47,7 +47,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 const KOYU=S.map((_,i)=>i);S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- yarış: fotoğraftaki devekuşu koşar, sen sol-sağ basarsın ---- */
-const C=L[OY].m,K=L[OY].t,c2=C.getContext('2d'),R={};for(const a of['cayir','p-govde','p-a1','p-a2','p-c1','p-c2']){R[a]=new Image();R[a].src='devekusu/'+a+'.webp'}
+const C=L[OY].m,K=L[OY].t,c2=C.getContext('2d'),R={};for(const a of['cayir','p-govde','p-a1','p-a2','p-c1','p-c2']){R[a]=new Image();R[a].src='devekusu/'+a+'.avif'}
 const dug=$('.basla',K),ay=$('.ayaklar',K),AB=[...ay.children];let hal='bekle',t0=0,sen=0,senG=0,sira=-1,faz=.62,kay=0,hiz=.32,onc=0,son_=0;
 const yaz=(b,m)=>{$('#kb').textContent=b;$('#ky').textContent=m;for(const e of[$('#kb'),$('#ky')])e.animate?.([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:300,easing:'ease-out'})};
 const cub=(d,s)=>{$('#pd').style.transform=`scaleX(${d/100})`;$('#ps').style.transform=`scaleX(${s/100})`;$('#md').textContent=Math.round(d)+' m';$('#ms').textContent=Math.round(s)+' m'};

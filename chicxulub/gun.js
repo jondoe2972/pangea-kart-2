@@ -75,7 +75,7 @@ void main(){vec2 sc=v;float sa=olay.x;sc+=sa*vec2(gur(vec2(t*13.,1.))-.5,gur(vec
  c=mix(c,vec3(dot(c,vec3(.3,.59,.11))),clamp(.12*kar+F*.75,0.,1.));c=c/(1.+max(vec3(0.),c-.82)*.62);c+=(h1(v*913.+fract(t))-.5)*.018;o=vec4(clamp(c,0.,1.),1.);}`;
 class S{
  constructor(c){this.c=c;const g=this.g=GL.ac(c,{alpha:false,preserveDrawingBuffer:true});if(!g)return;this.P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',FS);this.va=g.createVertexArray();this.T=[]}
- async yukle(){const g=this.g,I=await Promise.all(['a','m','k','w','d','e'].map(n=>GL.yuk('chicxulub/'+n+'.webp')));for(const[i,m]of I.entries()){this.T.push(GL.doku(g,m,{alfa:i===3||i===4,mip:i!==1}));await bekle(0)}this.hazir=1}
+ async yukle(){const g=this.g,I=await Promise.all(['a','m','k','w','d','e'].map(n=>GL.yuk('chicxulub/'+n+'.avif')));for(const[i,m]of I.entries()){this.T.push(GL.doku(g,m,{alfa:i===3||i===4,mip:i!==1}));await bekle(0)}this.hazir=1}
  ciz(K,t){const g=this.g,u=this.P.u,c=this.c;if(!g||!this.hazir||g.isContextLost())return;g.viewport(0,0,c.width,c.height);g.disable(g.BLEND);g.useProgram(this.P.p);g.bindVertexArray(this.va);['tA','tM','tK','tW','tD','tE'].forEach((a,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,this.T[i]);g.uniform1i(u[a],i)});
   g.uniform1f(u.asp,c.height/c.width);g.uniform1f(u.t,t);for(const k of['cis','ates','olay','son'])g.uniform4fv(u[k],K[k]);g.drawArrays(g.TRIANGLES,0,3)}
 }

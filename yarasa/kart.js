@@ -1,6 +1,6 @@
 'use strict';
 Kur('yarasa','M12 7l1.5-3 1 3C17 6 20 6.5 22 9c-2 0-3 1.5-3 4-1.5-1.5-3.5-1.5-4.5 1L12 19l-2.5-5C8.5 11.5 6.5 11.5 5 13c0-2.5-1-4-3-4 2-2.5 5-3 7.5-2l1-3z',[
-['kapak','Yarasa',{html:`<img class="f" src="yarasa/kapak.webp" alt="Gece göğünde kanatlarını açmış uçan yarasa"><canvas id="kc" aria-hidden="true"></canvas><h1>Yarasa</h1><p>Uçabilen tek memelidir. Karanlıkta sesle gör.</p>`}],
+['kapak','Yarasa',{html:`<img class="f" src="yarasa/kapak.avif" alt="Gece göğünde kanatlarını açmış uçan yarasa"><canvas id="kc" aria-hidden="true"></canvas><h1>Yarasa</h1><p>Uçabilen tek memelidir. Karanlıkta sesle gör.</p>`}],
 ['ses','Sesle gör',{html:`<canvas id="sc" data-tut role="img" aria-label="Karanlık mağara. Parmağını basılı tutunca çığlık atarsın, duvarlar nokta nokta görünür. Sürükleyerek uç, güveleri yakala."></canvas><h2>Sesle gör</h2><p id="si" role="status"></p><b id="ss"></b><div id="sd"><button class="d" id="st" hidden>Tekrar</button><button class="d iki" id="sp" hidden>Paylaş</button></div>`}],
 ['bas','Baş aşağı yorulmaz',{f:'asili',alt:'Dalda baş aşağı asılı, kanadı ışıkta turuncu parlayan Malaya uçan tilkisi',p:'Kendi ağırlığı ayaklarını kilitler, uyurken bile düşmez. Bırakması yeter, hemen uçar.',c:'#c2521c',op:'50% 30%'}],
 ['el','Eliyle uçar',{f:'kanat',alt:'Güneşi arkasına almış, kanat kemikleri görünen sarı kanatlı yarasa',yer:'ust',op:'58% 50%',p:'Kanattaki çubuklar parmak kemikleri. Gerçekten uçabilen tek memeli o. Sincap uçmaz, süzülür.',c:'#f1b04c',y:'#1d120a'}],

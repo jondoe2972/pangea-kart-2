@@ -24,7 +24,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.webp`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.avif`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s);if(L[s+1])L[s+1].t.querySelectorAll('img').forEach(r=>r.decode?.().catch(()=>{}))}
 }
@@ -53,7 +53,7 @@ const dokun=(sayfa,f)=>{let b=null;yol.addEventListener('pointerdown',e=>{b=Math
 /*+ortak2*/
 const tuv=i=>{const c=document.createElement('canvas');c.className='tuv';L[i].m.after(c);return c},cz=(C_,dm=2)=>{const x=C_.getContext('2d');return()=>{const W=yol.clientWidth,H=yol.clientHeight,d=Math.min(dm,devicePixelRatio||1),[w,h]=boyut(C_,W,H,d);x.setTransform(w/W,0,0,h/H,0,0);x.clearRect(0,0,W,H);return[x,W,H]}},rs=i=>{const v=Math.sin(i*127.1+11.7)*43758.5453;return v-Math.floor(v)};
 /* fil: dört bacağı kalçadan dönen gerçek siluet */
-const FI=new Image;FI.src='hannibal/fil.webp';const FW=403,FH=295,FR={};
+const FI=new Image;FI.src='hannibal/fil.avif';const FW=403,FH=295,FR={};
 function renkli(r){if(FR[r])return FR[r];const c=document.createElement('canvas');c.width=FW;c.height=FH*4;const x=c.getContext('2d');x.drawImage(FI,0,0);x.globalCompositeOperation='source-in';x.fillStyle=r;x.fillRect(0,0,c.width,c.height);return FR[r]=c}
 function fil(x,X,Y,b,f,r){if(!FI.complete||!FI.naturalWidth)return;const I=renkli(r),s=b/FW,A=.20;const par=(i,px,py,a,dx=0)=>{x.save();x.translate((px+dx)*s,py*s);x.rotate(a);x.drawImage(I,0,FH*i,FW,FH,-px*s,-py*s,FW*s,FH*s);x.restore()};x.save();x.translate(X-b*.47,Y-(FH-4)*s-Math.abs(Math.sin(f*2))*b*.006);
  /* ayak yere basarken geri kayar, havadayken biraz kalkar */par(3,86,158,-Math.sin(f+3.14)*A,8);par(2,254,158,-Math.sin(f+1.57)*A+.20-.06);par(0,200,100,Math.sin(f*2)*.006);par(3,86,158,-Math.sin(f)*A);par(1,222,158,-Math.sin(f+4.71)*A);x.restore()}

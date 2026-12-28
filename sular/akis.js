@@ -73,7 +73,7 @@ float ak0(float x){return hz*mix(.330,.150,smoothstep(.40,.62,x));}
    vec2 db=dv/bo+.5;if(db.x>0.&&db.x<1.&&db.y>0.&&db.y<1.){vec4 a=texture(Y,db);r=mix(r,a.rgb*.95,a.a);}}
   r*=1.-.16*dot(v-.5,v-.5);r=r*1.06-.01;o=vec4(clamp(r+(h1(gl_FragCoord.xy)-.5)/255.,0.,1.),1.);}`)};
  this.va=g.createVertexArray()}
-yukle(){if(!this.g)return Promise.reject();return this.yk=this.yk||Promise.all([GL.yuk('sular/dalga.webp'),GL.yuk('sular/tekne.webp')]).then(([a,b])=>{const g=this.g;this.F=GL.doku(g,a,{tekrar:1,mip:1});this.Y=GL.doku(g,b,{mip:1});this.hazir=1})}
+yukle(){if(!this.g)return Promise.reject();return this.yk=this.yk||Promise.all([GL.yuk('sular/dalga.avif'),GL.yuk('sular/tekne.avif')]).then(([a,b])=>{const g=this.g;this.F=GL.doku(g,a,{tekrar:1,mip:1});this.Y=GL.doku(g,b,{mip:1});this.hazir=1})}
 hedef(w,h,tip,sz){const g=this.g,F={2:[g.RG16F,g.RG],1:[g.R16F,g.RED],4:[g.RGBA16F,g.RGBA]}[tip],t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,F[0],w,h,0,F[1],g.HALF_FLOAT,null);for(const[a,b]of[[g.TEXTURE_MIN_FILTER,sz],[g.TEXTURE_MAG_FILTER,sz],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,a,b);const f=g.createFramebuffer();g.bindFramebuffer(g.FRAMEBUFFER,f);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,t,0);return{t,f,w,h,sil(){g.deleteTexture(t);g.deleteFramebuffer(f)}}}
 cift(w,h,tip,sz){const a=[this.hedef(w,h,tip,sz),this.hedef(w,h,tip,sz)];return{get o(){return a[0]},get y(){return a[1]},don(){a.reverse()},sil(){a.forEach(x=>x.sil())}}}
 /* boyut değişince dokular yenilenir */

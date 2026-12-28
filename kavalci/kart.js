@@ -17,7 +17,7 @@ const S=[
 ['son','<h2>Hameln masalı hâlâ oynuyor</h2><p>Kasabalılar her yaz bu hikâyeyi sokakta <b>oyun ve müzikal</b> olarak sahneliyor.</p><div class="ikili"><button data-git="2">Kavalı çal</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: Hameln evlerinin ahşap çatkısı kurulur, bölmeler tek tek yeni sayfaya açılır */
-const TAU=Math.PI*2,KR=new Image();KR.src='kavalci/kiris.webp';
+const TAU=Math.PI*2,KR=new Image();KR.src='kavalci/kiris.avif';
 const SX=[0,.335,.665,1],SY=[0,.25,.5,.75,1],SR=[5,1,9,3,11,0,7,4,10,2,8,6];
 /* kirişler: x0,y0,x1,y1,girişin başı */
 const KI=[...SX.map((x,i)=>i%2?[x,0,x,1,.03*i]:[x,1,x,0,.03*i]),...SY.map((y,i)=>i%2?[0,y,1,y,.10+.02*i]:[1,y,0,y,.10+.02*i]),[0,.25,.335,0,.22],[1,.25,.665,0,.23],[0,.75,.335,1,.24],[1,.75,.665,1,.25],[.335,.5,.665,.75,.24],[.665,.5,.335,.75,.26]].sort((a,b)=>b[4]-a[4]);
@@ -37,7 +37,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -49,7 +49,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- kavalı çal, fareler gelsin ---- */
-const C=L[OY].m,c2=C.getContext('2d'),KA=new Image(),FA=new Image();KA.src='kavalci/g_kaval.webp';FA.src='kavalci/g_fare.webp';
+const C=L[OY].m,c2=C.getContext('2d'),KA=new Image(),FA=new Image();KA.src='kavalci/g_kaval.avif';FA.src='kavalci/g_fare.avif';
 const YN=$('#yn'),yaz=t=>{$('#ps').textContent=t},ILK=$('#ps').textContent,EZ=[587.3,784,880,932.3,880,784,698.5,784,880,587.3,698.5,784],N=EZ.length;
 let on='',G=[],zn=-9e9,zs=0,ac=null;
 const ses=f=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume?.();const t=ac.currentTime,g=ac.createGain(),o=ac.createOscillator(),o2=ac.createOscillator(),g2=ac.createGain(),v=ac.createOscillator(),vg=ac.createGain();g.connect(ac.destination);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.17,t+.03);g.gain.setValueAtTime(.15,t+.26);g.gain.exponentialRampToValueAtTime(.001,t+.52);o.type='triangle';o.frequency.value=f;o2.frequency.value=f*2;g2.gain.value=.22;v.frequency.value=5.5;vg.gain.value=f*.007;v.connect(vg);vg.connect(o.frequency);o.connect(g);o2.connect(g2);g2.connect(g);for(const q of[o,o2,v]){q.start(t);q.stop(t+.55)}}catch(_){}};

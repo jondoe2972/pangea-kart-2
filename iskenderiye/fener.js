@@ -131,7 +131,7 @@ class S{
     c.addEventListener('webglcontextlost',e=>{e.preventDefault();this.kayip=1});
     /* hal: geçiş ve oyun dışarıdan ayarlar */
     this.h={yl:-1,kam:0,kay:0,cx:0,cz:46,H:196,ak:0,ge:0,at:0,isi:0,T:-99,Tb:0,Tu:0,tas:null,g:[.62,.62,.62],n:[]}}
-  async yukle(){const g=this.g,Y=['kule_g','kule_a','varis','tas_r','tas_n','atlas'],R=await Promise.all(Y.map(f=>GL.yuk(A+f+'.webp')));if(g.isContextLost())return;
+  async yukle(){const g=this.g,Y=['kule_g','kule_a','varis','tas_r','tas_n','atlas'],R=await Promise.all(Y.map(f=>GL.yuk(A+f+UZANTI_(f))));if(g.isContextLost())return;
     /* atlas: gök, deniz dibi ve ateş ışığı tek dosyada; derinlik, yüzey yönü ve örtü üç gri parça */
     const at=R.pop(),kes=(x,y,w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d',{willReadFrequently:true}).drawImage(at,x,y,w,h,0,0,w,h);return c},vv=kes(1100,2824,550,1045),v2=vv.getContext('2d'),vd=v2.getImageData(0,0,550,1045);
     [1,2].forEach(i=>{const e=kes(1100+i*550,2824,550,1045).getContext('2d').getImageData(0,0,550,1045).data;for(let k=0;k<e.length;k+=4)vd.data[k+i]=e[k]});v2.putImageData(vd,0,0);

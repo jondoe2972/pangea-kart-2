@@ -45,7 +45,7 @@ dl{gap:min(12px,1.5cqh)}dt{font:700 min(17.4px,2.12cqh)/1.2 "Texturina",serif;co
 section.x article{inset:0}
 .alt{position:absolute;left:7cqw;right:7cqw;bottom:max(30px,4.6cqh)}
 h1{position:absolute;left:0;right:0;top:4.6cqh;margin:0;text-align:center;line-height:.86;font-size:min(29cqw,14.6cqh);letter-spacing:-.03em;color:#fff7e2;text-shadow:0 .02em .2em #1e1a4433;white-space:nowrap}h1 i{display:block;font-style:normal}h1 i+i{padding-left:.12em}
-.onde{position:absolute;inset:0;background:url(on.webp) 50% 50%/cover no-repeat;pointer-events:none}
+.onde{position:absolute;inset:0;background:url(on.avif) 50% 50%/cover no-repeat;pointer-events:none}
 .gor h1 i{animation:gelis 1.3s cubic-bezier(.2,.7,.2,1) both}.gor h1 i+i{animation-delay:.22s}@keyframes gelis{from{clip-path:inset(-10% 100% -20% 0);transform:translateY(.06em)}to{clip-path:inset(-10% -5% -20% 0);transform:none}}
 .dizeli .dz{position:absolute;left:7cqw;right:4cqw;top:max(74px,10cqh)}.dizeli .dz p{font:600 min(7.9cqw,4.1cqh)/1.34 "Texturina",serif;color:#2c2756;margin:0;white-space:nowrap}.dizeli .dz p:nth-child(even){padding-left:5cqw}
 .dizeli.gor .dz p{animation:satir .9s ease-out both}.dizeli.gor .dz p:nth-child(2){animation-delay:.35s}.dizeli.gor .dz p:nth-child(3){animation-delay:.8s}.dizeli.gor .dz p:nth-child(4){animation-delay:1.15s}@keyframes satir{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% -5% -10% 0)}}

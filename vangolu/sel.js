@@ -50,7 +50,7 @@ void main(){float d=length(q);if(e.y>1.5){float a=e.z*pow(max(0.,1.-d),1.6);o=ve
  vec3 r=textureLod(foto,(p-qq*(e.x*9.+22.))/B,3.).rgb;float ke=smoothstep(.45,1.,d);vec3 c=r*(1.05-.40*ke)+vec3(.84,.90,.94)*(.20+.55*smoothstep(.1,-.95,qq.y)*ke+.30*smoothstep(.35,.95,qq.y)*(1.-ke));
  float s=smoothstep(.34,.08,length(qq-vec2(-.34,-.42)));c+=s*.85;float a=smoothstep(1.,.80,d)*e.z*(.72+.28*max(ke,s));o=vec4(c*a,a);}`;
 class S{constructor(c){this.c=c;this.g=GL.ac(c);this.t=0;this.k={x:770,y:768,h:1536};this.bl=[];this.pr=[];this.go=[];this.su=0}
- async yukle(){const g=this.g,A='vangolu/';const[f,a,k,b]=await Promise.all(['sahne','arka','akis','balik'].map(n=>GL.yuk(A+n+'.webp')));
+ async yukle(){const g=this.g,A='vangolu/';const[f,a,k,b]=await Promise.all(['sahne','arka','akis','balik'].map(n=>GL.yuk(A+n+'.avif')));
   this.T=[GL.doku(g,f,{mip:1}),GL.doku(g,a),GL.doku(g,k),GL.doku(g,b,{mip:1,alfa:1})];this.oran=b.naturalHeight/b.naturalWidth;this.va=g.createVertexArray();
   this.P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',`in vec2 v;out vec4 o;uniform vec4 kam;${SU}
    void main(){vec2 p=kam.xy+(v-.5)*kam.zw;o=vec4(su(p),1.);}`);

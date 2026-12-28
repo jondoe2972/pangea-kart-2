@@ -20,7 +20,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x));let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n);
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY)for(const q of l.y)if(!q.m.src)q.m.src=`tower/${l.f}.webp`;const ac=i===n||i===n+1&&e>.001;l.z.style.visibility=ac?'visible':'hidden';if(!ac){l.z.classList.remove('acil');return}const k=i===n&&e>.001;l.z.classList.toggle('acil',k);
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY)for(const q of l.y)if(!q.m.src)q.m.src=`tower/${l.f}.avif`;const ac=i===n||i===n+1&&e>.001;l.z.style.visibility=ac?'visible':'hidden';if(!ac){l.z.classList.remove('acil');return}const k=i===n&&e>.001;l.z.classList.toggle('acil',k);
     if(k){const a=96*Math.pow(e,1.35);l.y[0].d.style.transform=`rotate(${-a}deg)`;l.y[1].d.style.transform=`rotate(${a}deg)`}else l.y[0].d.style.transform='';
     l.z.style.setProperty('--k',i===n?0:(1-e)*.6)});
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
@@ -30,7 +30,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(
 $('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML='<h2>Fotoğraflar</h2><p>Otobüs ve açık köprü gerçek fotoğraflardan kesildi; yan yüz düzleştirildi, yazıları yeniden yazıldı. Diğer kaynaksız görünenler Unsplash’ten.</p><ul></ul>';FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
 $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
 /* ---- otobüsle atla: basılı tutunca gaz. Ölçüler metre; sıfır noktası sol kanadın menteşesi ---- */
-const O=L[OY].m,O2=L[OY].y[1].m,ox=O.getContext('2d'),o2=O2.getContext('2d'),im=a=>{const i=new Image;i.src=`tower/${a}.webp`;return i},KOP=im('kopru'),ON=im('on'),KAN=im('kanat'),ARK=im('arka'),BUS=im('bus');
+const O=L[OY].m,O2=L[OY].y[1].m,ox=O.getContext('2d'),o2=O2.getContext('2d'),im=a=>{const i=new Image;i.src=`tower/${a}.avif`;return i},KOP=im('kopru'),ON=im('on'),KAN=im('kanat'),ARK=im('arka'),BUS=im('bus');
 const M=19.62,HX=748,HY=1172,BOY=30.5,G=9.8,GAZ=4.4,BAS=-34,SERT=5.2,BOSLUK=[0,2,4,6,8,10,12,14,16];
 const U=KB.u={mod:'bekle',sev:0,rek:-1,x:BAS,y:0,v:5.3,vx:0,vy:0,a:0,te:0,fi:0,gaz:0,t:0,cam:null,son:''};
 let W=0,H=0,gd=1,s=1,uy=0,su=[];

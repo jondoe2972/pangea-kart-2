@@ -1,7 +1,7 @@
 /* Kafatası sayfası ve 59 çizgi */
 'use strict';
 /* gerçek kafatası ve alt çene; iki fotoğrafın ölçeği cetvellerinden eşitlendi */
-const Cene={r:{},async yukle(){await Promise.all(['ust','cene'].map(f=>new Promise(o=>{const i=new Image;i.onload=i.onerror=o;i.src='tazmanya/'+f+'.webp';this.r[f]=i})))},
+const Cene={r:{},async yukle(){await Promise.all(['ust','cene'].map(f=>new Promise(o=>{const i=new Image;i.onload=i.onerror=o;i.src='tazmanya/'+f+'.avif';this.r[f]=i})))},
  ciz(c,W,H,t0,t1,p){const o=Math.min(devicePixelRatio||1,2);if(c.width!==Math.round(W*o)||c.height!==Math.round(H*o)){c.width=Math.round(W*o);c.height=Math.round(H*o)}const x=c.getContext('2d');x.setTransform(o,0,0,o,0,0);x.clearRect(0,0,W,H);
   const{ust:U,cene:C}=this.r;if(!U?.naturalWidth||!C?.naturalWidth)return;const h=t1-t0,A=27*Math.PI/180,B=53*Math.PI/180,k=Math.min(W*.80/1121,h/1545),jx=W-Math.max(212*k+4,(W-1000*k)*.5-6),jy=t0+k*655;
   const g=(r,a,s,X,Y)=>{x.save();x.translate(jx,jy);x.rotate(a);x.scale(k*s,k*s);x.shadowColor='#1b240f73';x.shadowBlur=26*o*k*2;x.shadowOffsetX=6*o;x.shadowOffsetY=16*o;x.drawImage(r,-X,-Y);x.restore()};

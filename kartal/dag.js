@@ -43,7 +43,7 @@ void main(){vec2 d=v-od;vec3 c=vec3(0.);if(bl>.002){float j=h1(gl_FragCoord.xy)-
 };
 class Dag{
  constructor(c){this.c=c;this.g=GL.ac(c,{alpha:false,antialias:false});this.hz=0;this.sp={}}
- async yuk1(ad){return GL.yuk('kartal/'+ad+'.webp')}
+ async yuk1(ad){return GL.yuk('kartal/'+ad+UZANTI_(ad))}
  async yukle(){if(this.hz||!this.g)return;const g=this.g;const Y=['h',...DKARE.map(k=>k[4]),'dt','gok','kes'],[hh,...P]=await Promise.all(Y.map(a=>this.yuk1(a)));this.kesR=P[6];
   this.p={};for(const k of['yer','res','gol'])this.p[k]=GL.prog(g,DF[k+'V'],DF[k]);this.p.gok=GL.prog(g,GL.tam,DF.gok);this.p.son=GL.prog(g,GL.tam,DF.son);this.va=g.createVertexArray();
   this.L=DKARE.map((k,i)=>{if(!k[3])return{k,yalniz:1,c:GL.doku(g,P[i],{mip:1})};const n=k[3],c=document.createElement('canvas');c.width=c.height=n;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(hh,-512*i,0);const d=x.getImageData(0,0,n,n).data,H=new Float32Array(n*n);for(let j=0;j<n*n;j++)H[j]=1900+(d[j*4]*256+d[j*4+1])*.05-DYER;

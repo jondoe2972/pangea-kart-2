@@ -22,7 +22,7 @@ const KAB=Array.from({length:230},(_,i)=>[rast(i),Math.pow(rast(i+300),2.2),.6+r
 const kenar=(x,e,n,W,H)=>H*(1.09-e*1.2)+Math.sin(x/W*4.2+n*2.1+e*2)*H*.035+Math.sin(x/W*9.5+n+e*4)*H*.014+Math.sin(x/W*23+n*5)*H*.004;
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`caretta/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`caretta/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;
     if(y){const q=[];for(let k=0;k<=30;k++){const x=W*k/30;q.push(x.toFixed(1)+'px '+(kenar(x,e,n,W,H)+20).toFixed(1)+'px')}l.z.style.clipPath=`polygon(${q.join()},100% 101%,0 101%)`}else l.z.style.clipPath='none';l.z.style.setProperty('--k',y?0:e*.35)});
   kopuk.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(kopuk.width!==Math.round(W*d)||kopuk.height!==Math.round(H*d)){kopuk.width=Math.round(W*d);kopuk.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);
     const cz=(o,f)=>{kx.beginPath();for(let k=0;k<=60;k++){const x=W*k/60;kx.lineTo(x,kenar(x,e,n,W,H)+o+f*Math.sin(x/11+n)*2.4+f*Math.sin(x/5.3)*1.3)}},bant=(a,b,c)=>{cz(a,1);for(let k=60;k>=0;k--){const x=W*k/60;kx.lineTo(x,kenar(x,e,n,W,H)+b)}kx.closePath();kx.fillStyle=c;kx.fill()};
@@ -34,7 +34,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(
 $('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML='<h2>Fotoğraflar</h2><p>Yavruların hepsi gerçek Caretta caretta. Kare fotoğraflar telefona sığsın diye kumu uzatıldı. Kaynağı yazmayanlar Unsplash’ten.</p><ul></ul>';FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
 $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
 /* ---- gece kumsalı, tepeden: yavrular en parlak yere yürür. Lambalara dokun, söndür ---- */
-const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,im=a=>{const i=new Image;i.src=`caretta/${a}.webp`;return i},GECE=im('gece'),ILIK=im('ilik');
+const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,im=a=>{const i=new Image;i.src=`caretta/${a}.avif`;return i},GECE=im('gece'),ILIK=im('ilik');
 const ADET=60,U=KB.u={mod:'bekle',y:[],l:[],t:0,var:0,yor:0,sira:0};let W=0,H=0,gd=1,iz,ix,sD=0;
 // yerleşim: x ve y ekran oranı, etki yarıçapı, tür
 const YER=[[.17,.90,1.05,'ev'],[.50,.93,1.05,'ev'],[.83,.90,1.05,'ev'],[.13,.52,.8,'sem'],[.88,.60,.8,'sem'],[.80,.38,.7,'sem']];

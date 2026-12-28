@@ -13,7 +13,7 @@ const S=[
 ['yagmur','<h2>Yağmazsa dünya bekliyor</h2><p>Havuzların suyu gölden, gölün suyu yağmurdan geliyor. 2023’te az yağınca göl alçaldı, günde geçen gemi sayısı düşürüldü, açıkta kuyruk oldu.</p><p>Üstelik göl, Panama City’nin de içme suyu. Her geçişte gemilerle insanlar aynı suyu paylaşıyor.</p><p>Kanalı 1914’te Amerika açtı, 1999’un son günü Panama devraldı.</p><div class="ikili"><button data-git="2">Gemiyi sok</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a',Z(36,54,66)]];
 setTimeout(()=>KN(),400);
 /* geçiş: iki kanatlı havuz kapısı kapanır, aralığından su sızar, geri açılır */
-let KN_;const KN=()=>{if(!KN_){KN_=new Image;KN_.src='panama/kanat.webp'}return KN_},ACI=e=>e<.42?1-yum(e/.42):e<.56?0:yum((e-.56)/.44);
+let KN_;const KN=()=>{if(!KN_){KN_=new Image;KN_.src='panama/kanat.avif'}return KN_},ACI=e=>e<.42?1-yum(e/.42):e<.56?0:yum((e-.56)/.44);
 function kes(z,yeni,e,n,W,H){KN();if(!yeni){z.style.setProperty('--k',Math.min(.5,e*1.1));return}z.style.clipPath=e<.49?'inset(100% 0 0 0)':'none';z.style.setProperty('--k',e<.49?0:.5*(1-e)*2)}
 function ust(c,e,n,W,H){const o=ACI(e),q=KN(),t=o*1.5,N=22,cx=W/2,cy=H*.44,F=W*1.15,R=W/2+1,k=-W*.34*o*o*o,co=Math.cos(t),si=Math.sin(t);
 const pr=u=>{const s=F/(F+R*u*si);return[cx+(R*u*co+k-cx)*s,s]};
@@ -28,7 +28,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -39,7 +39,7 @@ $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- gemiyi havuza sok: gerçek ölçülerle iki yanda 60 santim ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',x:0,v:0,h:0,D:0,n:0,t:0,z:0,sog:0,kiv:[],tut:null,sal:0,kap:0};let W=0,H=0,gd=1,LW=1,SW=1,SL=1,BY=0;
-const res=f=>{const i=new Image;i.src=KLS+'/'+f+'.webp';return i},GE=res('gemi'),SU=res('su'),BE=res('beton');let dSu=null,dBe=null;
+const res=f=>{const i=new Image;i.src=KLS+'/'+f+'.avif';return i},GE=res('gemi'),SU=res('su'),BE=res('beton');let dSu=null,dBe=null;
 /* zemin bir kez çizilir, sonra yalnız kaydırılır */
 const tuval=(w,h,f)=>{const q=document.createElement('canvas');q.width=Math.ceil(w*gd);q.height=Math.ceil(h*gd);const c=q.getContext('2d');c.scale(gd,gd);f(c);return q};
 function zemin(){dSu=tuval(W+20,H+450,c=>{c.scale(.5,.5);c.fillStyle=c.createPattern(SU,'repeat');c.fillRect(0,0,W*2+40,H*2+900)});const w=(W-LW)/2+12,h=H+354;dBe=tuval(w,h,c=>{c.save();c.translate(w-150,0);c.scale(.5,.5);c.fillStyle=c.createPattern(BE,'repeat');c.fillRect(-900,0,2000,h*2);c.restore();c.fillStyle='#e0b21f';c.fillRect(w-4,0,3,h);c.fillStyle='#0003';c.fillRect(w-1,0,1,h);const x=w-24;c.fillStyle='#0002';c.fillRect(x-12,0,24,h);c.fillStyle='#4c4741';for(const q of[-9,8])c.fillRect(x+q,0,2,h);c.fillStyle='#4c474188';for(let y=0;y<h;y+=334/36)c.fillRect(x-2,y,4,4)})}

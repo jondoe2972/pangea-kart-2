@@ -10,7 +10,7 @@ const S=[
 ['soru','<h2>Aklındakiler</h2><dl><div><dt>Türkiye’de var mı?</dt><dd>Var. 5 ile 7 bin arasında olduğu tahmin ediliyor, en çok İç ve Doğu Anadolu’da.</dd></div><div><dt>İnsana saldırır mı?</dt><dd>Çok nadir. Çoğu zaman sen onu görmeden o seni duyar, uzaklaşır.</dd></div><div><dt>Dolunayda mı ulur?</dt><dd>Ay’la ilgisi yok. Gece daha hareketli olduğu için öyle sanılıyor.</dd></div></dl>','a','none'],
 ['son','<h2>Bozkurt</h2><p>Göktürklerin efsanesinde düşman baskınından bir tek çocuk kurtulur. Onu dişi bir kurt besler, soy oradan çoğalır.</p><p>Çin kayıtları, Göktürk sancağının tepesinde altından bir kurt başı olduğunu yazar.</p><div class="ikili"><button data-git="1">Yine ulu</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','linear-gradient(#0000 42%,#0a0c0ff7 66%)']];
 /* geçiş: aşağıdan sisli bir çam ormanı yükselir, yeni sayfa karanlığın içinden gelir */
-const OR=new Image;OR.src='kurt/orman.webp';let ORM=null;const ory=(e,H)=>H*1.02-e*H*1.60;
+const OR=new Image;OR.src='kurt/orman.avif';let ORM=null;const ory=(e,H)=>H*1.02-e*H*1.60;
 function kes(z,yeni,e,n,W,H){if(!yeni){z.style.setProperty('--k',e*.55);return}z.style.zIndex=40;const y=ory(e,H)+W*.324+H*.20;z.style.clipPath=y<=0?'none':`inset(${y.toFixed(1)}px 0 0 0)`;z.style.setProperty('--k',0)}
 function ust(c,e,n,W,H){if(!OR.naturalWidth)return;if(!ORM){ORM=document.createElement('canvas');ORM.width=OR.naturalWidth;ORM.height=OR.naturalHeight;const x=ORM.getContext('2d');x.drawImage(OR,0,0);x.globalCompositeOperation='source-in';const g=x.createLinearGradient(0,0,0,ORM.height);g.addColorStop(0,'#33434f');g.addColorStop(.45,'#50636f');g.addColorStop(1,'#7f93a0');x.fillStyle=g;x.fillRect(0,0,ORM.width,ORM.height)}
 const y=ory(e,H),w=W*1.15,h=W*.324,u=h*.52,b=y+h,K=H*.20,s=H*.17;c.save();c.translate(W,0);c.scale(-1,1);c.drawImage(ORM,-W*.10,y-u,w*1.06,h*1.06);c.restore();
@@ -25,7 +25,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.webp`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.avif`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -36,7 +36,7 @@ $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- basılı tut ve ulu; bırakınca orman kararır, uzaktan cevap verirler ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',t:0,bas:false,y:.5,g:0,C:[],P:[],E:[],sir:[],n:0,ce:0,ph:0,bek:0};let W=0,H=0,gd=1;
-const resim=a=>{const i=new Image;i.src=KLS+'/'+a+'.webp';return i},FT=resim('uluma'),VD=resim('vadi'),UY=$('#uy'),kat=()=>Math.max(W/1080,H/2340),kon=(x,y)=>{const k=kat();return[W/2+(x-.5)*1080*k,H/2+(y-.5)*2340*k]},AG=[.415,.386];
+const resim=a=>{const i=new Image;i.src=KLS+'/'+a+'.avif';return i},FT=resim('uluma'),VD=resim('vadi'),UY=$('#uy'),kat=()=>Math.max(W/1080,H/2340),kon=(x,y)=>{const k=kat();return[W/2+(x-.5)*1080*k,H/2+(y-.5)*2340*k]},AG=[.415,.386];
 /* yumuşak leke: soluk ve sis */
 const LK=document.createElement('canvas');LK.width=LK.height=128;{const x=LK.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.4,'rgba(255,255,255,.46)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128)}
 const YR=[[.62,.560,2],[.17,.540,3],[.84,.500,4],[.37,.487,5],[.60,.440,6],[.14,.432,7],[.40,.392,8]];

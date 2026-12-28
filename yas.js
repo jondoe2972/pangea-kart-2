@@ -1,4 +1,4 @@
-/* yas.js: "O senin yaşındayken" sayfasının ortak motoru. Kişiye özel hiçbir şey içermez; kullanımı yas_nasil.md dosyasında.
+/* yas.js: "Yaş yaş hayatı" sayfasının ortak motoru. Kişiye özel hiçbir şey içermez; kullanımı yas_nasil.md dosyasında.
    Yaş yana çekilerek değişir. Bakış, eski fotoğrafın derinliğinden geçip yeni fotoğrafa varır; yaş küçülürken aynı yol geri gidilir. */
 'use strict';
 const YasFs=`in vec2 v;uniform sampler2D A,B,dA,dB;uniform float u,t,sk;uniform vec2 yz,en,ka,kb,ba,bb;uniform vec3 oa,ob,ze;uniform vec4 yr,fa,fb,fc,fd,su;out vec4 o;
@@ -61,7 +61,7 @@ class YasSahne{
     for(const[a,b]of[[su[0],su[1]],[su[2],su[3]]]){const g=x.createLinearGradient(0,a,0,b);g.addColorStop(0,z(1));g.addColorStop(.5,z(.5));g.addColorStop(1,z(0));x.fillStyle=g;b>a?x.fillRect(0,0,W,b):x.fillRect(0,b,W,H-b)}}
 }
 /* sayfanın gövdesi (Kur listesine konur) */
-const yasBolum=(id,ad,giris,not,etiket)=>[id,ad,{ek:'bel yas',html:`<div class="yo" data-tut="yan"><canvas class="ys" role="img" aria-label="${etiket}"></canvas><p class="yg">${giris}${not?`<small>${not}</small>`:''}</p><div class="yy" aria-live="polite"><p class="y1"></p><p class="y2"></p><small class="y3"></small></div><div class="yk" role="slider" tabindex="0" aria-label="Yaşın" aria-valuemin="5" aria-valuemax="99" aria-valuenow="0"></div></div><small class="et ye"></small>`}];
+const yasBolum=(id,ad,giris,not,etiket)=>[id,ad,{ek:'bel yas',html:`<div class="yo" data-tut="yan"><canvas class="ys" role="img" aria-label="${etiket}"></canvas><p class="yg">${giris}${not?`<small>${not}</small>`:''}</p><div class="yy" aria-live="polite"><p class="y2"></p><small class="y3"></small></div><div class="yk" role="slider" tabindex="0" aria-label="Yaşı" aria-valuemin="5" aria-valuemax="99" aria-valuenow="0"></div></div><small class="et ye"></small>`}];
 /* v: {id, renk:[dosya], derin, sahne:[[ad,alt yazı,{c:[x,y] bakış noktası,p:kayma gücü,b:bayrak elipsleri,yuz:1 gerçek yüz var,sakin:1 yavaş ve düz karışma}]], yas:n=>[sahne,cümle,tarih,x,y,yakınlık], bas, ilk, son, zemin:[r,g,b], ust:üstteki boşluk} */
 function YasKur(v){const K=$('#'+v.id),q=s=>$(s,K),LV={};v.sahne.forEach(([a,et,o],i)=>LV[a]={f:i/6|0,x:i%3,y:(i%6)/3|0,dx:i%5,dy:i/5|0,c:[.5,.45],p:1,et,...o});
  const tv=q('.ys'),Sh=new YasSahne(tv,{renk:v.renk,derin:v.derin,s:LV}),kad=q('.yk'),yz=q('.yy'),gir=q('.yg'),EN=v.ilk??5,EB=v.son??99,ZE=v.zemin.map(a=>a/255);kad.setAttribute('aria-valuemin',EN);kad.setAttribute('aria-valuemax',EB);
@@ -69,7 +69,7 @@ function YasKur(v){const K=$('#'+v.id),q=s=>$(s,K),LV={};v.sahne.forEach(([a,et,
  const O={v:v.bas,h:v.bas,n:v.bas,ys:v.bas,son:0,ac:0,dok:0,olcek:2,sy:0,to:0,alt:0,oy:0,Sh,
   /* sayıları diz: ortadaki büyük, yandakiler küçük */
   sayi(don){const W=M?M.W:393,by=don?parseFloat(getComputedStyle(NB[0]).fontSize):0,A=W*.275,C=W*.15,m=Math.round(this.v);NB.forEach((b,i)=>{const n=m+i-4,d=n-this.v-(this.it||0),a=Math.abs(d),g=n>=EN&&n<=EB&&a<2.5;b.style.visibility=g?'visible':'hidden';if(!g)return;dal(b,String(n));const k=Math.min(a,1),x=Math.sign(d)*(k*A+Math.max(a-1,0)*C),s=lerp(1,.40,k)*(1-Math.max(a-1,0)*.10);b.style.fontSize=don?by*s+'px':'';b.style.transform=`translateX(${x.toFixed(1)}px)`+(don?'':` scale(${s.toFixed(3)})`);b.style.opacity=(a<1?lerp(1,.62,a):Math.max(0,.62-(a-1)*.22-Math.max(0,a-2)*.8)).toFixed(2);b.classList.toggle('o',a<.5)})},
-  yaz(n,hemen){const y=v.yas(n),k=()=>{dal(q('.y1'),`Sen ${n} yaşındasın.`);dal(q('.y2'),y[1]);dal(q('.y3'),y[2]||'');q('.y3').hidden=!y[2];q('.ye').innerHTML=LV[y[0]].et;yz.classList.remove('git');this.olc()};kad.setAttribute('aria-valuenow',n);kad.setAttribute('aria-valuetext',`${n} yaş. ${y[1]}`);clearTimeout(this.zm);if(hemen||sakin)k();else{yz.classList.add('git');this.zm=setTimeout(k,170)}},
+  yaz(n,hemen){const y=v.yas(n),k=()=>{dal(q('.y2'),y[1]);dal(q('.y3'),y[2]||'');q('.y3').hidden=!y[2];q('.ye').innerHTML=LV[y[0]].et;yz.classList.remove('git');this.olc()};kad.setAttribute('aria-valuenow',n);kad.setAttribute('aria-valuetext',`${n} yaş. ${y[1]}`);clearTimeout(this.zm);if(hemen||sakin)k();else{yz.classList.add('git');this.zm=setTimeout(k,170)}},
   /* sayfa resmi çekilmeden önce çağrılır: büyütme yerine gerçek yazı boyu kullanılır */
   don(){NB.forEach(b=>b.style.fontSize='');this.sayi(1)},
   olc(){if(!M)return;this.hAlt=yz.getBoundingClientRect().top-M.K.getBoundingClientRect().top;if(!this.alt)this.alt=this.hAlt},

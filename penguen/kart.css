@@ -26,6 +26,6 @@ canvas.gk{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout
 #akraba.acik~:is(#kapat,#menu,#geri,#ileri),#sss.acik~:is(#kapat,#menu,#geri,#ileri){color:#0b1422;filter:none}
 #liste{background:#0b1422}#liste button{font:800 min(22px,2.9vh)/1.05 "League Spartan",sans-serif;letter-spacing:-.02em}#liste [aria-current=true]{color:#ffb21e}#kaynak{background:#0b1422;color:#fff}#kaynak h3{font-size:28px;color:#ffb21e}
 @media(max-width:360px){#k{font-size:16.500px}#kapak{--pn:114px}#kapak p{font-size:16.500px}.ub{padding-top:54px}}
-#kume.glsiz{background:url(dalga.webp) 50% 50%/cover}.glsiz :is(#sen,#sc,#isi,.cz){display:none}.glsiz .ub{background:linear-gradient(#0b1422d9,#0b142200);padding-bottom:60px}
-@media(max-height:620px) and (max-aspect-ratio:3/4),(min-height:860px) and (max-aspect-ratio:3/4){#yavru .f{content:url(yavru2.webp);object-position:50% 84%}}
+#kume.glsiz{background:url(dalga.avif) 50% 50%/cover}.glsiz :is(#sen,#sc,#isi,.cz){display:none}.glsiz .ub{background:linear-gradient(#0b1422d9,#0b142200);padding-bottom:60px}
+@media(max-height:620px) and (max-aspect-ratio:3/4),(min-height:860px) and (max-aspect-ratio:3/4){#yavru .f{content:url(yavru2.avif);object-position:50% 84%}}
 #tehlike.acik~:is(#kapat,#menu),#dalga.acik~#kapat{color:#0b1422;filter:none}#akraba.acik~:is(#geri,#ileri){background:#dfeaf3;border-radius:50%}

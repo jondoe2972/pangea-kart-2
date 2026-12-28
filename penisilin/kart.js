@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Kapak", "Wellcome Collection, CC BY 4.0, Wikimedia Commons"], ["Fleming laboratuvarında", "Ministry of Information Photo Division Photographer, Kamu malı, Wikimedia Commons"], ["Oyun tabağı", "masakazu sasaki, Unsplash"], ["Oyundaki küfler", "sagar (yvsagar2003), CC BY-SA 3.0, Wikimedia Commons"], ["Mikroskop", "Kevin Woblick, Unsplash"], ["Mandalina kabuğunda küf", "Alexander Klepnev, CC BY 4.0, Wikimedia Commons"], ["Kapsüller", "Jiří Suchý, Unsplash"], ["Alexander Fleming", "Yazarı bilinmiyor, CC BY 4.0, Wikimedia Commons"]],OY=2,NOT='Fotoğraflar kırpıldı, kenarları uzatıldı, bazıları koyulaştırıldı. Oyunda gerçek tabak ve küf fotoğrafları birleştirildi.';
 const S=[
-['duz','<h1>Penisilin</h1><div class="tbk"><img src="penisilin/tabak.webp" alt=""></div><div class="alt"><b>Yıkanmamış bir tabaktan çıktı</b><p>Sonra milyonlarca insanın hayatını kurtardı.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x','none'],
+['duz','<h1>Penisilin</h1><div class="tbk"><img src="penisilin/tabak.avif" alt=""></div><div class="alt"><b>Yıkanmamış bir tabaktan çıktı</b><p>Sonra milyonlarca insanın hayatını kurtardı.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x','none'],
 ['lab','<h2>Tatilden döndü, tabak küflenmişti</h2><p>Eylül 1928, Londra. Alexander Fleming bakteri yetiştirdiği tabakları tezgâhta bırakıp tatile gitmişti.</p><p>Döndüğünde birinin kenarında küf vardı. Tuhaf olan şuydu: küfün çevresindeki bakteriler yok olmuştu.</p><p>Tabağı çöpe atmadı. Baktı.</p>','a','linear-gradient(#070a0800 34%,#070a08e0 56%,#070a08fa 78%)'],
 ['','','a',''],
 ['mikro','<h2>Sonra on yıl kimse uğraşmadı</h2><p>Fleming küfün suyundan ilacı ayıramadı, bıraktı. 1939’da Oxford’da bir ekip işi yeniden açtı.</p><p>Savaş vardı, malzeme yoktu. Küfü hastane sürgülerinde büyüttüler.</p><p>1940’ta sekiz fareye öldürücü mikrop verdiler, dördüne penisilin de verdiler. Sabaha karşı yalnız o dördü yaşıyordu.</p>','a','linear-gradient(#070a0800 26%,#070a08d9 48%,#070a08fa 74%)'],
@@ -23,7 +23,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -34,7 +34,7 @@ $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- dört damla küf: gerçek bakteri tabağında temizlenen halkalar ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',D:[],bit:0,y:0,t:0};let W=0,H=0,gd=1,cx,cy,R,NK=null,TOP=1;
-const res=n=>{const i=new Image;i.src=KLS+'/'+n+'.webp';return i},KR=res('kirli'),TM=res('temiz'),KF=[1,2,3].map(i=>res('kuf'+i));
+const res=n=>{const i=new Image;i.src=KLS+'/'+n+'.avif';return i},KR=res('kirli'),TM=res('temiz'),KF=[1,2,3].map(i=>res('kuf'+i));
 const M=document.createElement('canvas'),mx=M.getContext('2d');const HAL=.41;
 /* bakterilerin yerleri: tabak fotoğrafındaki parlak noktalar */
 KR.onload=()=>{const c=document.createElement('canvas');c.width=c.height=135;const x=c.getContext('2d');x.drawImage(KR,0,0,135,135);const a=x.getImageData(0,0,135,135).data;NK=[];TOP=0;for(let j=0;j<135;j++)for(let i=0;i<135;i++){const u=(i-67)/67,v=(j-67)/67;if(u*u+v*v>.78)continue;const l=a[(j*135+i)*4+1]-46;if(l>0){NK.push([u,v,l]);TOP+=l}}};

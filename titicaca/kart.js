@@ -17,7 +17,7 @@ const S=[
 ['bitis','<h2>Ayakta kalmak için her gün yeni kamış</h2><p>Uros adaları kendi hâline bırakılırsa <b>çürüyüp batar.</b> Onları yüzyıllardır suyun üstünde tutan şey insanların emeği.</p><div class="ikili"><button data-git="4">Kamış ser</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: kamış demetleri bir soldan bir sağdan serilir, serildikleri yerde yeni sayfa görünür */
-const TAU=Math.PI*2,DM=[new Image(),new Image()];DM[0].src='titicaca/sari.webp';DM[1].src='titicaca/kirmizi.webp';
+const TAU=Math.PI*2,DM=[new Image(),new Image()];DM[0].src='titicaca/sari.avif';DM[1].src='titicaca/kirmizi.avif';
 const NS=9,ko=(i,e)=>{const t=kos(0,1,(e-(NS-1-i)/(NS-1)*.52)/.48);return t*t*(3-2*t)};
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;const h=H/NS;let p='';for(let i=0;i<NS;i++){const u=ko(i,e),x=u*W*2.3-W*1.15;/* demetin ortası */const g=i%2?W-(x+W*.02):x+W*.02,a=i%2?Math.max(0,g):0,b=i%2?W:Math.min(W,g);if(b>a+.5)p+=`M${a.toFixed(1)} ${(i*h-.6).toFixed(1)}H${b.toFixed(1)}V${((i+1)*h+.6).toFixed(1)}H${a.toFixed(1)}Z`}s.clipPath=e>.999?'none':p?`path("${p}")`:'inset(0 0 100% 0)'}
 const temiz=()=>{};
@@ -35,7 +35,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -47,7 +47,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- alttaki kamış çürür, üste yenisi serilir ---- */
-const C=L[OY].m,c2=C.getContext('2d'),R_={};for(const a of['koy','uzak','sari']){R_[a]=new Image();R_[a].src='titicaca/'+a+'.webp'}
+const C=L[OY].m,c2=C.getContext('2d'),R_={};for(const a of['koy','uzak','sari']){R_[a]=new Image();R_[a].src='titicaca/'+a+'.avif'}
 const M=$('#ser'),HD=13;let on='',za=0,no=0,yn=0,cu=0,bt=0,ol=0,yk=0,hz=0,bas=0,to=0;const KT=[],DU=[],KO=[],KB_=[];for(let i=0;i<5;i++)KT.push({s:no++,g:.92+.08*Math.sin(i*5.1),x:Math.sin(i*3.7)*.02,t:1});
 const YZ=['Alttaki kamışlar suda çürüyüp kopuyor. Düğmeye bas ve üste yeni kamış ser.','Ada yükseliyor. Alttan kopan her katın yerine yenisi gerek.','Ada çok inceldi! Evler ıslanmadan kamış ser.','Ada kalınlaştı ve sağlamlaştı. Gerçek adaların kalınlığı 2 metreyi geçer.'];
 const yaz=i=>{if(i===yn)return;yn=i;$('#as').textContent=YZ[i]};

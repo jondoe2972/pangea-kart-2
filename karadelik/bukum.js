@@ -3,7 +3,7 @@
 const TVS='out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}';
 class Isin{
   constructor(c){this.c=c;this.eg=.16;this.olc=1;this.yuk=0;this.ms=16}
-  async kur(){const g=this.g=GL.ac(this.c,{alpha:false,preserveDrawingBuffer:true});if(!g)return;const T=await GL.yuk('karadelik/gok.webp');this.d=GL.doku(g,T,{mip:1,tekrar:1});this.va=g.createVertexArray();
+  async kur(){const g=this.g=GL.ac(this.c,{alpha:false,preserveDrawingBuffer:true});if(!g)return;const T=await GL.yuk('karadelik/gok.avif');this.d=GL.doku(g,T,{mip:1,tekrar:1});this.va=g.createVertexArray();
     this.p=GL.prog(g,TVS,`in vec2 v;uniform sampler2D a;uniform vec2 en;uniform float t,eg,uz,yk;out vec4 o;
 float h(vec2 q){return fract(sin(dot(q,vec2(41.3,289.1)))*43758.5453);}float gu(vec2 q,float P){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);float x0=mod(i.y,P),x1=mod(i.y+1.,P);return mix(mix(h(vec2(i.x,x0)),h(vec2(i.x+1.,x0)),f.x),mix(h(vec2(i.x,x1)),h(vec2(i.x+1.,x1)),f.x),f.y);}
 float iz(float r,float an,float z){float w=an-z*3.2/pow(r,1.5);w=fract(w/6.28318);return .55*gu(vec2(r*5.,w*18.),18.)+.45*gu(vec2(r*13.+9.,w*40.),40.);}

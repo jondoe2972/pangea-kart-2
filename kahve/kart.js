@@ -1,11 +1,11 @@
 'use strict';
 /* Kahve */
 const B=(r,m)=>`<div class="b"><b>${r}</b><p>${m}</p></div>`;
-const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" ${id==='kapak'?'src':'data-src'}="kahve/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" ${id==='kapak'?'src':'data-src'}="kahve/${f}.avif" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 const S0='Türk kahvesi süzülmeden pişer, dibinde telve kalır. Türkiye’de o telveye bakıp fal söylenir.';
 Kur('kahve','M4 8h12v5a6 6 0 0 1-12 0zM16 9h2a2.5 2.5 0 0 1 0 5h-2.4M3 21h14M8 5q-1-1 0-2M12 5q-1-1 0-2',[
 Y('kapak','Kahve','kapak','Desenli porselen fincanda köpüklü Türk kahvesi','<h1>Kahve</h1><p>Bir meyvenin tohumu kavrulup içiliyor. İçindeki kafein, beynin yorgunluk sinyalini bir süre perdeliyor.</p>',''),
-['fal','Fincanını kapat',{ek:'bel',html:`<div id="yedek" aria-hidden="true"><img alt="" data-src="kahve/fincan.webp"><img alt="" data-src="kahve/fal.webp"></div><canvas id="sahne" data-tut="yan" role="img" aria-label="Üstten görünen Türk kahvesi fincanı. Fincan kapatılıp açılınca içinde telve deseni görünür."></canvas><canvas id="isik" aria-hidden="true"></canvas>
+['fal','Fincanını kapat',{ek:'bel',html:`<div id="yedek" aria-hidden="true"><img alt="" data-src="kahve/fincan.avif"><img alt="" data-src="kahve/fal.avif"></div><canvas id="sahne" data-tut="yan" role="img" aria-label="Üstten görünen Türk kahvesi fincanı. Fincan kapatılıp açılınca içinde telve deseni görünür."></canvas><canvas id="isik" aria-hidden="true"></canvas>
 <div class="yz"><div class="u" aria-live="polite"><h2 id="fb" hidden></h2><p id="soz">${S0}</p></div><div class="a"><p id="son" hidden>Fal geleceği bilmez. Beynin rastgele lekelerde tanıdık biçimler arar; buna pareidolia denir.</p><button id="kapa" class="dg" data-ses>Fincanını kapat</button></div></div><small class="et">Telve deseni canlandırmadır.</small>`}],
 Y('uyan','Nasıl uyandırıyor?','kopuk','Bir fincan kahvenin üstündeki iri köpükler, çok yakından','','<h2>Nasıl uyandırıyor?</h2><p>Beyninde gün boyunca adenozin denen bir yorgunluk sinyali birikir. Kafein bu sinyalin alıcılarını tıkar. Sinyal gelir ama bir süre duyulmaz.</p>'+B('45 dakika','Kafeinin neredeyse tamamı aşağı yukarı bu sürede kana karışır.')+'<p>Kafein enerji vermez, uykunun yerini de tutmaz.</p>'),
 Y('uyku','Uykunu kaçırır mı?','buhar','Pencere önünde buharı tüten beyaz bir kahve fincanı','<h2>Uykunu kaçırır mı?</h2><p>Kaçırabilir. Vücut, kafeinin yarısını ortalama 5 saatte atar. Öğleden sonra içtiğin kahvenin dörtte biri gece yarısından sonra hâlâ kanındadır.</p>','<div class="dk"><div><i></i><b>16.00</b><span>tamamı</span></div><div><i></i><b>21.00</b><span>yarısı</span></div><div><i></i><b>02.00</b><span>dörtte biri</span></div></div><p>Yarılanma süresi kişiden kişiye 1,5 ile 9,5 saat arasında değişir.</p>'),
@@ -98,7 +98,7 @@ kapa.addEventListener('click',()=>Fal.kapat());
   if(p.k===1&&p.o){Fal.tut=1;Fal.hed=null;fc.don=p.d-x*p.o;const n=performance.now(),d=Math.max(8,n-p.t);Fal.hiz=lerp(Fal.hiz,-(e.clientX-p.l)*p.o/d*1000,.5);p.t=n;p.l=e.clientX;Fal.kirli=1}});
  const son=e=>{if(!p)return;const q=p;p=null;Fal.tut=0;Fal.hiz=sakin||performance.now()-q.t>90?0:kis(Fal.hiz,-1.2,1.2);if(!q.k&&e.type==='pointerup'){const r=c.getBoundingClientRect();Fal.bas(e.clientX-r.left,e.clientY-r.top)}};c.addEventListener('pointerup',son);c.addEventListener('pointercancel',son)}
 /* ---- geçiş: süt köpüğü kahvenin üstüne aşağıdan yukarı katmanlı bir yaprak çizer, beyaz katmanlar genişler ve yeni sayfa olur */
-let krm=null,krd=null;GL.yuk('kahve/fincan.webp').then(i=>krm=i,()=>{});
+let krm=null,krd=null;GL.yuk('kahve/fincan.avif').then(i=>krm=i,()=>{});
 const gecis=GecGL(`uniform sampler2D kf;uniform float kv;
 /* mikro köpük: seyrek, iğne ucu kadar kabarcıklar */float kab(vec2 q){vec2 i=floor(q),f=fract(q)-.5;float a=h1(i),b=h1(i+31.),d=length(f-vec2(b-.5,h1(i+57.)-.5)*.5),r=.10+.17*b*b;return step(.70,a)*(smoothstep(r+.13,r,d)*.55-smoothstep(r,r*.35,d)*.85);}
 void main(){float yy=y>0.?1.-v.y:v.y,X=(v.x-.5)*en.x/en.y;vec2 q=vec2(X,yy);float px=1.5/en.y,ac=smoothstep(.44,.90,p),on=1.30*smoothstep(0.,.56,p)-.02;

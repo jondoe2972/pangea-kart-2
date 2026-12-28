@@ -48,7 +48,7 @@ const kalpHer=()=>{if(!D.iyi)return;/* sessizlik gerçek süresinde: saat kare h
 const suAc=()=>{if(!su&&Ses.var)su=Ses.akis(300,.6,'lowpass')},suKes=()=>{su?.kes();su=null};dv.addEventListener('pointerup',suAc);
 const KES=[0,0,1,1];
 M=new Motor({sn:{
-kapak:{async yukle(){await 0;while(!M)await bekle(5);await Z1.kur('mavibalina/kapak.webp').catch(()=>Z1.yok=1);if(Z1.yok){Z1.c.style.background='url(mavibalina/kapak.webp) 50% 50%/cover';return}Z1.boyut(M);Z1.ciz(4,KES)},boyut(){Z1.boyut(M);Z1.ciz(YT(),KES)},her(){if(Z1.iyi)Z1.ciz(sakin?YT()*.3:YT(),KES,kis(M.zm/.5+.5))}},
+kapak:{async yukle(){await 0;while(!M)await bekle(5);await Z1.kur('mavibalina/kapak.avif').catch(()=>Z1.yok=1);if(Z1.yok){Z1.c.style.background='url(mavibalina/kapak.avif) 50% 50%/cover';return}Z1.boyut(M);Z1.ciz(4,KES)},boyut(){Z1.boyut(M);Z1.ciz(YT(),KES)},her(){if(Z1.iyi)Z1.ciz(sakin?YT()*.3:YT(),KES,kis(M.zm/.5+.5))}},
 yuz:{oyun:1,gir(){dvKoy('yuz','Dalgıç, 30 metrelik mavi balinanın yanından yüzüyor.');if(Y.bit||Y.g>0)Object.assign(Y,{s:-3.5,hs:-3.5,g:0,bit:0,el:0});suAc()},cik(){suKes()},boyut(){D.boyut(M,dk)},her(t,dt){yuzHer(Math.min(dt,.05))},tus(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){if(Y.bit&&e.key==='ArrowRight')return false;Y.el=1;Y.hs=kis(Y.hs+(e.key==='ArrowRight'?1.2:-1.2),-3.5,31.2);return true}}},
 kalp:{oyun:1,gir(){dvKoy('kalp','Derine dalan mavi balina. Göğsünde kalbinin ışığı yanıp sönüyor.');Object.assign(K,{d:0,bas:0,dip:0,at:0,ka0:0,son:K.t-9,nw:0});suAc()},cik(){K.bas=0;suKes()},boyut(){D.boyut(M,dk)},her(t,dt){kalpHer()},tus(e){if(e.key===' '){K.bas=1;clearTimeout(K.tz);K.tz=setTimeout(()=>K.bas=0,900);return true}}}},
 /* geçiş: dev balina sayfanın üstünden yüzer, kuyruğunun ardından yeni sayfa çıkar */

@@ -20,7 +20,7 @@ canvas.gk{position:absolute;inset:0;width:100%;height:100%;touch-action:none;-we
 #sss{background:#f7b501;color:#120d06;--st:max(118px,min(30vw,146px))}.sss button::after{background:none;border:4px solid #120d06;width:20px;height:20px}#sss.acik~:is(#kapat,#menu,#geri,#ileri),#son.acik~:is(#geri,#ileri){color:#120d06}
 #liste{background:#0b0a0a}#liste button{font:800 min(27px,3.6vh)/1 "Stick No Bills",sans-serif}#liste [aria-current=true]{color:#f7b501}.liste :is(#kapat,#menu),.kay-acik #kapat{color:#fff!important}#kaynak{background:#0b0a0a}#kaynak h3{font-size:30px;color:#f7b501}
 #in h2{font-size:min(11vw,7vh,68px);white-space:nowrap}
-.duz .ub{background:#120a08;padding-bottom:22px}.duz{background:url(kapak.webp) 61% 100%/auto 66% no-repeat #120a08}.duz :is(#sy,#et,#bs){display:none}
+.duz .ub{background:#120a08;padding-bottom:22px}.duz{background:url(kapak.avif) 61% 100%/auto 66% no-repeat #120a08}.duz :is(#sy,#et,#bs){display:none}
 @media(max-width:360px){#zaman .kay{padding-top:58px}.zam{margin-top:10px}.zam b{font-size:25px}.zam li{margin-bottom:7px;line-height:1.3}#sy,#et,#bs{left:20px!important}#k{font-size:16px}.pn{padding-left:20px;padding-right:20px}.ub{padding-left:20px;padding-right:20px}}
 #kapat,#menu,#geri,#ileri{filter:drop-shadow(0 1px 3px #000c)}#kapak.acik~:is(#kapat,#menu),#sss.acik~:is(#kapat,#menu,#geri,#ileri),#son.acik~:is(#geri,#ileri){filter:none}
 @media(max-aspect-ratio:3/4){#son .pn{min-height:calc(100% - 78vw)}#son h2{font-size:min(17.500vw,10.500vh,120px);line-height:.86}}

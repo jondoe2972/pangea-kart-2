@@ -135,7 +135,7 @@ void main(){
  float vi=length((p-vec2(ek.x*.5,ek.w))/ek.y);renk*=1.-.55*S(.26,.70,vi);
  renk=renk/(1.+.18*renk)*1.10;renk=pow(max(renk,0.),vec3(1./2.0));renk=mix(renk,renk*renk*(3.-2.*renk),.35);
  renk+=(h1(p*1.7+fract(t)*91.)-.5)*.018;o=vec4(clamp(renk,0.,1.),1.);}`);this.va=g.createVertexArray()}
- async yukle(){const g=this.g,A=['kabartma','yukselti','ahsap','toprak','muhur','alev','firca'],I=await Promise.all(A.map(a=>GL.yuk('hattusa/'+a+'.webp')));
+ async yukle(){const g=this.g,A=['kabartma','yukselti','ahsap','toprak','muhur','alev','firca'],I=await Promise.all(A.map(a=>GL.yuk('hattusa/'+a+'.avif')));
   this.D=I.map((i,k)=>GL.doku(g,i,{mip:true,tekrar:k===2||k===3}))}
  ciz(k){const g=this.g,u=this.P.u;if(!g||g.isContextLost()||!this.D)return;g.viewport(0,0,this.c.width,this.c.height);g.disable(g.BLEND);g.useProgram(this.P.p);g.bindVertexArray(this.va);
   this.D.forEach((t,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,t)});['kb','yk','ah','tp','mu','al','fi'].forEach((a,i)=>g.uniform1i(u[a],i));

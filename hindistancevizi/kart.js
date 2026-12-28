@@ -8,7 +8,7 @@ const S=[
 ['salkim','<h2>Bir meyve bir yılda olgunlaşıyor</h2><p>Ağaç 30 metreye kadar uzuyor. İlk meyvesini 6 ile 10 yaş arasında veriyor. Sonra 60 yıldan uzun yaşayabiliyor.</p><p>Çoğu ağaç yılda 30’dan az meyve veriyor. İyi bakılan ağaçta bu sayı 75’i buluyor.</p>','a','linear-gradient(#26300a00 42%,#26300af0 64%)'],
 ['tirman','<h2>Yılda 150 kişiyi öldürüyor mu?</h2><p>Hayır. “Köpekbalığından tehlikeli” diye anlatılan bu sayının dayandığı bir kayıt yok.</p><p>Meyve yine de ağır ve yüksekten düşüyor. Kafasına düşüp yaralananlar var. Birçok yerde işçiler tırmanıp olgun meyveleri önceden topluyor.</p>','a','linear-gradient(#3a0f2600 40%,#3a0f26f0 62%)'],
 ['yengec','<h2>Kabuğu kıran yengeç</h2><p>Hindistan cevizi yengeci, karada yaşayan en büyük yengeç. 4 kiloya ulaşıyor. Bacakları açıkken boyu 90 santimi buluyor.</p><p>Ağaca tırmanıyor, lifleri soyuyor, sert kabuğu kıskacıyla kırıyor. 60 yıldan uzun yaşayanı var.</p>','a','linear-gradient(#4a141000 44%,#4a1410f5 60%)'],
-['kabuk','<h2>Hayat kurtaran kabuk</h2><img class="jfk" src="hindistancevizi/jfk.webp" alt="Üstüne mesaj kazınmış hindistan cevizi kabuğu"><p>1943’te John F. Kennedy’nin savaş teknesi Pasifik’te battı. Adada mahsur kalan Kennedy, bu kabuğa “11 kişi sağ” diye kazıdı.</p><p>İki adalı, Biuku Gasa ile Eroni Kumana, kabuğu düşman bölgesinden geçirdi. Ekip kurtuldu. Kennedy başkan olunca kabuğu masasında tuttu.</p>','x','none'],
+['kabuk','<h2>Hayat kurtaran kabuk</h2><img class="jfk" src="hindistancevizi/jfk.avif" alt="Üstüne mesaj kazınmış hindistan cevizi kabuğu"><p>1943’te John F. Kennedy’nin savaş teknesi Pasifik’te battı. Adada mahsur kalan Kennedy, bu kabuğa “11 kişi sağ” diye kazıdı.</p><p>İki adalı, Biuku Gasa ile Eroni Kumana, kabuğu düşman bölgesinden geçirdi. Ekip kurtuldu. Kennedy başkan olunca kabuğu masasında tuttu.</p>','x','none'],
 ['ada','<h2>Yılda 65 milyon ton</h2><p>Meyvenin yaklaşık dörtte üçü üç ülkeden geliyor. Endonezya, Hindistan ve Filipinler.</p><p>Etinden süt ve yağ, lifinden halat ve paspas, kabuğundan kömür, gövdesinden kereste yapılıyor.</p><div class="ikili"><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','linear-gradient(#dff6ec00 50%,#dff6ecf2 66%)']];
 /* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
 const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
@@ -19,7 +19,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -29,7 +29,7 @@ $('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Foto�
 $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* geçiş: gerçek bir hindistan cevizi üç sıra hâlinde aşağıdan yukarı yuvarlanır; geçtiği yerde yeni sayfa kalır */
-const TOP=new Image;TOP.src=KLS+'/top.webp';const SI=3;
+const TOP=new Image;TOP.src=KLS+'/top.avif';const SI=3;
 const yer=(e,W,H)=>{const h=H/SI,r=h*.56,u=sin(0,SI-1e-4,e*SI),s=Math.floor(u),t=u-s,sag=s%2===0;return{h,r,s,sag,x:sag?-r+t*(W+2*r):W+r-t*(W+2*r),y:H-h*(s+.5)}};
 function kes(z,yeni,e,n,W,H){z.style.setProperty('--k',0);if(!yeni)return;const k=yer(e,W,H),a=H-k.s*k.h,b=a-k.h,x=sin(0,W,k.x);z.style.clipPath=k.sag?`polygon(0 ${b}px,${x}px ${b}px,${x}px ${a}px,${W}px ${a}px,${W}px ${H}px,0 ${H}px)`:`polygon(${x}px ${b}px,${W}px ${b}px,${W}px ${H}px,0 ${H}px,0 ${a}px,${x}px ${a}px)`}
 function ust(c,e,n,W,H){if(!TOP.complete||!TOP.naturalWidth)return;const k=yer(e,W,H);c.save();c.translate(k.x,k.y);c.fillStyle='#0003';c.beginPath();c.ellipse(k.sag?10:-10,k.r*.12,k.r*1.0,k.r*.98,0,0,7);c.fill();c.rotate((k.sag?1:-1)*(k.sag?k.x:W-k.x)/k.r);const o=TOP.naturalHeight/TOP.naturalWidth,d=k.r*2.08;c.drawImage(TOP,-d/2,-d*o/2,d,d*o);c.restore()}

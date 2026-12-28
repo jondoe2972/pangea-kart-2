@@ -26,7 +26,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -37,7 +37,7 @@ $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- kalkan: ad rünlerle yazılır, boyanır, parmakla döndürülür ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',a:0,v:.12,g:9,t:0,y:[]};let W=0,H=0,gd=1;
-const RS={};for(const a of['yol','tahta','boya','demir']){const r=new Image;r.onload=()=>{hazirla()};r.src=`${KLS}/${a}.webp`;RS[a]=r}
+const RS={};for(const a of['yol','tahta','boya','demir']){const r=new Image;r.onload=()=>{hazirla()};r.src=`${KLS}/${a}.avif`;RS[a]=r}
 /* 16 harfli genç futhark: her rün 0–1 kutuda çizgiler */
 const D_=[[.5,0,.5,1]],R_={f:[[.3,0,.3,1],[.3,.62,.8,.12],[.3,.38,.66,.02]],u:[[.2,1,.2,0],[.2,0,.8,.42],[.8,.42,.8,1]],a:[...D_,[.22,.62,.78,.38]],n:[...D_,[.22,.38,.78,.62]],r:[[.24,0,.24,1],[.24,0,.74,.22],[.74,.22,.24,.48],[.24,.48,.78,1]],k:[[.32,0,.32,1],[.32,.52,.80,.06]],h:[...D_,[.2,.3,.8,.7],[.8,.3,.2,.7]],i:D_,s:[[.28,0,.28,.56],[.28,.56,.72,.42],[.72,.42,.72,1]],t:[...D_,[.5,0,.16,.32],[.5,0,.84,.32]],b:[[.26,0,.26,1],[.26,0,.74,.24],[.74,.24,.26,.48],[.26,.52,.74,.76],[.74,.76,.26,1]],l:[[.34,0,.34,1],[.34,0,.76,.34]],m:[...D_,[.5,.46,.16,.04],[.5,.46,.84,.04]],':':[[.5,.30,.5,.34],[.5,.66,.5,.70]]};
 const CV={p:'b',c:'k',ç:'s',ş:'s',z:'s',d:'t',e:'i',ı:'i',y:'i',j:'i',o:'u',ö:'u',ü:'u',v:'u',w:'u',g:'k',ğ:'k',q:'k',x:'ks',ó:'u',â:'a',î:'i',û:'u'};

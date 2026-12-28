@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Ayna gibi göl (kapak)", "Salt Lake, Wikimedia Commons, CC BY-SA 4.0"], ["Boyunlarını birleştiren flamingolar (kapaktaki ö)", "Giles Laurent, Wikimedia Commons, CC BY-SA 4.0"], ["Göl kıyısında kırmızı minibüs", "Livin4wheel livin4wheel, Wikimedia Commons, CC0"], ["Tuzun üstünde yürüyen kişi", "Roberta2507, Wikimedia Commons, CC BY-SA 4.0"], ["Tuzun içinden akan su", "polutropon_95, Wikimedia Commons, CC BY 3.0"], ["Pembe göl ve sandalye", "Tevfik Teker, Wikimedia Commons, CC BY 3.0"], ["Tuz Gölü’nde flamingolar", "MUSTAFA TOR, Wikimedia Commons, CC BY-SA 4.0"], ["Su süzen flamingo (oyun)", "Giles Laurent, Wikimedia Commons, CC BY-SA 4.0"], ["Yavşan Tuzlası vagonları", "Volker Höhfeld, Wikimedia Commons, CC BY-SA 4.0"], ["Uçaktan Tuz Gölü", "NATO E-3A Component, Wikimedia Commons, CC BY 2.0"], ["Havalanan flamingolar", "MUSTAFA TOR, Wikimedia Commons, CC BY-SA 4.0"], ["Tuz tabakası", "Volker Höhfeld, Wikimedia Commons, CC BY-SA 4.0"], ["Göldeki gölgeler", "Yavuz Meyveci, Wikimedia Commons, CC BY-SA 4.0"]],OY=6,NOT='';
 const S=[
-['kapak','<h1 aria-label="Tuz Gölü"><span class="tam"><img src="tuz/g_yan.webp" alt=""><img src="tuz/g_harf.webp" alt=""><img src="tuz/g_flam.webp" alt=""></span></h1><div class="alt"><p>Türkiye’nin ikinci büyük gölünün üstünde yazın yürünüyor.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1 aria-label="Tuz Gölü"><span class="tam"><img src="tuz/g_yan.avif" alt=""><img src="tuz/g_harf.avif" alt=""><img src="tuz/g_flam.avif" alt=""></span></h1><div class="alt"><p>Türkiye’nin ikinci büyük gölünün üstünde yazın yürünüyor.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['mavi','<h2>Kocaman ama dizine gelmez</h2><p>Göl yaklaşık <b>1.600 kilometrekare</b>. İstanbul’un üçte birine yakın.</p><p>Yine de çoğu yerde su yarım metreyi bulmaz. En derin yeri bile <b>1,5 metre</b>, yani göğsüne gelir.</p>','a',''],
 ['yuru','<h2>Ağustosta göl beyaz bir yer olur</h2><p>Yaz sıcağı suyu uçurur, tuz kalır. Geriye ortalama <b>30 santim</b> kalınlığında bir kabuk çıkar.</p><p>Yağmurlar gelince tuzun bir kısmı erir ve göl geri döner. Bu her yıl <b>baştan</b> olur.</p>','a',''],
 ['dere','<h2>Giren su bir daha çıkamaz</h2><p>Dereler göle akar ama gölden çıkan <b>hiçbir dere yok</b>. Su yalnız buharlaşarak gider, getirdiği tuzu geride bırakır.</p><p>Bu yüzden suyu denizden yaklaşık <b>dokuz kat</b> tuzlu.</p>','a',''],
@@ -38,7 +38,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -50,7 +50,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- besle: hızlı bastıkça gaga suyu süzer, gri flamingo pembeleşir ---- */
-const C=L[OY].m,c2=C.getContext('2d'),R_=ad=>{const i=new Image();i.src='tuz/'+ad+'.webp';return i},BG=R_('oyun'),PM=R_('g_pem');
+const C=L[OY].m,c2=C.getContext('2d'),R_=ad=>{const i=new Image();i.src='tuz/'+ad+'.avif';return i},BG=R_('oyun'),PM=R_('g_pem');
 const A_=$('#adm'),YN=$('#yn'),yaz=t=>{$('#ps').innerHTML=t},ILK=$('#ps').innerHTML,GX=128,GY=1462,LOKMA=50000,SAY=n=>n.toLocaleString('tr-TR',{minimumFractionDigits:1,maximumFractionDigits:1});
 let ts=0,renk_=0,gor=0,say=0,bas0=0,bit=0,iyi=0,vur=[],yem=[],hal=[],vurz=0,gos=0;
 const saat=r=>{const d=Math.round(LOKMA/r/60);return d<60?d+' dakikada':Math.floor(d/60)+' saat'+(d%60?' '+d%60+' dakikada':'te')};

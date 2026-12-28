@@ -1,5 +1,5 @@
 'use strict';
-const SR='<img class="sr" src="tacmahal/serit.webp" alt="">';
+const SR='<img class="sr" src="tacmahal/serit.avif" alt="">';
 Kur('tacmahal','M12 2v3M12 5c-4 2-6 4-6 7h12c0-3-2-5-6-7zM5 12h14v9H5zM10 21v-4a2 2 0 014 0v4M2 9v12M22 9v12M2 21h20',[
 ['kapak','Tac Mahal',{html:`<canvas id="a1" class="gk" role="img" aria-label="Akşam ışığında Tac Mahal ve önündeki havuzda yansıması. Havuzun suyu hafifçe dalgalanıyor."></canvas><h1>Tac Mahal</h1><p>Bu, Hindistan’ın Agra şehrindeki bir anıt mezardır. Şah Cihan onu ölen eşi Mümtaz Mahal için yaptırdı.</p>`}],
 ['gun','Bir günde kaç renge girer?',{html:`<canvas id="a2" class="gk" data-tut="yan" role="img" aria-label="Tac Mahal. Parmağını yana kaydırınca gün ilerler ve mermerin rengi değişir."></canvas><div class="ub"><h2>Bir günde kaç renge girer?</h2><b id="gv">Şafak</b><p id="gp">Mermer şafakta pembeye döner.</p></div><div id="ip">Parmağını yana kaydır. Gün ilerler.</div><small class="cz">canlandırma</small>`}],
@@ -23,11 +23,11 @@ const AN=[[.18,.33,'Şafak','Mermer şafakta pembeye döner.',[392,523]],[.33,.6
 let anN=0,tut=null,oto=1;const anYaz=()=>{const d=(D2.d%1+1)%1,i=AN.findIndex(a=>(d>=a[0]&&d<a[1])||(d+1>=a[0]&&d+1<a[1]));if(i!==anN&&i>=0){anN=i;dal($('#gv'),AN[i][2]);dal($('#gp'),AN[i][3]);if(!oto)AN[i][4].forEach((f,k)=>Ses.ton(f,.035,1.6,'sine',k*.12))}};
 {const c=$('#a2');c.addEventListener('pointerdown',e=>{oto=0;tut=e.clientX;D2.v=0;$('#ip').classList.add('git');try{c.setPointerCapture(e.pointerId)}catch(_){}});
 c.addEventListener('pointermove',e=>{if(tut===null)return;const k=-(e.clientX-tut)/Math.min(M.W,560)*.55;tut=e.clientX;D2.d+=k;D2.v=lerp(D2.v,k*60,.35)});['pointerup','pointercancel'].forEach(n=>c.addEventListener(n,()=>tut=null))}
-let sonD=D2.d;const GL0='url(tacmahal/kapak.webp) 50% 60%/cover';
+let sonD=D2.d;const GL0='url(tacmahal/kapak.avif) 50% 60%/cover';
 let yvs=0,yvn=0;const gunHer=(z,dt)=>{if(!D2.iyi)return;yvs+=dt;if(++yvn>=45){if(yvs/yvn>.026&&(D2.ka||1)>.55){D2.ka=(D2.ka||1)*.8;D2.boyut(M)}yvs=yvn=0}if(oto){if(!sakin)D2.d+=dt/34}else if(tut===null){D2.d+=D2.v*dt;D2.v*=Math.exp(-dt*2.6)}else D2.v*=Math.exp(-dt*8);
  const hz=Math.abs(D2.d-sonD)/Math.max(dt,.008);sonD=D2.d;D2.iz=lerp(D2.iz,sakin?0:Math.min(.22,hz*.42),.25);D2.don=D2.d*6.2831853;anYaz();D2.ciz(z)};
 M=new Motor({sn:{
-kapak:{async yukle(){await 0;while(!M)await bekle(5);await acS(D1,'url(tacmahal/kapak.webp) 50% 80%/cover');D1.iyi&&D1.ciz(4)},boyut(){D1.boyut(M);D1.iyi&&D1.ciz(YT())},her(){if(D1.iyi)D1.ciz(sakin?4:YT())}},
+kapak:{async yukle(){await 0;while(!M)await bekle(5);await acS(D1,'url(tacmahal/kapak.avif) 50% 80%/cover');D1.iyi&&D1.ciz(4)},boyut(){D1.boyut(M);D1.iyi&&D1.ciz(YT())},her(){if(D1.iyi)D1.ciz(sakin?4:YT())}},
 gun:{oyun:1,async yukle(){while(!M)await bekle(5);await acS(D2,GL0);if(D2.iyi)D2.ciz(4);else{$('#ip').hidden=true;$('#gun .cz').hidden=true;$('#gun').classList.add('duz');$('#gv').hidden=true;$('#gp').textContent='Mermer şafakta pembeye, öğlen beyaza, akşam altın rengine döner. Ay ışığında ise gümüş gibi parlar.'}},boyut(){D2.boyut(M);D2.iyi&&D2.ciz(YT())},her(t,dt){gunHer(sakin?5:YT(),Math.min(dt,.05))}}},
 /* geçiş: sayfa kakma çiçekli mermere dönüşür, ortasında bir kemer açılır */
 gec:!sakin&&kakmaGec(()=>{[0,.09,.17,.26,.34].forEach((g,i)=>Ses.vur(2600+i*300,6,.05,.09,'bandpass',g));[294,440,587].forEach((f,i)=>Ses.ton(f,.035,1.5,'sine',.55+i*.14))}),

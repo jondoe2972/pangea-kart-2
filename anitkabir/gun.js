@@ -70,7 +70,7 @@ class S{constructor(c,V,GK){this.c=c;this.V=V;this.GK=GK;this.saat=8;this.g=null
   const sf=v=>{const s=String(v);return/[.e]/.test(s)?s:s+'.'};this.FS=FS.replace(/@(\w+)/g,(_,k)=>k==='SM'||k==='LM'?sf(V[k]):sf(O[k]));
   c.addEventListener('webglcontextlost',e=>{e.preventDefault();this.hazir=0})}
  static gunes(h){const R=Math.PI/180,H=(h-12.54)*15*R,la=39.93*R,de=-17.1*R,y=Math.asin(Math.sin(la)*Math.sin(de)+Math.cos(la)*Math.cos(de)*Math.cos(H)),az=Math.atan2(Math.sin(H),Math.cos(H)*Math.sin(la)-Math.tan(de)*Math.cos(la))+Math.PI,r=az-52*R;return{y:y/R,az:az/R,d:[Math.sin(r)*Math.cos(y),Math.sin(y),Math.cos(r)*Math.cos(y)]}}
- async yukle(yol){const g=this.g,im=a=>new Promise((e,h)=>{const i=new Image;i.onload=()=>(i.decode?i.decode():Promise.resolve()).then(()=>e(i),()=>e(i));i.onerror=()=>h(new Error(a));i.src=yol+'d-'+a+'.webp'}),D=await Promise.all(['trav','tavan','meydan','ayrinti','isik','gok'].map(im));
+ async yukle(yol){const g=this.g,im=a=>new Promise((e,h)=>{const i=new Image;i.onload=()=>(i.decode?i.decode():Promise.resolve()).then(()=>e(i),()=>e(i));i.onerror=()=>h(new Error(a));i.src=yol+'d-'+a+'.avif'}),D=await Promise.all(['trav','tavan','meydan','ayrinti','isik','gok'].map(im));
   this.D=D.map((i,k)=>GL.doku(g,i,k<3?{mip:1,tekrar:1}:k===3?{mip:1}:{}));
   g.bindTexture(g.TEXTURE_2D,this.D[0]);const e=g.getExtension('EXT_texture_filter_anisotropic');if(e)for(const k of[0,1,2]){g.bindTexture(g.TEXTURE_2D,this.D[k]);g.texParameterf(g.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,8)}
   this.P=GL.prog(g,VS,this.FS);this.Q=GL.prog(g,VG,FG);

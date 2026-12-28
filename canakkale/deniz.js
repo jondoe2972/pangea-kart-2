@@ -140,7 +140,7 @@ const Bogaz=function(cs){this.cs=cs;this.g=GL.ac(cs,{antialias:false,alpha:false
   this.dm=new Float32Array(26).fill(-1);this.fl=new Float32Array(40);this.ft=new Float32Array(20);
   this.d={C:[0,9,0],aks:0,az:2.2,tv:.3,hor:.42,gun:0,ses:1,hiz:0,sis:.6,dn1:0,yolO:[0,0],yolY:[1,0],gem:[-1e6,1,0],isS:[0,0,0,0],isB:[1,0,0],isA:.02,nf:0}};
 const resim=async(g,u,alfa,mip)=>{const i=await GL.yuk(u),d=g.createTexture();g.bindTexture(g.TEXTURE_2D,d);g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,alfa);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,i);g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);if(mip)g.generateMipmap(g.TEXTURE_2D);for(const[a,b]of[[g.TEXTURE_MIN_FILTER,mip?g.LINEAR_MIPMAP_LINEAR:g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,a,b);return d};
-Bogaz.prototype={async yukle(){const g=this.g;[this.pn,this.ns,this.fo]=await Promise.all([resim(g,'canakkale/ufuk.webp',false,false),resim(g,'canakkale/nusret.webp',true,true),resim(g,'canakkale/filo.webp',false,true)])},
+Bogaz.prototype={async yukle(){const g=this.g;[this.pn,this.ns,this.fo]=await Promise.all([resim(g,'canakkale/ufuk.avif',false,false),resim(g,'canakkale/nusret.avif',true,true),resim(g,'canakkale/filo.avif',false,true)])},
  ciz(t,tek){const{g,P,d}=this,u=P.u;if(!this.fo||g.isContextLost())return;const c=this.cs;this.say=(this.say||0)+1;
   this.D.forEach((w,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,this.dt[i]);if(tek&&(this.say&1)!==i)return;w.an(t+60).forEach((k,l)=>g.texSubImage2D(g.TEXTURE_2D,l,0,0,N>>l,N>>l,g.RGBA,g.FLOAT,k))});
   [this.pn,this.ns,this.fo,this.nz].forEach((x,i)=>{g.activeTexture(g.TEXTURE2+i);g.bindTexture(g.TEXTURE_2D,x)});

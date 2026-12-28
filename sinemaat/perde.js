@@ -1,8 +1,8 @@
-/* perde.js: Muybridge'in 1878 kartındaki gerçek kareler. at.webp: 12 kare (3x4, 800x600) gövdeye göre hizalı siluet; levha.webp: aynı kartın kâğıdı ve telleri.
+/* perde.js: Muybridge'in 1878 kartındaki gerçek kareler. at.avif: 12 kare (3x4, 800x600) gövdeye göre hizalı siluet; levha.avif: aynı kartın kâğıdı ve telleri.
    Perde: yukarıda ışıklı perde, altta parmakla çevrilen cam disk. p: diskteki yer (kare), v: saniyedeki kare */
 'use strict';
 const KG=800,KY=600,ADIM=10,/* 1-10. kareler atın bir tam adımıdır */AT=new Image,LEV=new Image;
-const resYuk=(()=>{let s;return()=>s??=Promise.all([[AT,'at'],[LEV,'levha']].map(([i,a])=>new Promise((o,h)=>{i.onload=()=>i.decode().then(o,o);i.onerror=h;i.src='sinemaat/'+a+'.webp'})))})();
+const resYuk=(()=>{let s;return()=>s??=Promise.all([[AT,'at'],[LEV,'levha']].map(([i,a])=>new Promise((o,h)=>{i.onload=()=>i.decode().then(o,o);i.onerror=h;i.src='sinemaat/'+a+'.avif'})))})();
 const yeniT=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
 /* i. karenin (0-11) atını çiz: hücrenin [sx,sy,sw,sh] parçası → hedef */
 const atCiz=(x,i,X,Y,W,H,sx=0,sy=0,sw=KG,sh=KY)=>x.drawImage(AT,i%3*KG+sx,(i/3|0)*KY+sy,sw,sh,X,Y,W,H);

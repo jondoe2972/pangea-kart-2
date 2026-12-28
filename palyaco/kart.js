@@ -19,7 +19,7 @@ const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(k
 const rnd=n=>{const x=Math.sin(n*127.1+31.7)*43758.5453;return x-Math.floor(x)};
 /* geçiş: şakayığın kolları iki yandan kapanır, açılınca yeni sayfa görünür */
 function kes(z,yeni,e,n,W,H){const s=z.style;if(!yeni){s.setProperty('--k',(.5*kad(0,.5,e)).toFixed(3));return}s.setProperty('--k',(.5*(1-kad(.5,1,e))).toFixed(3));s.clipPath=e<.5?'inset(0 0 100% 0)':'none'}
-const temiz=()=>{},KO=new Image();KO.src='palyaco/kollar.webp';
+const temiz=()=>{},KO=new Image();KO.src='palyaco/kollar.avif';
 function ust(c,e,n,W,H){if(e<=.004||e>=.996||!KO.naturalWidth)return;const N=50,ara=H/(N/2-2),k=e<.5?kad(0,.48,e):1-kad(.52,1,e),kh=KO.naturalHeight/3,kw=KO.naturalWidth;for(let i=0;i<N;i++){const s=i%2?1:-1,o=n*37+i*5.3,g=.32*rnd(o),u=kad(g,g+.68,k);if(u<.01)continue;const y=(i/2-1+(rnd(o+1)-.5)*.6)*ara,b=ara*(1.75+.55*rnd(o+4)),l=W*(.80+.22*rnd(o+2)),x=(1-u)*(l+30)+22;c.save();c.translate(s<0?0:W,y);c.scale(s<0?1:-1,rnd(o+5)<.5?1:-1);c.rotate(Math.sin(e*6+o)*.13);c.drawImage(KO,0,(i%3)*kh,kw,kh,-x,-b*1.15,l,b*2.3);c.restore()}}
 /* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
 const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
@@ -30,7 +30,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -42,7 +42,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 const KOYU=S.map((_,i)=>i);
 /* ---- aile sırası: en büyük gidince herkes bir basamak çıkar ---- */
-const C=L[OY].m,c2=C.getContext('2d'),BG=new Image(),BA=new Image();BG.src='palyaco/sira.webp';BA.src='palyaco/balik.webp';
+const C=L[OY].m,c2=C.getContext('2d'),BG=new Image(),BA=new Image();BG.src='palyaco/sira.avif';BA.src='palyaco/balik.avif';
 const YER=[[.50,.160,.80],[.40,.350,.56],[.66,.476,.38],[.36,.556,.27],[.62,.612,.19]],AD=['Anne','Baba','Sırada','Sırada','Sırada'];let F_=[],ADIM=0;
 const kurA=()=>{F_=YER.map((_,r)=>({r,s:r,o:r*2.1,g:0}));ADIM=0;yaz_()};
 const ME=[['En büyüğü giderse ne olur?','Bir şakayıkta en büyük balık annedir, ikincisi babadır. Ötekiler büyümez ve sırasını bekler.','Anneyi uzaklaştır'],['Baba anne oldu','Büyüdü ve aylar içinde dişiye dönüştü. Arkasındaki balık da yeni baba oldu.','Bir kez daha'],['Herkes bir basamak çıkar','Küçükler sırasını kapmaya çalışmaz. Kavga çıkarsa evden kovulabilirler.','Başa al']];

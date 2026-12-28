@@ -10,7 +10,7 @@ const S=[
 ['kac','<h2>Dünyada kaç tane kaldı?</h2><div class="del">Bin<br>kadar</div><div class="y b"><p>2023’teki değerlendirmeye göre 815 ile 997 arası. Türkiye kıyılarında yüz kadar fok olduğu tahmin ediliyor.</p><p>1997 yazında Batı Afrika’daki en büyük sürüden 200’den fazla fok iki ayda öldü. Sebebi zehirli yosun ya da virüs olabilir.</p><p>O günden beri sayıları yavaş yavaş artıyor. 2023’te tehlike sınıfı bir basamak hafifletildi.</p></div>','a','linear-gradient(#04384a99,#0000 24%,#0000 50%,#04303cdd 72%)'],
 ['sahil','<h2>Karşına çıkarsa ne yapmalısın?</h2><div class="y b"><p>Uzakta dur, sessizce bak ve yolunu kapatma. Kıyıda yatan fok çoğu zaman hasta değildir, dinleniyordur.</p><p>Dokunma, yiyecek verme. Gördüğün deniz mağarasına da girme, içeride yavru olabilir.</p><div class="ikili"><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div></div>','a','linear-gradient(#04262e88,#0000 26%,#0000 58%,#0d1a1ce0 78%)']];
 /* geçiş: mağaranın içine girilir, kaya duvarlar kapanır, ağız yeniden açılınca dışarıda yeni sayfa vardır */
-const KY=new Image;KY.src=document.currentScript.src.replace(/kart\.js.*$/,'kaya.webp');let KD=null;
+const KY=new Image;KY.src=document.currentScript.src.replace(/kart\.js.*$/,'kaya.avif');let KD=null;
 const AG=e=>.11+.89*(e<.5?1-yum(e*2):yum(e*2-1)),ag=(e,W,H,k,n)=>{/* ağız çizgisi */const r=AG(e),R=Math.hypot(W,H)*.62*(r*1.0)+k*Math.min(1,r*6)*W*.1,o=[],cx=W*(.5+.06*Math.sin(n*2)),cy=H*.52,N=72;
 for(let i=0;i<N;i++){const a=i/N*6.2832,t=1+.16*Math.sin(a*3+n*2.1+k)+.09*Math.sin(a*7+n+k*3)+.05*Math.sin(a*13+k*5)+(rast(i+n*9+k*40)-.5)*.07;let x=cx+Math.cos(a)*R*t*.86,y=cy+Math.sin(a)*R*t*(Math.sin(a)>0?.92:1.12);o.push([x,y])}return o};
 const YOL=(c,o)=>{o.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath()};
@@ -32,7 +32,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }

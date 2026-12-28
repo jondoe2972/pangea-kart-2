@@ -46,7 +46,7 @@ function odaCiz(dt){
 const ADIM=[['yol1',1267,1900,.45,.71],['yol2',1782,1800,.45,.86],['yol3',1267,1900,.54,.71],['yol4',1267,1900,.49,.86]];
 const yur={w:0,bas:false,v:0,adim:0,m:[],bitti:false};
 const SOZ=[[0,'Şehrin kapısı yok. Girişi, dağdaki bu yarık.'],[260,'Dağ burada ikiye ayrılmış. Duvarlar 90 ile 180 metre arası yükselir.'],[560,'En dar yerinde iki duvarın arası yalnız 3 metre.'],[880,'Işık değişti. Sona yaklaştın.'],[1195,'Geldin.']];
-function yurKur(){if(yur.m.length)return;ADIM.forEach((a,i)=>{const m=resim(`petra/${a[0]}.webp`);m.style.zIndex=9-i;m.style.width=a[1]+'px';m.style.height=a[2]+'px';Z[1].append(m);yur.m.push(m)})}
+function yurKur(){if(yur.m.length)return;ADIM.forEach((a,i)=>{const m=resim(`petra/${a[0]}.avif`);m.style.zIndex=9-i;m.style.width=a[1]+'px';m.style.height=a[2]+'px';Z[1].append(m);yur.m.push(m)})}
 function yurCiz(dt){
   if(yur.bas&&!yur.bitti){yur.v+=(150-yur.v)*(1-Math.exp(-dt*3))}else yur.v*=Math.exp(-dt*6);
   yur.w=kis(yur.w+yur.v*dt,0,1200);if(yur.v>25&&(yur.adim+=dt*yur.v/68)>1){yur.adim=0;vur(.13,480+R()*260,.5,'bandpass',.8,.34)}
@@ -80,7 +80,7 @@ const oy={h:0,y:0,oto:0,son:0};let HAM=null,TOZ=[];const KEN=Array.from({length:
 const OSOZ=[[0,'Parmağını aşağı sürükle, kayayı sen oy.'],[.14,'Önce en tepeye çıktılar. İşe çatıdan başlayınca aşağıda dev bir iskeleye gerek kalmaz.'],[.45,'Bu sütunlar buraya taşınmadı. Zaten kayanın içindeydi, etrafı boşaltıldı.'],[.72,'Yanlış bir vuruşun dönüşü yok. Kırılan parça geri konmaz.'],[.97,'Bitti. Tek bir taş eklenmeden.']];
 function oyKoy(v){oy.h=kis(v);$('#osur').value=oy.h*100}
 function kaya3(dt,o){
-  if(!HAM)HAM=resim('petra/ham.webp');if(!HAM.complete||!HAM.naturalWidth)return;
+  if(!HAM)HAM=resim('petra/ham.avif');if(!HAM.complete||!HAM.naturalWidth)return;
   if(!oy.oto&&p>2.96){oy.oto=1;setTimeout(()=>{if(oy.oto===1)oyKoy(.2)},700)}
   const eski=oy.y;oy.y+=(oy.h-oy.y)*(sakin?1:1-Math.exp(-dt*5));const yy=lerp(-.02,.80,oy.y)*H+(1-o)*H*.35;
   if(oy.y>.985)return tozCiz(dt,o);
@@ -109,7 +109,7 @@ function oySoz(){let k=0;OSOZ.forEach((q,i)=>{if(oy.y>=q[0])k=i});if(oy.oto===1&
 /* ---------- 4: kaya yeniden kum olur (WebGL) ---------- */
 const kum={nx:40,ny:84};
 function kumKur(){
-  const c=$('#kum'),g=c.getContext('webgl',{alpha:false,antialias:false});if(!g)return;const m=resim('petra/kaya.webp');m.onload=()=>{
+  const c=$('#kum'),g=c.getContext('webgl',{alpha:false,antialias:false});if(!g)return;const m=resim('petra/kaya.avif');m.onload=()=>{
   const sh=(t,s)=>{const o=g.createShader(t);g.shaderSource(o,s);g.compileShader(o);return o},P=g.createProgram();
   g.attachShader(P,sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 u;void main(){u=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}'));
   g.attachShader(P,sh(g.FRAGMENT_SHADER,`precision highp float;varying vec2 u;uniform sampler2D r,d;uniform vec4 k;uniform vec2 b;uniform float t;
@@ -177,7 +177,7 @@ function mumYer(){const s=Math.max(W/1600,H/2000);return{x:(W-1600*s)/2,y:(H-200
 function mumYak(i,g=0){const m=MUM[i];if(m.z!==undefined)return;m.z=saat+g;mm.n++}
 function mumDok(cx,cy){const r=K.getBoundingClientRect(),q=mumYer();let e=-1,k=54;MUM.forEach((m,i)=>{const d=Math.hypot(q.x+m[0]*q.w-(cx-r.left),q.y+m[1]*q.h-(cy-r.top));if(d<k){k=d;e=i}});if(e>=0&&MUM[e].z===undefined){mumYak(e);vur(.25,1500,.14,'bandpass',.7)}}
 function mumCiz(dt){
-  GEC??=resim('petra/gece.webp');if(!GEC.complete||!GEC.naturalWidth)return;MK??=document.createElement('canvas');const c=$('#mum'),q=mumYer(),mw=Math.round(W/3),mh=Math.round(H/3);
+  GEC??=resim('petra/gece.avif');if(!GEC.complete||!GEC.naturalWidth)return;MK??=document.createElement('canvas');const c=$('#mum'),q=mumYer(),mw=Math.round(W/3),mh=Math.round(H/3);
   if(c.width!==Math.round(W*D)||c.height!==Math.round(H*D)){c.width=Math.round(W*D);c.height=Math.round(H*D)}if(MK.width!==mw||MK.height!==mh){MK.width=mw;MK.height=mh}
   // yanan mum yanındakileri de yakar
   for(const m of MUM){if(m.z===undefined||m.y||saat<m.z+.22)continue;m.y=1;MUM.map((o,j)=>[Math.hypot((o[0]-m[0])*.8,(o[1]-m[1])*1.5),j]).filter(o=>MUM[o[1]].z===undefined).sort((a,b)=>a[0]-b[0]).slice(0,3).forEach((o,k)=>mumYak(o[1],.08+k*.16+R()*.22))}
@@ -195,7 +195,7 @@ function mumCiz(dt){
 /* ---------- 9: Manastır ---------- */
 const mn={z:1,t:0,k:null};
 function mnCiz(dt){
-  const m=$('#z9 img');mn.k??=(()=>{const k=resim('petra/kapi.webp');k.style.cssText='width:auto;height:auto;object-fit:fill;max-width:none';Z[9].append(k);return k})();
+  const m=$('#z9 img');mn.k??=(()=>{const k=resim('petra/kapi.avif');k.style.cssText='width:auto;height:auto;object-fit:fill;max-width:none';Z[9].append(k);return k})();
   if(p>8.9&&p<9.1)mn.t+=dt;else if(p<8.3||p>9.7)mn.t=0;const h=mn.t>2.3?1:0;mn.z+=((h?0:1)-mn.z)*(sakin?1:1-Math.exp(-dt*(h?1.15:30)));
   const s0=Math.max(H/1800,W/2700),z=s0*Math.pow(3.12,mn.z),cx=.5185*2700,cy=lerp(.5,.72,mn.z)*1800,x=kis(W/2-cx*z,W-2700*z,0),y=kis(H/2-cy*z,H-1800*z,0);
   m.style.width='2700px';m.style.height='1800px';m.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) scale(${z.toFixed(4)})`;
@@ -205,8 +205,8 @@ function mnCiz(dt){
 
 /* ---------- 10: dağı oyan başkaları ---------- */
 const NIS=[['hegra','Hegra','Suudi Arabistan, 1. yüzyıl','Aynı ustalar, Nebatilerin öbür kenti. Bu mezar yarım kalmış: üstü pürüzsüz, altı hâlâ ham kaya. Yukarıdan aşağı oyduklarının en iyi kanıtı.'],['myra','Myra','Antalya, MÖ 4. yüzyıl','Petra’dan 400 yıl önce Likyalılar oydu. Ahşap evlerini taşa kopyaladılar. 1840’ta bir gezgin gördüğünde hâlâ kırmızı, sarı ve maviydiler.'],['ebu','Ebu Simbel','Mısır, MÖ 13. yüzyıl','Firavun II. Ramses kendini dört kez oydurdu. 1968’de baraj gölü yutmasın diye tapınak parça parça kesilip yukarı taşındı.'],['ellora','Kailasa','Hindistan, 8. yüzyıl','Bina gibi duruyor ama tek parça. Dağın tepesinden başlayıp avluyla birlikte 32 metre aşağı oydular.'],['lalibela','Lalibela','Etiyopya, 12-13. yüzyıl','Yere doğru oyulmuş yapı. Çatısı toprakla aynı hizada, kapısı çukurun dibinde.'],['kapadokya','Kapadokya','Nevşehir','Kayası sertleşmiş volkan külü, kolay yontulur. İçine kiliseler, evler, yer altı şehirleri oydular.']];
-function nisKur(){const n=$('#nisler');if(n.children.length)return;NIS.forEach(v=>{const b=document.createElement('button'),s=document.createElement('span'),a=document.createElement('b');s.append(resim(`petra/${v[0]}.webp`));a.textContent=v[1];b.append(s,a);b.onclick=()=>nisAc(v,b);n.append(b)})}
-function nisAc(v,b){const o=$('#oda2'),r=$('span',b).getBoundingClientRect(),k=K.getBoundingClientRect();o.innerHTML='';const d=document.createElement('div'),h=document.createElement('h3'),s=document.createElement('small'),t=document.createElement('p'),g=document.createElement('button');h.textContent=v[1];s.textContent=v[2];t.textContent=v[3];g.className='dugme';g.textContent='Oyuktan çık';d.append(h,s,t,g);o.append(resim(`petra/${v[0]}.webp`),d);o.hidden=false;
+function nisKur(){const n=$('#nisler');if(n.children.length)return;NIS.forEach(v=>{const b=document.createElement('button'),s=document.createElement('span'),a=document.createElement('b');s.append(resim(`petra/${v[0]}.avif`));a.textContent=v[1];b.append(s,a);b.onclick=()=>nisAc(v,b);n.append(b)})}
+function nisAc(v,b){const o=$('#oda2'),r=$('span',b).getBoundingClientRect(),k=K.getBoundingClientRect();o.innerHTML='';const d=document.createElement('div'),h=document.createElement('h3'),s=document.createElement('small'),t=document.createElement('p'),g=document.createElement('button');h.textContent=v[1];s.textContent=v[2];t.textContent=v[3];g.className='dugme';g.textContent='Oyuktan çık';d.append(h,s,t,g);o.append(resim(`petra/${v[0]}.avif`),d);o.hidden=false;
   const kes=`inset(${r.top-k.top}px ${k.right-r.right}px ${k.bottom-r.bottom}px ${r.left-k.left}px)`;if(!sakin)o.animate([{clipPath:kes},{clipPath:'inset(0px 0px 0px 0px)'}],{duration:520,easing:'cubic-bezier(.3,.75,.2,1)'});
   nisAc.kapa=()=>{const e=()=>{o.hidden=true;b.focus({preventScroll:true})};if(sakin)return e();o.animate([{clipPath:'inset(0px 0px 0px 0px)'},{clipPath:kes}],{duration:380,easing:'cubic-bezier(.4,0,.6,1)'}).onfinish=e};g.onclick=nisAc.kapa;g.focus({preventScroll:true})}
 
@@ -228,7 +228,7 @@ function git(i){Y.scrollTo({top:i*H,behavior:sakin||Math.abs(i-p)>3?'auto':'smoo
 addEventListener('keydown',e=>{const n=Math.round(p),t=e.target;if(t.matches?.('input')&&/Arrow/.test(e.key))return;if(e.key=='ArrowDown'||e.key=='PageDown'){e.preventDefault();git(Math.min(SON_S,n+1))}else if(e.key=='ArrowUp'||e.key=='PageUp'){e.preventDefault();git(Math.max(0,n-1))}else if(n===6&&/Left|Right/.test(e.key))kerSec(kis(ker.d+(e.key=='ArrowRight'?1:-1),0,3));else if(e.key=='Escape')$('#kapat').click()});
 
 /* ---------- döngü ---------- */
-function yukle(n){if(n>=1&&n<=3&&!HZ.src)HZ.src=HZ.dataset.s;if(n==2&&!$('#kup').src)$('#kup').src=$('#kup').dataset.s;const z=Z[n];if(!z||z.hz)return;z.hz=1;$$('img[data-s]',z).forEach(m=>m.src=m.dataset.s);if(n==1)yurKur();if(n==4)kumKur();if(n==8)GEC??=resim('petra/gece.webp');if(n==10)nisKur()}
+function yukle(n){if(n>=1&&n<=3&&!HZ.src)HZ.src=HZ.dataset.s;if(n==2&&!$('#kup').src)$('#kup').src=$('#kup').dataset.s;const z=Z[n];if(!z||z.hz)return;z.hz=1;$$('img[data-s]',z).forEach(m=>m.src=m.dataset.s);if(n==1)yurKur();if(n==4)kumKur();if(n==8)GEC??=resim('petra/gece.avif');if(n==10)nisKur()}
 let eski=-1;
 function arka(){
   const i=Math.floor(p+.0001);if(i!==eski){eski=i;[i,i+1,i-1,i+2].forEach(yukle);if(i!==2&&hSec>=0)parKapa();if(suSes)su(i===5&&suy.ac?.5:0)}

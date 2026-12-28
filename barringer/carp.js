@@ -107,7 +107,7 @@ class Tozlar{constructor(){this.A=new Float32Array(CN*CN*3);this.B=new Uint8Arra
   for(let j=0;j<N;j++){const v=(j+.5)/N;for(let i=0;i<N;i++){const u=(i+.5)/N,r=u*u*CRM,al=ku*u*v*6.283*Math.max(r,.10),k=j*N+i,ke=kis((1-u)*N/5,0,1)*kis((1-v)*N/5,0,1);for(let q=0;q<3;q++){const d=A[k*3+q]/al*.040*ke;B[k*4+q]=255*(1-Math.exp(-d/2.2))}}}return B}}
 class Carp{constructor(c){this.c=c}
  async kur(){if(this.iyi||this.yok)return this.iyi;const g=this.g=GL.ac(this.c,{alpha:false,depth:true,antialias:true,preserveDrawingBuffer:true});if(!g){this.yok=1;return 0}
-  const[Y,C,O,D]=await Promise.all(['yuk','cukur','ova','demir'].map(a=>GL.yuk('barringer/'+a+'.webp')));
+  const[Y,C,O,D]=await Promise.all(['yuk','cukur','ova','demir'].map(a=>GL.yuk('barringer/'+a+UZANTI_(a))));
   const p=this.p={};for(const[a,v,f]of[['gok',CTAM,CF.gok],['yer',CF.yerV,CF.yer],['tas',CF.tasV,CF.tas],['toz',CTAM,CF.toz],['bas',CTAM,CF.bas],['buz',CTAM,CF.buz],['kaya',CF.kayaV,CF.kaya],['iz',CF.izV,CF.iz],['parla',CTAM,CF.parla],['kubbe',CF.kubbeV,CF.kubbe]])p[a]=GL.prog(g,v,f);
   /* yükseklik */
   {const n=Y.width,k=document.createElement('canvas');k.width=k.height=n;const x=k.getContext('2d',{willReadFrequently:true});x.drawImage(Y,0,0);const d=x.getImageData(0,0,n,n).data,F=this.H=new Float32Array(n*n);for(let i=0;i<n*n;i++)F[i]=(d[i*4]*256+d[i*4+1])/65535*200-130;this.hn=n;this.Th=this.kt(g.R16F,n,n,g.RED,g.FLOAT,F)}

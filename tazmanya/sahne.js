@@ -6,7 +6,7 @@ class Avlu{
   /* sırttaki 14 çizginin yolu */
   this.Z=[[478,308,478,335,483,350],[497,308,494,330,496,360],[515,308,511,335,515,370],[534,308,532,335,539,385],[560,308,556,335,566,388],[586,308,583,335,598,390],[615,308,610,335,628,390],[645,306,641,335,653,395],[680,302,680,345,695,400],[728,296,720,330,705,385],[775,302,752,345,738,430],[820,318,796,360,785,420,750,480],[863,342,850,375,836,410],[893,380,880,398,868,415]].map(a=>a.map((v,i)=>v+(i%2?580:70)));
   this.gx=60;this.gy=740;this.gw=286;this.gh=168;this.ga=4}
- async yukle(){const g=this.g,al=f=>new Promise((o,h)=>{const i=new Image;i.onload=()=>o(i);i.onerror=h;i.src='tazmanya/'+f+'.webp'});
+ async yukle(){const g=this.g,al=f=>new Promise((o,h)=>{const i=new Image;i.onload=()=>o(i);i.onerror=h;i.src='tazmanya/'+f+'.avif'});
   const B=await Promise.all(['gri','renkli','bos','maske'].map(al));this.d=B.map(b=>GL.doku(g,b));
   const n=this.gw*this.gh;this.D=this.Z.map(z=>{const F=new Float32Array(n);for(let y=0,k=0;y<this.gh;y++)for(let x=0;x<this.gw;x++,k++){const X=this.gx+x*4+2,Y=this.gy+y*4+2;let m=1e9;for(let i=0;i<z.length-2;i+=2){const a=z[i],b=z[i+1],u=z[i+2]-a,v=z[i+3]-b,s=kis(((X-a)*u+(Y-b)*v)/(u*u+v*v)),p=X-a-u*s,q=Y-b-v*s;m=Math.min(m,p*p+q*q)}F[k]=Math.sqrt(m)}return F});
   this.A=new Uint8Array(n);this.kt=g.createTexture();g.bindTexture(g.TEXTURE_2D,this.kt);for(const[a,b]of[[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,a,b);this.kir=1;

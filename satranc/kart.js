@@ -22,7 +22,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -39,7 +39,7 @@ const oyna=(b,i,j)=>{const n=b.slice();n[j]=n[i];n[i]='.';if(n[j]==='P'&&j<8)n[j
 const BUL=['6rk/6pp/8/4N3/2B5/1q6/5PPP/3Q2K1','2kr3r/p2p1ppp/2p5/8/5B2/8/PP2BPPP/2K4R','3rkr2/p6p/Q4n2/8/8/2N5/5PPP/6K1','5rk1/p5p1/1p4P1/7Q/8/2r5/5PPP/6K1','7k/R7/5N1p/8/1b6/8/5PPP/6K1','3r2k1/5ppp/8/8/1n6/2q5/5PPP/3RR1K1'];
 /* ---- tahta: gerçek bakışla çizilir ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',t:0,g:0,no:0,sec:-1,yol:[],h:null,b:[],kip:0},TAS={};let W=0,H=0,gd=1;
-const yuk=Promise.all([...'wb'].flatMap(r=>[...'prnbqk'].map(t=>{const m=TAS[r+t]=new Image;m.src=`${KLS}/tas-${r}${t}.webp`;return m.decode().catch(()=>{})})));
+const yuk=Promise.all([...'wb'].flatMap(r=>[...'prnbqk'].map(t=>{const m=TAS[r+t]=new Image;m.src=`${KLS}/tas-${r}${t}.avif`;return m.decode().catch(()=>{})})));
 function olc(){gd=Math.min(2,devicePixelRatio||1);W=yol.clientWidth;H=yol.clientHeight;O.width=W*gd;O.height=H*gd;U.zem=null}
 const SE=.788,CE=.616,DD=14;
 const kam=(w,yb)=>{const f=w*.925/8*DD;return(x,y)=>{const z=DD+y*CE;return[w/2+f*(x-4)/z,yb-f*y*SE/z,f/z]}};      // x 0-8 sol-sağ, y 0-8 yakın-uzak

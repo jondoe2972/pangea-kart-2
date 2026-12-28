@@ -17,7 +17,7 @@ const S=[
 ['bitis','<h2>Küçük patiler, büyük iş</h2><p>Karnında yemek yiyen bu hayvan, farkında olmadan <b>koca bir denizi</b> ayakta tutuyor.</p><div class="ikili"><button data-git="2">Kabuğu kır</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: denizkestanesi büyür, dikenlerinin arası yeni sayfaya açılır */
-const TAU=Math.PI*2,KE=new Image();KE.src='samur/kestane.webp';
+const TAU=Math.PI*2,KE=new Image();KE.src='samur/kestane.avif';
 const cap=(e,W,H)=>Math.hypot(W,H)*.60*Math.pow(yu(e),1.15),ac=e=>kad(.10,.42,e);
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;if(e>.985){s.clipPath='none';return}
  const R=cap(e,W,H)*ac(e)*1.0,N=46,d=e*.5+n;let p='';for(let i=0;i<N;i++){const a=i*TAU/N+d,r=R*(i%2?.86:1.06+.06*Math.sin(i*2.3));p+=`${i?'L':'M'}${(W/2+r*Math.cos(a)).toFixed(1)} ${(H/2+r*Math.sin(a)).toFixed(1)}`}s.clipPath=`path("${p}Z")`}
@@ -37,7 +37,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -49,7 +49,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- kabuk kırma: 5 saniyede kaç vuruş ---- */
-const C=L[OY].m,c2=C.getContext('2d'),R_={};for(const a of['su','kabuk']){R_[a]=new Image();R_[a].src='samur/'+a+'.webp'}
+const C=L[OY].m,c2=C.getContext('2d'),R_={};for(const a of['su','kabuk']){R_[a]=new Image();R_[a].src='samur/'+a+'.avif'}
 const SURE=5000,HED=15,VB=$('#vb'),yaz=t=>{$('#ps').textContent=t};let on='',ev='bos',t0=0,say=0,sars=0,acl=0,za=0,ses=null;const CAT=[],KIR=[],HAL=[];
 const tik=()=>{try{ses=ses||new(window.AudioContext||window.webkitAudioContext)();const t=ses.currentTime,o=ses.createOscillator(),g=ses.createGain();o.type='triangle';o.frequency.setValueAtTime(900+Math.random()*250,t);o.frequency.exponentialRampToValueAtTime(190,t+.05);g.gain.setValueAtTime(.32,t);g.gain.exponentialRampToValueAtTime(.001,t+.09);o.connect(g).connect(ses.destination);o.start(t);o.stop(t+.1)}catch(e){}};
 /* kabuğun parçaları: ortadan dağılan dilimler */

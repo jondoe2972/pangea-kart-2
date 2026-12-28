@@ -41,7 +41,7 @@ void main(){vec2 q=vec2(v.x,1.-v.y),u=uo+q*us;
 class Su{constructor(c){this.c=c;this.p=null;this.son=null;this.oto=0;this.dok=0}
  async kur(){if(this.g||this.yok)return;const g=this.g=GL.ac(this.c,{preserveDrawingBuffer:true,alpha:false});if(!g||!(g.getExtension('EXT_color_buffer_float')||g.getExtension('EXT_color_buffer_half_float'))){this.yok=1;this.g=null;return}
   const T='out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=q;gl_Position=vec4(q*2.-1.,0.,1.);}';this.P={};for(const k in SUF)this.P[k]=GL.prog(g,T,SUF[k]);this.va=g.createVertexArray();
-  try{const[a,b]=await Promise.all([GL.yuk('fil/deri.webp'),GL.yuk('fil/deriy.webp')]);this.R=[a.width,a.height];this.tc=GL.doku(g,a,{mip:1});this.td=GL.doku(g,b,{mip:1})}catch(e){this.yok=1;return}
+  try{const[a,b]=await Promise.all([GL.yuk('fil/deri.avif'),GL.yuk('fil/deriy.avif')]);this.R=[a.width,a.height];this.tc=GL.doku(g,a,{mip:1});this.td=GL.doku(g,b,{mip:1})}catch(e){this.yok=1;return}
   this.iyi=1}
  boyut(M){if(!this.iyi)return;tuval(this.c,M,2);const g=this.g,A=M.W/M.H,I=this.R[0]/this.R[1];this.us=A>I?[1,I/A]:[A/I,1];this.uo=[(1-this.us[0])*.5,(1-this.us[1])*.5];this.en=1/A;const w=Math.round(300*Math.min(1,A/.53)),h=Math.round(w/A);if(this.w===w&&this.h===h)return;this.w=w;this.h=h;
   if(this.D)this.D.forEach(d=>{g.deleteTexture(d.t);g.deleteFramebuffer(d.f)});this.D=[0,1,2].map(()=>{const t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texStorage2D(g.TEXTURE_2D,1,g.RGBA16F,w,h);[[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]].forEach(k=>g.texParameteri(g.TEXTURE_2D,...k));const f=g.createFramebuffer();g.bindFramebuffer(g.FRAMEBUFFER,f);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,t,0);g.clearColor(0,0,0,1);g.clear(g.COLOR_BUFFER_BIT);return{t,f}});g.bindFramebuffer(g.FRAMEBUFFER,null)}
@@ -63,7 +63,7 @@ void main(){vec2 u=uo+v*us;float uf=.4125;/* ufuk */float y=u.y-uf;if(y<.004){o=
  float s=exp(-r*.055)*smoothstep(4.4,2.6,t);g*=s;float yk=smoothstep(.004,.05,y);
  float fl=smoothstep(.17,.22,u.x)*smoothstep(.62,.58,u.x)*smoothstep(.43,.445,u.y)*smoothstep(.545,.525,u.y);/* fillerin kendisi titremesin */
  vec3 c=texture(a,u+vec2(0.,g*.010*yk*(1.+y*2.)*(1.-fl))).rgb;g*=1.-fl*smoothstep(.34,.14,dot(c,vec3(.33)));c*=1.+g*.42;c+=vec3(.20,.12,.06)*g*yk;o=vec4(c*1.,1.)*smoothstep(.0,.03,g);}`);this.va=g.createVertexArray();
-  try{const i=await GL.yuk('fil/ses.webp');this.R=[i.width,i.height];this.t=GL.doku(g,i)}catch(e){this.yok=1;return}this.iyi=1}
+  try{const i=await GL.yuk('fil/ses.avif');this.R=[i.width,i.height];this.t=GL.doku(g,i)}catch(e){this.yok=1;return}this.iyi=1}
  boyut(M){if(!this.iyi)return;tuval(this.c,M,1.5);const A=M.W/M.H,I=this.R[0]/this.R[1];this.us=A>I?[1,I/A]:[A/I,1];const op=[.5,1];this.uo=[(1-this.us[0])*op[0],(1-this.us[1])*op[1]];this.bos=0}
  her(t){if(!this.iyi)return;const g=this.g,k=t-this.t0;if(k>4.5){if(!this.bos){g.clearColor(0,0,0,0);g.clear(g.COLOR_BUFFER_BIT);this.bos=1}return}this.bos=0;const u=this.P.u;g.viewport(0,0,this.c.width,this.c.height);g.useProgram(this.P.p);g.bindVertexArray(this.va);g.activeTexture(g.TEXTURE0);g.bindTexture(g.TEXTURE_2D,this.t);g.uniform1i(u.a,0);g.uniform2f(u.uo,...this.uo);g.uniform2f(u.us,...this.us);g.uniform1f(u.t,k);g.drawArrays(g.TRIANGLES,0,3)}
 }

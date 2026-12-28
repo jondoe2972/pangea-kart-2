@@ -14,7 +14,7 @@ void main(){float A=en.y/en.x;vec2 p=v*vec2(1.,A);float cz=.415*A;float d=sin(p.
   vec2 u=vec2((p.x-.46)/1.36+.5,(p.y-(A-.93))/.70/1.36+.02);vec2 L=vec2(.52+sin(t*.31)*.28,A-.40+cos(t*.23)*.20);float fr=exp(-pow(length((p-L)*vec2(1.,1.1)),2.)*7.5);vec3 f=texture(b,clamp(u,vec2(0.),vec2(1.,.985))).rgb;float gr=smoothstep(.30,.52,de);f=pow(f,vec3(1.05));c=mix(w,f*(.42+1.35*fr*dl)+w*.35,gr);
   /* deniz karı */for(int i=0;i<3;i++){float k=float(i);vec2 q=p*(9.+k*7.)+vec2(sin(t*.2+k)*.6,-t*(.22+.1*k));vec2 ii=floor(q);vec2 z=fract(q)-.5-(vec2(h1(ii),h1(ii+9.))-.5)*.7;float s=step(.72,h1(ii+k*13.))*smoothstep(.075,.0,length(z));c+=vec3(.55,.72,.78)*s*(.10+.40*fr*gr+.18*exp(-de*4.));}
   c+=vec3(.75,.92,.95)*smoothstep(.012,.0,p.y-su)*.75;c+=vec3(.2,.45,.5)*smoothstep(.05,.0,p.y-su)*.4;}
- o=vec4(clamp(c,0.,1.),1.);}`);this.a=GL.doku(g,await GL.yuk('titanik/gemi.webp'));this.b=GL.doku(g,await GL.yuk('titanik/bas.webp'));this.iyi=1}
+ o=vec4(clamp(c,0.,1.),1.);}`);this.a=GL.doku(g,await GL.yuk('titanik/gemi.avif'));this.b=GL.doku(g,await GL.yuk('titanik/bas.avif'));this.iyi=1}
   ciz(t){if(!this.iyi)return;const g=this.g,P=this.P;this.bas(P);this.dk(P,[[this.a,'a'],[this.b,'b']]);g.uniform1f(P.u.t,t);g.uniform1f(P.u.dl,1);g.drawArrays(g.TRIANGLES,0,3)}
 }
 /* geminin yandan görünüşü: R gövde rengi, G ışık, A örtü. 1 m = 7 px, pruva solda, su çizgisi y=560 */

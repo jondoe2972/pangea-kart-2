@@ -1,7 +1,7 @@
 'use strict';
 /* Baykal Gölü */
 const B=(r,m)=>`<div class="b"><b>${r}</b><p>${m}</p></div>`;
-const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" ${id==='kapak'?'src':'data-src'}="baykal/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" ${id==='kapak'?'src':'data-src'}="baykal/${f}.avif" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 const SY='Baykal’da bazı taşlar, buzdan ince bir ayağın üstünde durur. Günler geçince bu taşa ne olduğuna bak.';
 const S0='Baykal’da bazı taşlar, buzdan ince bir ayağın üstünde durur. Bir taş seç ve buza bırak.';
 const TA=['Yassı taş','Köşeli taş','Boz taş'];
@@ -60,7 +60,7 @@ const Zen={ev:0,z:0,ek:0,hz:0,olc:1,ya:0,yn:0,
     x.fillStyle='#fff';x.textBaseline='alphabetic';x.shadowColor='#0a2a3a66';x.shadowBlur=30;x.font='400 148px Kirik';x.fillText('Baykal',72,232);x.fillText('Gölü',72,368);x.shadowBlur=0;x.font='500 32px "Host Grotesk"';x.fillText('Canlandırma · Pangea',74,H-70)}};
 $$('button',sec).forEach(b=>b.addEventListener('click',()=>Zen.birak(+b.dataset.i)));
 $('#bas').onclick=()=>Zen.bastan();
-$('#kyt').onclick=async e=>{const b=e.currentTarget;b.disabled=true;dal(b,'Hazırlanıyor');await bekle(40);try{if(glv)await Afis.ac((x,W,H)=>Zen.afis(x,W,H),'baykal');else await Afis.ac(async(x,W,H)=>{const i=await GL.yuk('baykal/yedek.webp'),w=i.width/2,k=Math.max(W/w,H/i.height);x.drawImage(i,w,0,w,i.height,(W-w*k)/2,(H-i.height*k)/2,w*k,i.height*k)},'baykal')}finally{b.disabled=false;dal(b,'Kareyi al')}};
+$('#kyt').onclick=async e=>{const b=e.currentTarget;b.disabled=true;dal(b,'Hazırlanıyor');await bekle(40);try{if(glv)await Afis.ac((x,W,H)=>Zen.afis(x,W,H),'baykal');else await Afis.ac(async(x,W,H)=>{const i=await GL.yuk('baykal/yedek.avif'),w=i.width/2,k=Math.max(W/w,H/i.height);x.drawImage(i,w,0,w,i.height,(W-w*k)/2,(H-i.height*k)/2,w*k,i.height*k)},'baykal')}finally{b.disabled=false;dal(b,'Kareyi al')}};
 {let p=null;cs.addEventListener('pointerdown',e=>{if(!e.isPrimary||Zen.ev!==3)return;p={x:e.clientX,y:e.clientY,a:bz.s.az,k:0}});cs.addEventListener('pointermove',e=>{if(!p)return;const x=e.clientX-p.x,y=e.clientY-p.y;if(!p.k&&Math.hypot(x,y)>8){p.k=Math.abs(x)>Math.abs(y)?1:2;if(p.k===1)try{cs.setPointerCapture(e.pointerId)}catch(_){}}if(p.k===1){Zen.tut=1;bz.s.az=kis(p.a-x*.0045,-.62,.62)}});const son=()=>{if(p&&p.k===1){bz.n=0}p=null;Zen.tut=0};cs.addEventListener('pointerup',son);cs.addEventListener('pointercancel',son)}
 const sn={kapak:{async yukle(){await 0;while(!M)await bekle(5)}},
  zen:{oyun:1,async yukle(){if(glv&&!bz.hz){try{await bz.yukle()}catch(e){console.error(e)}if(!Zen.ev)Zen.temel();Zen.boyut()}},gir(){if(!Zen.ev)Zen.bastan();else Zen.boyut();M.gb.hidden=Zen.ev>2},boyut(){Zen.boyut()},her(z,dt){Zen.adim(Math.min(dt||0,.05));if(Zen.ev===3&&!M.mes)M.gb.hidden=true}}};

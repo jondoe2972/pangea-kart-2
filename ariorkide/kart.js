@@ -18,7 +18,7 @@ const S=[
 ['bitis','<h2>Yalanı çiçek söyler, bedelini arı öder</h2><p>Bir çiçeğin gözü, burnu, beyni yok. Yine de milyonlarca yılda bir arıyı <b>kandıracak kadar</b> ona benzedi.</p><div class="ikili"><button data-git="5">Yeniden bak</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: arı kıvrılarak uçar, geçtiği yerden yeni sayfa açılır */
-const UC=new Image;UC.src=document.currentScript.src.replace(/kart\.js.*$/,'ucar.webp');
+const UC=new Image;UC.src=document.currentScript.src.replace(/kart\.js.*$/,'ucar.avif');
 const YOLN=60,yer=(t,n,W,H)=>{const s=n%2?-1:1,q=t*1.22-.11,x=.5+s*(.40*Math.sin(q*6.28*1.12+.4)+.10*Math.sin(q*19)),y=1.12-1.24*q+.105*Math.sin(q*6.28*2.24+1.2);return[x*W,y*H]};
 const uct=e=>kos(0,1,e/.78);
 function kes(z,yeni,e,n,W,H){const s=z.style;if(!yeni){s.setProperty('--k',(.45*yu(e)).toFixed(3));return}s.setProperty('--k',0);if(e>.985){s.clipPath='none';return}
@@ -35,7 +35,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -52,8 +52,8 @@ const Z=L[OY].z,K=L[OY].t,IP=$('#ipucu',K),SY=$('#say',K),SC=$('.sec',K),M=docum
 const RES=[[0,0,'Erkek boynuzlu arı'],[1,0,'Boynuzlu arı'],[2,0,'Boynuzlu arı'],[3,0,'Boynuzlu arı'],[4,1,'Arı orkidesi'],[5,1,'Ayna orkidesi'],[6,1,'Sinek orkidesi'],[7,1,'Arı orkidesi'],[8,1,'Göbekli salep']];
 const G={sira:[],i:-1,dog:0,yan:0,son:0,t:0,k:-1};let yuk=0;const kar=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 /* resimler sırayla ve yalnız sayfa dururken yüklenir, geçişi ağırlaştırmasın */
-const TUT=[];const yukle=()=>{if(yuk++)return;let i=0;const sr=()=>{if(i>=RES.length)return;if(!gec.hidden)return void setTimeout(sr,200);const m=new Image;m.onload=m.onerror=()=>setTimeout(sr,60);m.src=`${KLS}/g${RES[i++][0]}.webp`;TUT.push(m)};setTimeout(sr,300)};
-const koy=(d,k)=>{[...M.children].forEach((x,i)=>{x.style.backgroundImage=`url(${KLS}/g${d}.webp)`;x.style.backgroundPosition=`0 ${i*25}%`;x.classList.toggle('v',i<=k)})};
+const TUT=[];const yukle=()=>{if(yuk++)return;let i=0;const sr=()=>{if(i>=RES.length)return;if(!gec.hidden)return void setTimeout(sr,200);const m=new Image;m.onload=m.onerror=()=>setTimeout(sr,60);m.src=`${KLS}/g${RES[i++][0]}.avif`;TUT.push(m)};setTimeout(sr,300)};
+const koy=(d,k)=>{[...M.children].forEach((x,i)=>{x.style.backgroundImage=`url(${KLS}/g${d}.avif)`;x.style.backgroundPosition=`0 ${i*25}%`;x.classList.toggle('v',i<=k)})};
 function mod(m){K.dataset.mod=m;Z.classList.toggle('bek',m!=='oyna');yol.style.overflowY=m==='oyna'?'hidden':''}
 function sor(){G.i++;if(G.i>=6)return bitti();G.t=performance.now();G.k=0;G.son=0;SC.classList.remove('kapali');M.style.transition='none';koy(G.sira[G.i][0],0);IP.textContent='Bu ne?';SY.textContent=`${G.i+1} / 6`}
 function basla(){const a=kar(RES.filter(r=>!r[1])).slice(0,3),b=kar(RES.filter(r=>r[1])).slice(0,3);Object.assign(G,{sira:kar([...a,...b]),i:-1,dog:0,yan:0});mod('oyna');sor()}

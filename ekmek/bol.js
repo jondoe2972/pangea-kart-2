@@ -53,7 +53,7 @@ class Bol{
    for(let i=0;i<NY;i++)for(let j=0;j<K;j++){const a=o+i*(K+1)+j,b=a+K+1;I.push(a,b,a+1,b,b+1,a+1)}
    const va=g.createVertexArray();g.bindVertexArray(va);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array(P),g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,4,g.FLOAT,false,32,0);g.enableVertexAttribArray(1);g.vertexAttribPointer(1,4,g.FLOAT,false,32,16);
    g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ELEMENT_ARRAY_BUFFER,new Uint16Array(I),g.STATIC_DRAW);return[va,I.length]});g.bindVertexArray(null);this.bos=g.createVertexArray()}
- async yukle(){const L=await Promise.all(['masa','somun','ic','buhar','makro'].map(n=>GL.yuk(`ekmek/${n}.webp`))),g=this.g;this.d=L.map((i,k)=>GL.doku(g,i,{mip:true,alfa:0,tekrar:k===3}));
+ async yukle(){const L=await Promise.all(['masa','somun','ic','buhar','makro'].map(n=>GL.yuk(`ekmek/${n}.avif`))),g=this.g;this.d=L.map((i,k)=>GL.doku(g,i,{mip:true,alfa:0,tekrar:k===3}));
   g.bindTexture(g.TEXTURE_2D,this.d[3]);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.MIRRORED_REPEAT);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.MIRRORED_REPEAT);this.var=1}
  /* q: 0–1 yarılma, bu: buhar, dal: 0–1 gözeneğe giriş, T: saniye */
  olcek(W,H){return Math.max(Math.min(W*.955/735,H*(H<620?.555:.60)/876),H*.545/900)}

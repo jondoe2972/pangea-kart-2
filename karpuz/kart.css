@@ -45,7 +45,7 @@ dl{gap:min(13px,1.6cqh)}dt{font:700 min(17px,2.08cqh)/1.2 "DynaPuff",sans-serif;
 section.x article{inset:0}
 .alt{position:absolute;left:7cqw;right:7cqw;bottom:max(30px,4.6cqh)}
 h1{position:absolute;left:0;right:0;top:8.6cqh;margin:0;text-align:center;line-height:1;font-size:min(26cqw,13.4cqh);letter-spacing:-.02em;color:#fff;text-shadow:0 .03em .16em #4a001077;white-space:nowrap}h1 i{display:inline-block;font-style:normal}
-.onde{position:absolute;inset:0;background:url(on.webp) 50% 50%/cover no-repeat;pointer-events:none}
+.onde{position:absolute;inset:0;background:url(on.avif) 50% 50%/cover no-repeat;pointer-events:none}
 .gor h1 i{animation:pof .95s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*.07s)}@keyframes pof{0%{transform:translateY(9cqh) scale(.5,1.3);opacity:0}45%{opacity:1}60%{transform:translateY(-1cqh) scale(1.08,.9)}100%{transform:none;opacity:1}}
 .tuku article{position:absolute;inset:0;padding:0;max-width:none}.tuku article>div{display:block}.tuku .alt p{min-height:4.6em}
 #tu{display:block;width:100%;margin-top:13px;min-height:54px;border:0;border-radius:27px;background:#dbf7a6;color:#22330f;font:600 17px "Readex Pro",sans-serif;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}#tu:active{background:#f1ffd4}#tu:focus-visible{outline:3px solid #fff;outline-offset:3px}

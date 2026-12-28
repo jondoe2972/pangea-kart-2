@@ -1,6 +1,6 @@
 'use strict';
 Kur('samuray','M4 20L18.5 4.5c1 2.2.4 4.6-1.4 6.4L8 19M4.6 15.4l4 4',[
-['kapak','Samuray',{html:`<img class="f" src="samuray/boynuz.webp" alt="Altın boynuzlu miğferi ve bıyıklı maskesiyle bir samuray zırhı"><h1><span>Samu</span><span>ray</span></h1><p>Japonya’nın eski savaşçılarıydı. Tek hamlede kesebilir misin?</p>`}],
+['kapak','Samuray',{html:`<img class="f" src="samuray/boynuz.avif" alt="Altın boynuzlu miğferi ve bıyıklı maskesiyle bir samuray zırhı"><h1><span>Samu</span><span>ray</span></h1><p>Japonya’nın eski savaşçılarıydı. Tek hamlede kesebilir misin?</p>`}],
 ['kes','Tek kesiş',{html:`<canvas id="kc" data-tut="dik" role="img" aria-label="Sehpada duran ıslak hasır rulosu. Parmağını çapraz savurunca kesilir."></canvas><h2>Tek kesiş</h2><p id="ki" role="status">Çapraz savur. Hedef 45 derece.</p><div id="kp" hidden><b id="kpu"></b><span id="kpy"></span></div><button class="d" id="kaf" hidden>Kesişini paylaş</button><p id="kr"></p>`}],
 ['hizmet','Hizmet eden',{f:'yuru',alt:'Mavi giysisiyle yürüyen, canlandırma yapan bir samuray',p:'Samuray sözü “hizmet etmek”ten gelir. Bir efendiye bağlıydılar.',c:'#c8141e',op:'31% 50%'}],
 ['okcu','Önce okçuydular',{f:'heykel',alt:'Tokyo’da atlı samuray heykeli',yer:'ust',p:'İlk samurayların asıl silahı kılıç değil yaydı. At üstünde ok atarlardı.',c:'#f3f4f2',y:'#101010',op:'52% 60%'}],

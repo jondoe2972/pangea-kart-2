@@ -38,7 +38,7 @@ section{position:relative;height:100cqh;scroll-snap-align:start;scroll-snap-stop
 h1,h2,#metre b{font-family:"League Gothic","Arial Narrow",sans-serif;font-weight:400}
 h2{font-size:min(17.6cqw,9.2cqh);line-height:.92;padding-top:max(58px,8.4cqh);letter-spacing:.002em;text-shadow:0 2px 26px #0a050480;text-wrap:balance}
 /* kapak: harfler yarığın yanında, ışık alan bir kaya gibi üst üste durur */
-h1{position:absolute;right:6.4cqw;top:max(52px,7.4cqh);width:32cqw;font-size:min(16.8cqh,36cqw);line-height:.775;display:grid;justify-items:center;background:url(kaya.webp) 40% 30%/330% auto;-webkit-background-clip:text;background-clip:text;color:#0000;filter:brightness(1.5) saturate(1.05)}
+h1{position:absolute;right:6.4cqw;top:max(52px,7.4cqh);width:32cqw;font-size:min(16.8cqh,36cqw);line-height:.775;display:grid;justify-items:center;background:url(kaya.avif) 40% 30%/330% auto;-webkit-background-clip:text;background-clip:text;color:#0000;filter:brightness(1.5) saturate(1.05)}
 h1 span{display:block;transform:scaleX(1.28)}
 .alt{position:absolute;left:6.2cqw;right:6.2cqw;bottom:max(26px,4.2cqh)}
 .alt p{text-shadow:0 1px 12px #0a0504b0;text-wrap:pretty}
@@ -95,7 +95,7 @@ section:has(.gizli:focus-visible){outline:3px solid #fff;outline-offset:-4px}
 /* 11 merdiven */
 #s11 h2{padding-bottom:14px}
 #basamak{position:absolute;left:0;right:0;top:max(118px,17.5cqh);bottom:0;display:flex;flex-direction:column}
-#basamak button,#basamak p{background:linear-gradient(color-mix(in srgb,var(--r) 62%,#0000),color-mix(in srgb,var(--r) 82%,#0000)),url(kaya.webp) 0 0/230% auto;clip-path:polygon(calc(var(--i)*6.4cqw) 0,100% 0,100% 100%,calc(var(--i)*6.4cqw) 100%);padding:0 6.2cqw 0 calc(5cqw + var(--i)*6.4cqw)}
+#basamak button,#basamak p{background:linear-gradient(color-mix(in srgb,var(--r) 62%,#0000),color-mix(in srgb,var(--r) 82%,#0000)),url(kaya.avif) 0 0/230% auto;clip-path:polygon(calc(var(--i)*6.4cqw) 0,100% 0,100% 100%,calc(var(--i)*6.4cqw) 100%);padding:0 6.2cqw 0 calc(5cqw + var(--i)*6.4cqw)}
 #basamak button{position:relative;flex:0 0 auto;height:16.6cqh;display:flex;align-items:center;font:400 min(8.6cqw,4.9cqh)/1.02 "League Gothic",sans-serif;text-shadow:0 1px 10px #1a0703;transition:height .35s}
 #basamak button::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;background:linear-gradient(#ffd8bdd9,#ffc49e80 60%,#1a070380)}
 #basamak p{max-height:0;overflow:hidden;transition:max-height .35s;font-size:16px;flex:0 1 auto}

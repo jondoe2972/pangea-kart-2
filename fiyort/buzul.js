@@ -22,7 +22,7 @@ vec4 ekran(vec3 d){vec3 b=bak(d,uPit);vec2 px=vec2(b.x*F+340.*b.z,-b.y*F+512.*b.
 vec2 fotoUv(vec3 w){vec3 b=bak(vec3(w.xy,w.z-KZ),FP);return vec2(b.x/b.z*F+340.,-b.y/b.z*F+512.)/vec2(680.,1024.);}
 float buzYuz(float D,float P,float h){float d=D-uT-190.*(1.-P*P)*-1.-150.;float s=uL+.012*(D-9000.);float u=d<0.?-60.:46.+15.5*sqrt(d);return min(s,u);}
 `;
- async yukle(A='fiyort/'){const g=this.g;if(!g||this.hazir)return;const[y,a,isik,tem,bug]=await Promise.all([Buzul.oku(A+'yer.webp',1),Buzul.oku(A+'akis.webp',1),Buzul.oku(A+'isik.webp'),Buzul.oku(A+'temiz.webp'),Buzul.oku(A+'bugun.webp')]);
+ async yukle(A='fiyort/'){const g=this.g;if(!g||this.hazir)return;const[y,a,isik,tem,bug]=await Promise.all([Buzul.oku(A+'yer.webp',1),Buzul.oku(A+'akis.webp',1),Buzul.oku(A+'isik.avif'),Buzul.oku(A+'temiz.avif'),Buzul.oku(A+'bugun.avif')]);
   const NA=y.width,NR=y.height,YA=24*Math.PI/180,R0=25,R1=32000,V=new Float32Array(NA*NR*8),yaw=Buzul.K.yaw,Re=6371000/.87;
   for(let i=0;i<NA;i++){const az=yaw+(i/(NA-1)*2-1)*YA,sx=Math.sin(az),sy=Math.cos(az);let enb=-9;for(let j=0;j<NR;j++){const r=R0*Math.pow(R1/R0,j/(NR-1)),k=j*NA+i,q=k*4,e=k*8;let h=(y.data[q]*256+y.data[q+1])*.04-40;const eg=r*r/2/Re,t=(Math.max(h,0)-eg-Buzul.K.z)/r;V[e]=sx*r;V[e+1]=sy*r;V[e+2]=h;V[e+3]=eg;V[e+4]=(a.data[q]*256+a.data[q+1])*.3;{const w=(NR*NA+k)*4;V[e+5]=(a.data[w]*256+a.data[w+1])/32767-1}V[e+6]=a.data[q+2]/255;V[e+7]=t>enb-.012?1:0;enb=Math.max(enb,t)}}
   const I=new Uint32Array((NA-1)*(NR-1)*6);let n=0;for(let j=NR-2;j>=0;j--)for(let i=0;i<NA-1;i++){const k=j*NA+i;I[n++]=k;I[n++]=k+1;I[n++]=k+NA;I[n++]=k+1;I[n++]=k+NA+1;I[n++]=k+NA}this.n=n;

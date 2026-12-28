@@ -19,7 +19,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x));let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n);
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`pisa/${l.f}.webp`;const ac=i===n||i===n+1&&e>.001;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`pisa/${l.f}.avif`;const ac=i===n||i===n+1&&e>.001;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;
     // sayfa kule gibi devrilir: sağ alt köşesinden, önce ağır ağır, sonra hızlanarak
     if(i===n){l.z.style.transform=e>.001?`rotate(${94*Math.pow(e,2.1)}deg)`:'none';l.z.style.boxShadow=e>.001?'-14px 0 50px #0008':'none'}else{l.z.style.transform='none';l.z.style.boxShadow='none'}
     l.z.style.setProperty('--k',i===n?0:(1-e)*.62)});
@@ -30,7 +30,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-git]');if(
 $('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML='<h2>Fotoğraflar</h2><p>Kurşun ağırlıklar dışında hepsi Unsplash’ten. Oyunda kule fotoğraftan kesildi, arkası ve toprağın içi kodla tamamlandı.</p><ul></ul>';FOT.forEach(f=>{const l=document.createElement('li');l.textContent=f[0]+': '+f[1];$('ul',k).append(l)})};
 $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
 /* ---- kuleyi doğrult: kalkan tarafın altından toprak çek. Kule geç tepki verir ---- */
-const O=L[OY].m,ox=O.getContext('2d'),im=a=>{const i=new Image;i.src=`pisa/${a}.webp`;return i},KULE=im('kule'),ALAN=im('alan'),CIM=im('cim');
+const O=L[OY].m,ox=O.getContext('2d'),im=a=>{const i=new Image;i.src=`pisa/${a}.avif`;return i},KULE=im('kule'),ALAN=im('alan'),CIM=im('cim');
 const U=KB.u={mod:'bekle',a:5.5,hed:5.5,kalan:5,dus:0,vd:0},HEDEF=3.97,FOTA=3.4;
 const BULUT=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,4,64,64,64);g.addColorStop(0,'#e8d3adcc');g.addColorStop(.5,'#dcc39a66');g.addColorStop(1,'#dcc39a00');x.fillStyle=g;x.fillRect(0,0,128,128);return c})();
 let W=0,H=0,gd=1,s=1,uf=0,tx=0,X0=0,toprak,kenar,delik,kc,dc,izg,gn,GK=5,toz=[];

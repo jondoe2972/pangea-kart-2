@@ -12,7 +12,7 @@ const AKIS=`vec3 akit(sampler2D f,vec2 q,vec2 m,float t,float bo){vec3 c=texture
 class Kapak{
   constructor(c){this.c=c;this.h=[]}
   async kur(){if(this.g||this.yok)return;const g=this.g=GL.ac(this.c,{preserveDrawingBuffer:true});if(!g){this.yok=1;return}
-    const[a,m]=await Promise.all(['trevi/kapak.webp','trevi/kmaske.webp'].map(GL.yuk));this.en=[a.naturalWidth,a.naturalHeight];this.a=GL.doku(g,a);this.m=GL.doku(g,m);this.va=g.createVertexArray();
+    const[a,m]=await Promise.all(['trevi/kapak.avif','trevi/kmaske.avif'].map(GL.yuk));this.en=[a.naturalWidth,a.naturalHeight];this.a=GL.doku(g,a);this.m=GL.doku(g,m);this.va=g.createVertexArray();
     this.P=GL.prog(g,TRV,`in vec2 v;out vec4 o;uniform sampler2D f,m;uniform vec4 yr;uniform float t,oran;uniform vec4 hl[4];${GUR}${AKIS}
 void main(){vec2 q=yr.xy+v*yr.zw;vec2 mk=texture(m,q).rg;float hv=mk.g*(1.-mk.r);vec2 d=vec2(0.);float par=0.;
  if(hv>.01){float y=max(q.y-.68,.0);float de=.05/(y+.05);vec2 w=vec2((q.x-.5)*de*9.,de*17.);
@@ -47,7 +47,7 @@ const TURK=Math.PI*2;
 class Havuz{
   constructor(c){this.c=c;this.P=[];this.D=[];this.ol=[];this.S=0;this.sv=0;this.hd=0;this.n=0;this.el={x:.5,y:0,v:0,g:0};this.on={}}
   async kur(){if(this.g||this.yok)return;const g=this.g=GL.ac(this.c,{preserveDrawingBuffer:true,depth:true,alpha:false,antialias:true});if(!g){this.yok=1;return}
-    const[a,m]=await Promise.all(['trevi/cephe.webp','trevi/cmaske.webp'].map(GL.yuk));this.ara=a.naturalHeight/a.naturalWidth;this.fo=GL.doku(g,a,{mip:1});this.fm=GL.doku(g,m);this.bos=g.createVertexArray();
+    const[a,m]=await Promise.all(['trevi/cephe.avif','trevi/cmaske.avif'].map(GL.yuk));this.ara=a.naturalHeight/a.naturalWidth;this.fo=GL.doku(g,a,{mip:1});this.fm=GL.doku(g,m);this.bos=g.createVertexArray();
     const kap=(w,tk,mip)=>{const d=g.createTexture();g.bindTexture(g.TEXTURE_2D,d);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,w[0],w[1],0,g.RGBA,g.UNSIGNED_BYTE,null);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,tk);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,tk);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MAG_FILTER,g.LINEAR);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,mip?g.LINEAR_MIPMAP_LINEAR:g.LINEAR);const e=g.getExtension('EXT_texture_filter_anisotropic');if(e)g.texParameterf(g.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,6);const f=g.createFramebuffer();g.bindFramebuffer(g.FRAMEBUFFER,f);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,d,0);return{d,f,w}};
     this.ks=kap([512,512],g.REPEAT,1);this.ze=kap([1024,1024],g.MIRRORED_REPEAT,1);this.nm=kap([1024,512],g.CLAMP_TO_EDGE,1);
     /* kostik: birbirini süpüren dalgaların odakladığı ışık ağı */

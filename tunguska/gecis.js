@@ -27,4 +27,4 @@ return async function(e,n,yon,degis){const c=$('#gecis'),o=Math.min(devicePixelR
  if(yon>0){tx=GL.doku(g,this.resim(e,o));D.push(tx);ciz(0);c.style.display='block';degis();cat(900,.02,.10);cat(620,.10,.09);cat(760,.17,.07);Ses.vur(130,.6,.24,.9,'lowpass',.45,60);await oynat(1200,ciz)}
  else{/* yeni sayfanın resmi için sayfa önce açılır, gövdeler onun üstünde kalkar */const E=this.resim(e,o);const k=document.createElement('canvas');k.className='resimsiz';k.width=W;k.height=H;k.getContext('2d').drawImage(E,0,0);k.style.cssText='position:absolute;inset:0;width:100%;height:100%;z-index:29;pointer-events:none';this.K.append(k);degis();tx=GL.doku(g,this.resim(n,o));D.push(tx);ciz(1);c.style.display='block';Ses.vur(110,.6,.18,.8,'lowpass',0,170);cat(700,.75,.07);try{await oynat(1100,q=>ciz(1-q))}finally{k.remove()}}
  c.style.display='none'}})();
-Devril.r=new Image;Devril.r.src='tunguska/kabuk.webp';
+Devril.r=new Image;Devril.r.src='tunguska/kabuk.avif';

@@ -110,7 +110,7 @@ const S={ac:0,hz:0,goz:0,uyan:-1,t:0};
 const kamera=s=>{const x=lerp(-14.5,13.35,s),z=lerp(9.5,6.2,yum(0,.5,s))+Math.sin(s*Math.PI*2.2)*1.7-lerp(0,6.55,yum(.78,1,s)),y=lerp(-.3,1.12,yum(.72,1,s))+Math.sin(s*7)*.35;return[x,y,z]};
 const cekil=u=>yum(1.7,6.8,u);
 return{BAL,UY,S,
- async kur(c){cv=c;g=GL.ac(c,{antialias:true,depth:true,alpha:false});if(!g)return 0;const im=await GL.yuk('ispermecet/deri.webp');
+ async kur(c){cv=c;g=GL.ac(c,{antialias:true,depth:true,alpha:false});if(!g)return 0;const im=await GL.yuk('ispermecet/deri.avif');
   A=GL.prog(g,GL.tam,ARKA);B=GL.prog(g,VS,FS);const o=orgu();n=o.I.length;va=g.createVertexArray();g.bindVertexArray(va);const vb=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,vb);g.bufferData(g.ARRAY_BUFFER,o.V,g.STATIC_DRAW);for(let i=0;i<3;i++){g.enableVertexAttribArray(i);g.vertexAttribPointer(i,3,g.FLOAT,false,36,i*12)}ib=g.createBuffer();g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,ib);g.bufferData(g.ELEMENT_ARRAY_BUFFER,o.I,g.STATIC_DRAW);g.bindVertexArray(null);dk=GL.doku(g,im,{mip:1,tekrar:0});return 1},
  boyut(w,h,k){if(!g)return;const o=k||Math.min(devicePixelRatio||1,1.6);W=Math.round(w*o);H=Math.round(h*o);if(cv.width!==W||cv.height!==H){cv.width=W;cv.height=H}},
  kamera,

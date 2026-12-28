@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Buharlı lokomotif (kapak)", "Villy Fink Isaksen, Wikimedia Commons, CC BY-SA 3.0"], ["Eski maden kazanı", "Andy Dingley, Wikimedia Commons, CC BY-SA 3.0"], ["Heron’un topu, benzetme", "Gts-tg, Wikimedia Commons, CC BY-SA 4.0"], ["Newcomen makinesi modeli", "Kinkreet, Wikimedia Commons, CC BY-SA 3.0"], ["James Watt", "Henry Howard, Wikimedia Commons, kamu malı"], ["Rocket’ın tekerleği (ocak sayfası)", "Oxyman, Wikimedia Commons, CC BY 2.5"], ["Boulton ve Watt makinesinin dişlisi", "Andy Mabbett, Wikimedia Commons, CC BY-SA 4.0"], ["Old Bess", "geni, Wikimedia Commons, CC BY-SA 4.0"], ["Rocket", "Oxyman, Wikimedia Commons, CC BY 2.5"], ["Mallard", "BWard 1997, Wikimedia Commons, CC BY 3.0"], ["Santral türbini", "Siemens Pressebild, http://www.siemens.com, Wikimedia Commons, CC BY-SA 3.0"], ["Lokomotif tekerlekleri", "Petar Milošević, Wikimedia Commons, CC BY-SA 3.0"], ["Puffing Billy", "Les Chatfield from Brighton, England, Wikimedia Commons, CC BY 2.0"]],OY=5,NOT='';
 const S=[
-['kapak','<h1 aria-label="Buhar Makinesi"><span class="tam"><i></i><i></i><i></i><img src="buhar/g_harf.webp" alt=""><img src="buhar/g_mak.webp" alt=""></span></h1><div class="alt"><p>Kaynayan suyun gücüyle fabrikalar çalıştı, trenler yürüdü.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1 aria-label="Buhar Makinesi"><span class="tam"><i></i><i></i><i></i><img src="buhar/g_harf.avif" alt=""><img src="buhar/g_mak.avif" alt=""></span></h1><div class="alt"><p>Kaynayan suyun gücüyle fabrikalar çalıştı, trenler yürüdü.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['kazan','<h2>Bir bardak sudan 1.600 bardak buhar</h2><p>Su kaynayıp buhara dönünce yaklaşık <b>1.600 kat</b> fazla yer kaplar. Kapalı kazanda sıkışır ve önüne ne gelirse iter.</p><p>Çaydanlığın kapağını tıkırdatan güç, <b>treni yürüten</b> güçle aynı.</p>','a',''],
 ['heron','<h2>2.000 yıl önce oyuncaktı</h2><p>İskenderiyeli Heron’un anlattığı top, içine dolan buhar iki borudan fışkırınca <b>kendi kendine dönüyordu</b>.</p><p>Gören şaşırdı ama kimse onu bir işe koşmadı. Buharın çalışmaya başlaması için <b>1.600 yıldan fazla</b> geçti.</p>','a',''],
 ['newc','<h2>İlk işi maden kurutmaktı</h2><p>Kömür madenlerini su basıyordu. Thomas Newcomen 1712’de o suyu <b>dışarı çeken</b> bir makine kurdu.</p><p>Fakat her harekette aynı silindiri ısıtıp soğutuyordu. Yaktığı kömürün <b>çoğu boşa</b> gidiyordu.</p>','a',''],
@@ -20,7 +20,7 @@ const TAU=Math.PI*2,PH=74;
 const pis=(e,H)=>{const t=kos(0,1,e/.97),a=kad(0,.46,t)*.56-kad(.44,.58,t)*.05+kad(.55,1,t)*.49;return H+PH-a*(H+PH*2+10)};
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;if(e>=.985){s.clipPath='none';return}s.clipPath=`inset(${kos(0,H,pis(e,H)+PH*.5).toFixed(1)}px 0 0 0)`}
 const temiz=()=>{};
-const PF=new Image();PF.src='buhar/g_puf.webp';
+const PF=new Image();PF.src='buhar/g_puf.avif';
 function ust(c,e,n,W,H){if(e<=.004||e>=.985)return;const y=pis(e,H),m=(a,b,r)=>{const g=c.createLinearGradient(a,0,b,0);r.forEach((q,i)=>g.addColorStop(i/(r.length-1),q));return g};c.save();
  /* kol */const kw=W*.13,kx=W/2-kw/2;c.fillStyle='rgba(6,16,26,.35)';c.fillRect(kx+5,-10,kw+4,y+10);c.fillStyle=m(kx,kx+kw,['#3c4851','#cfd9df','#ffffff','#8c99a2','#2b353d']);c.fillRect(kx,-10,kw,y+12);
  c.fillStyle=m(kx-22,kx+kw+22,['#4d3312','#d9a24c','#ffe6a8','#b67a2c','#45290c']);c.fillRect(kx-22,y-22,kw+44,24);
@@ -37,7 +37,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -49,7 +49,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- ocak: kömür at, basıncı sarı bölgede tut, tekerlek dönsün ---- */
-const C=L[OY].m,c2=C.getContext('2d'),R_=ad=>{const i=new Image();i.src='buhar/'+ad+'.webp';return i},BG=R_('oyun'),TK=R_('g_tek');
+const C=L[OY].m,c2=C.getContext('2d'),R_=ad=>{const i=new Image();i.src='buhar/'+ad+'.avif';return i},BG=R_('oyun'),TK=R_('g_tek');
 const YN=$('#yn'),yaz=t=>{$('#ps').innerHTML=t},ILK=$('#ps').textContent,A0=.62,A1=.86,HEDEF=8000;
 let ts=0,P_=0,ib=0,aci=0,sure=0,bit=0,basl=0,alev=0,puf=[],kiv=[],pat=0,durum='',yol_=0;
 const soyle=(d,t)=>{if(durum!==d){durum=d;yaz(t)}};

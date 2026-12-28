@@ -90,7 +90,7 @@ void main(){vec2 P=vec2(v.x,v.y*en.y/en.x);vec2 p=(P-ts.xy)/ts.z;float px=1.5/en
  if(gom>0.){float m=length((P-ts.xy)*vec2(1.,.8))*.9+.22*bul(P*5.);float a=s(1.02,.80,(1.-gom)*1.9-m+.80+.0);a=1.-s(0.,.10,(1.-gom)*1.75-m);c=mix(c,toprak(P,-.385*en.y/en.x),a);}
  c+=(h1(v*en+t)-.5)*.004;o=vec4(ton(c*1.05),1.);}`);
  }
- async yukle(){const g=this.g,al=async f=>{const i=new Image;i.src='kehribar/'+f+'.webp';await i.decode();return i};const[b,k,a,o,z]=await Promise.all(['kabuk','kabart','tuy0','tuy1','toprak'].map(al));
+ async yukle(){const g=this.g,al=async f=>{const i=new Image;i.src='kehribar/'+f+'.avif';await i.decode();return i};const[b,k,a,o,z]=await Promise.all(['kabuk','kabart','tuy0','tuy1','toprak'].map(al));
   this.kb=GL.doku(g,b,{mip:1});this.t0=GL.doku(g,a,{mip:1});this.t1=GL.doku(g,o,{mip:1});this.kab=k;this.tp=GL.doku(g,z,{mip:1});for(const x of[g.TEXTURE_WRAP_S,g.TEXTURE_WRAP_T])g.texParameteri(g.TEXTURE_2D,x,g.MIRRORED_REPEAT);this.on=o;this.hd=g.createTexture();g.bindTexture(g.TEXTURE_2D,this.hd);for(const[x,y]of[[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR],[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE]])g.texParameteri(g.TEXTURE_2D,x,y)}
  /* kuyruğun ağaçtaki yeri: ekran eni = 1 */
  yer(W,H){const k=H/W,th=k*.90,tw=th*.516;return[(1-tw)/2+.015,-.02*k,tw,th]}

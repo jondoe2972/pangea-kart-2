@@ -34,7 +34,7 @@ const inis=(dt)=>{const e=S.m,surt=1.25;S.h*=Math.exp(-dt*surt);const su=sakin?0
 const uzak=dt=>{const s=S.s,K1=.115;if(s<13.2){S.q=s<2.6?0:s<4.4?K1*yum(2.6,4.4,s):s<7?K1:K1+(1-K1)*yum(7,13,s)}else{S.qh*=Math.exp(-dt*2.4);S.q=kis(S.q+S.qh*dt,0,1)}
   const q=S.q;Q.uzak(q,YT(),S.isk);q<.05?yaz('Kuyunun tamamı','Işıklı çizgi kuyunun tamamıdır. Uzunluğu 12.262 metredir.'):q<.86?yaz('Kabuğu delemedi','Dünya’nın kabuğu burada yaklaşık 35 kilometre kalındır. Kuyu kabuğun üçte birine indi.'):yaz('Yolun yüzde 0,2’si','Dünya’nın merkezi 6.371 kilometre derindedir. Kuyu bu yolun yalnız yüzde 0,2’sidir ve buradan görünmez.');
   const k=$('#ku'),m=$('#mk'),g=q>.8;k.hidden=m.hidden=!g;$('#bs').hidden=s<13.2;if(g){const a=Q.yer([0,1,0]),b=Q.yer([0,0,0]);k.style.transform=`translate(${a[0]}px,${a[1]}px)`;m.style.transform=`translate(${b[0]}px,${b[1]}px)`}};
-const giris=async()=>{Q.kur();if(Q.yok){Q.c.style.display='none';$('#in').classList.add('duz');yaz('12.262 metre derin','Kuyunun dibinde sıcaklık yaklaşık 180 derecedir. Kuyu, Dünya’nın merkezine giden yolun yalnız yüzde 0,2’sidir.');return}Q.boyut(M);await Q.dunya('kola/yer.webp')};
+const giris=async()=>{Q.kur();if(Q.yok){Q.c.style.display='none';$('#in').classList.add('duz');yaz('12.262 metre derin','Kuyunun dibinde sıcaklık yaklaşık 180 derecedir. Kuyu, Dünya’nın merkezine giden yolun yalnız yüzde 0,2’sidir.');return}Q.boyut(M);await Q.dunya('kola/yer.avif')};
 M=new Motor({sn:{
 in:{oyun:1,async yukle(){await 0;while(!M)await bekle(5);await giris();if(!Q.yok){bastan();Q.ciz(0,0,0)}},boyut(){Q.boyut(M)},cik(){sus()},dur(){sus()},her(t,dt){if(Q.yok)return;const z=YT();S.s+=dt;ugul();
   if(S.mod==='in')inis(dt);

@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Yumurcak filmi, 1921 (kapak)", "First National, Wikimedia Commons, kamu malı"], ["Yumurcak filminden sarılma sahnesi", "Çeken bilinmiyor, Wikimedia Commons, kamu malı"], ["Şapka, baston ve ayakkabılar (kapaktaki şapka da)", "Waltramp, Wikimedia Commons, kamu malı"], ["Müzedeki baston (kapakta ve geçişte)", "TwoWings, Wikimedia Commons, CC BY-SA 4.0"], ["Chaplin, 1916 dolayları", "Unknown photographer, Wikimedia Commons, kamu malı"], ["Venice’te Çocuk Arabası Yarışı, 1914", "Keystone Studios, Wikimedia Commons, kamu malı"], ["Altına Hücum’un çekimi", "Charles Chaplin Productions, Wikimedia Commons, kamu malı"], ["Bot yeme sahnesi, 1925", "United Artists (work for hire), Wikimedia Commons, kamu malı"], ["Şehir Işıkları, 1931", "Still from City Lights , produced by the film studio United Artists ., Wikimedia Commons, kamu malı"], ["Modern Zamanlar, 1936", "Taste of Cinema, Wikimedia Commons, kamu malı"], ["Modern Zamanlar’dan makine sahnesi", "United Artists, Wikimedia Commons, kamu malı"], ["Büyük Diktatör, 1940", "United Artists, Wikimedia Commons, kamu malı"], ["İsviçre’deki evi", "Domaine du Manoir de Ban, Wikimedia Commons, CC BY-SA 4.0"], ["Oscar töreni, 1972", "Associated Press photographer, Wikimedia Commons, kamu malı"], ["Yumurcak filminden polis sahnesi", "Charlie Chaplin, Wikimedia Commons, kamu malı"], ["Çatal (oyunda)", "66doom66, Wikimedia Commons, CC BY-SA 4.0"], ["Ekmek (oyunda)", "Roy Zuo, Wikimedia Commons, CC BY-SA 4.0"]],OY=7,NOT='';
 const S=[
-['kapak','<h1 aria-label="Charlie Chaplin"><small>Charlie</small><span>Chap<i class="l"><img src="chaplin/g_harf.webp" alt=""></i><i class="i">ı<img src="chaplin/g_sapka.webp" alt=""></i>n</span></h1><div class="alt"><p>Sinemanın sesi yokken bütün dünyayı tek kelime etmeden güldürdü.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1 aria-label="Charlie Chaplin"><small>Charlie</small><span>Chap<i class="l"><img src="chaplin/g_harf.avif" alt=""></i><i class="i">ı<img src="chaplin/g_sapka.avif" alt=""></i>n</span></h1><div class="alt"><p>Sinemanın sesi yokken bütün dünyayı tek kelime etmeden güldürdü.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['cocuk','<h2>Çocukluğu hiç komik değildi</h2><p>Londra’da doğdu. Babası evi terk etmişti. Annesi geçinemeyince Charlie <b>yedi yaşında yoksullar evine</b> gönderildi.</p><p>Bu sahne, yoksul bir çocuğu anlattığı Yumurcak filminden.</p>','a',''],
 ['kilik','<h2>Her şeyi ters olsun istedi</h2><p><b>Pantolon bol, ceket dar, şapka küçük, ayakkabı kocaman.</b> 1914’te bu kılığı kendisi buldu.</p><p>Giyindiği anda o adamın kim olduğunu bildiğini anlatır.</p>','a',''],
 ['yuz','<h2>Bıyığı takmaydı</h2><p>Yirmili yaşlarında, bıyıksız hâli böyleydi. Bıyığı <b>yaşlı görünmek</b> için takıyordu.</p><p>Yüzünün ifadesi kapanmasın diye özellikle küçüğünü seçti.</p>','a',''],
@@ -18,7 +18,7 @@ const S=[
 ['son','<h2>Hangisiyle başlamalı?</h2><p>İlk kez izleyeceksen <b>Yumurcak</b> filmini seç. Bir saat kadar sürer, hem güldürür hem ağlatır.</p><div class="ikili"><button data-git="7">Ekmekleri oynat</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: ters inen baston yeni sayfayı kancasıyla takıp yukarı çeker */
-const TAU=Math.PI*2,GB=new Image();GB.src='chaplin/g_baston.webp';
+const TAU=Math.PI*2,GB=new Image();GB.src='chaplin/g_baston.avif';
 const KX=.46,tut=(e,H)=>{const a=kad(0,.24,e),q=kos(0,1,(e-.24)/.74);let t=1-Math.pow(1-q,2.3);return{y:e<.24?-H*.1+a*H*1.09:H*(.99-1.12*t),q,t}};
 const kenar=(x,e,W,H)=>{const o=tut(e,H),gec=kos(0,1,(e-.3)/.68),ta=H*(1-Math.pow(gec,1.55)*1.18),d=(x/W-KX)/.17;return Math.max(-2,e<.24?H+2:Math.min(H,Math.max(o.y,ta-(ta-o.y)*Math.exp(-Math.abs(d)*.95-(d*d)*.06))))};
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;if(e>=.985){s.clipPath='none';return}if(e<=.24){s.clipPath='inset(0 0 100% 0)';return}
@@ -36,7 +36,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -48,7 +48,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- ekmek dansı: çatallar bacak, ekmekler ayakkabı ---- */
-const C=L[OY].m,c2=C.getContext('2d'),CT=new Image(),EK=new Image(),SP=new Image();CT.src='chaplin/g_catal.webp';EK.src='chaplin/g_ekmek.webp';SP.src='chaplin/g_sapka.webp';
+const C=L[OY].m,c2=C.getContext('2d'),CT=new Image(),EK=new Image(),SP=new Image();CT.src='chaplin/g_catal.avif';EK.src='chaplin/g_ekmek.avif';SP.src='chaplin/g_sapka.avif';
 const YN=$('#yn'),yaz=t=>{$('#ps').textContent=t},ILK=$('#ps').textContent;
 /* Offenbach'ın kankanı, 1858 */
 const N={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99,A:880,B:987.77,c:1046.5},EZ='CDFEDGGGAEFDDDFEDCcBAGFEDCDFEDGGGAEFDDDFEDCGDEC';

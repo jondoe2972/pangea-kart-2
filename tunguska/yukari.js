@@ -34,7 +34,7 @@ return class{
     this.A=Orman.yerler(300,.052);const n=this.A.length;this.t=Float32Array.from(this.A,a=>a[3]);this.D=new Float32Array(n*8);this.say=0;g.clearColor(.8,.82,.9,1)}
   vao(O){const g=this.g,v=g.createVertexArray(),n=O.p.length/3,d=new Float32Array(n*9);for(let i=0;i<n;i++)d.set([O.p[i*3],O.p[i*3+1],O.p[i*3+2],O.n[i*3],O.n[i*3+1],O.n[i*3+2],O.u[i*3],O.u[i*3+1],O.u[i*3+2]],i*9);g.bindVertexArray(v);const b=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,d,g.STATIC_DRAW);for(let k=0;k<3;k++){g.enableVertexAttribArray(k);g.vertexAttribPointer(k,3,g.FLOAT,false,36,k*12)}
     const e=g.createBuffer();g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,e);g.bufferData(g.ELEMENT_ARRAY_BUFFER,new Uint16Array(O.i),g.STATIC_DRAW);g.enableVertexAttribArray(3);g.enableVertexAttribArray(4);g.vertexAttribDivisor(3,1);g.vertexAttribDivisor(4,1);g.bindVertexArray(null);return{v,n:O.i.length}}
-  async yukle(){const g=this.g,[a,b,c]=await Promise.all(['zemin','kabuk','dal'].map(k=>GL.yuk(`tunguska/${k}.webp`)));this.zt=GL.doku(g,a,{tekrar:1,mip:1});this.kt=GL.doku(g,b,{tekrar:1,mip:1});this.dt=GL.doku(g,c,{mip:1});this.hazir=1}
+  async yukle(){const g=this.g,[a,b,c]=await Promise.all(['zemin','kabuk','dal'].map(k=>GL.yuk(`tunguska/${k}.avif`)));this.zt=GL.doku(g,a,{tekrar:1,mip:1});this.kt=GL.doku(g,b,{tekrar:1,mip:1});this.dt=GL.doku(g,c,{mip:1});this.hazir=1}
   /* bakış: x,y yerdeki nokta; h yükseklik; e eğim (rad); d dönüş */
   kamera(o,en,boy){const{x,y,h,e,d=0}=o,f=1/Math.tan(20*Math.PI/180),n=3,z=1400,s=Math.sin(e),k=Math.cos(e),cd=Math.cos(d),sd=Math.sin(d),R=h/Math.max(k,.2),G=[x+sd*s*R,y-cd*s*R,k*R];this.goz=G;
     const sa=[cd,sd,0],il=[-sd*s,cd*s,-k],yu=[-sd*k,cd*k,s],nk=a=>-(a[0]*G[0]+a[1]*G[1]+a[2]*G[2]);

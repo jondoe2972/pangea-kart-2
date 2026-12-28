@@ -12,7 +12,7 @@ const S=[
 ['kacak','<h2>Top olmak insandan korumuyor</h2><p>Kaçakçı, kapanmış pangolini yerden eliyle alıyor. Eti ve pulları için dünyada en çok kaçırılan yabani memelilerden biri.</p><p>2016 ile 2024 arasında yakalanan mallar en az yarım milyon pangolin ediyor. Pulları ilaç diye satılıyor ama iyileştirdiğine dair kanıt yok.</p>','a','linear-gradient(#1d1016c0,#1d101600 17%,#1d101600 38%,#1d1016f2 66%)'],
 ['son','<h2>Onu hâlâ az tanıyoruz</h2><p>Gece gezdiği ve saklandığı için doğada kaç yıl yaşadığı bile bilinmiyor. Bakım altında 20 yaşına varan oldu.</p><p>2020’de adı salgınla anıldı. Pangolinlerde benzer virüsler bulundu ama hastalığın onlardan bulaştığı gösterilemedi.</p><div class="ikili"><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','none']];
 /* geçiş: gerçek pullar alttan üste kiremit gibi dizilir, ekranı zırhla kapatır; sonra dipten başlayıp tek tek yatar */
-const PUL=new Image;PUL.src='pangolin/p.webp';
+const PUL=new Image;PUL.src='pangolin/p.avif';
 function kes(z,yeni,e){if(yeni)z.style.clipPath=e<.5?'inset(100% 0 0 0)':'none';else z.style.setProperty('--k',.25*Math.min(1,e*2.4))}
 function ust(c,e,n,W,H){if(!PUL.width)return;const w=W/2.05,h=w*PUL.height/PUL.width*1.12,sx=w*.62,sy=h*.46,R=Math.ceil(H/sy)+3,Q=Math.ceil(W/sx)+2;
  for(let r=R;r>=0;r--)for(let q=-1;q<Q;q++){const x=(q+(r%2)/2)*sx,y=H+h*.35-r*sy,g=r/R,u=rast(r*31+q*7+n)*.05,a=yum(sin(0,1,(e-g*.30-u)/.15)),b=yum(sin(0,1,(e-.5-g*.30-u)/.15)),s=a*(1-b);if(s<=.01)continue;
@@ -26,7 +26,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }

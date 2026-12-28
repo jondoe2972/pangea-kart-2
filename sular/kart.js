@@ -1,10 +1,10 @@
 'use strict';
 /* Suların Buluşması */
-const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="sular/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="sular/${f}.avif" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 const B=t=>`<b class="by">${t}</b>`;
 Kur('sular','M7 3c4 3-3 6 1 9s-3 6 1 9M15 3c4 3-3 6 1 9s-3 6 1 9',[
-['kapak','Suların Buluşması',{ek:'bel',html:`<img class="f" src="sular/kapak.webp" alt="Siyah suyla kahverengi suyun yan yana aktığı geniş nehir, arkada bir yük gemisi ve orman"><div class="yz"><div class="u"></div><div class="a"><h1><span>Suların</span><span>Buluşması</span></h1><p>Brezilya’nın Manaus kentinde siyah bir nehirle kahverengi bir nehir birleşir. Kilometrelerce karışmadan yan yana akarlar.</p></div></div><small class="et">Manaus yakını, 2019</small>`}],
-['karistir','Onları karıştır',{ek:'bel',html:`<img id="yedek" class="f" data-src="sular/yedek.webp" alt="Yukarıdan bakış: kahverengi suyla siyah su yan yana akıyor, sınırda girdaplar dönüyor" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Parmağını iki suyun sınırından geçirince girdaplar oluşur. Akıntı bir süre sonra suları yeniden ayırır."></canvas>
+['kapak','Suların Buluşması',{ek:'bel',html:`<img class="f" src="sular/kapak.avif" alt="Siyah suyla kahverengi suyun yan yana aktığı geniş nehir, arkada bir yük gemisi ve orman"><div class="yz"><div class="u"></div><div class="a"><h1><span>Suların</span><span>Buluşması</span></h1><p>Brezilya’nın Manaus kentinde siyah bir nehirle kahverengi bir nehir birleşir. Kilometrelerce karışmadan yan yana akarlar.</p></div></div><small class="et">Manaus yakını, 2019</small>`}],
+['karistir','Onları karıştır',{ek:'bel',html:`<img id="yedek" class="f" data-src="sular/yedek.avif" alt="Yukarıdan bakış: kahverengi suyla siyah su yan yana akıyor, sınırda girdaplar dönüyor" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Parmağını iki suyun sınırından geçirince girdaplar oluşur. Akıntı bir süre sonra suları yeniden ayırır."></canvas>
 <div id="ilk"><h2>Onları karıştırabilir misin?</h2><p>Bu iki nehir gerçekte de böyle yan yana akar. Parmağını sınırdan geçir ve suları karıştır.</p></div>
 <div id="adlar" aria-hidden="true"><b>Solimões</b><b>Rio Negro</b></div><i id="iz" class="resimsiz" aria-hidden="true"></i>
 <p id="ara" class="ms">Girdaplar oluştu. Şimdi parmağını kaldır ve bekle.</p>
@@ -64,7 +64,7 @@ const klavye=()=>{if(sakin)return Oy.sade();let i=0;const f=t=>{const a=t*12.5;r
 const adKoy=()=>{const i=$('#sonra .f');if(!i.naturalWidth)return;const k=M.K.getBoundingClientRect(),r=i.getBoundingClientRect(),op=getComputedStyle(i).objectPosition.split(' ').map(v=>parseFloat(v)/100),w0=i.naturalWidth,h0=i.naturalHeight,o=Math.max(r.width/w0,r.height/h0),X=r.left-k.left+(r.width-w0*o)*op[0],Yy=r.top-k.top+(r.height-h0*o)*op[1];
   $$('#yer b').forEach(b=>b.style.transform=`translate(${(X+w0*o*b.dataset.x).toFixed(1)}px,${(Yy+h0*o*b.dataset.y).toFixed(1)}px)`)};
 /* ---- geçiş: iki yandan iki ayrı su gelir, ortada girdap olur, karışmadan geri çekilir ve yeni sayfayı bırakır */
-let dal2=null;GL.yuk('sular/dalga.webp').then(i=>dal2=i,()=>{});
+let dal2=null;GL.yuk('sular/dalga.avif').then(i=>dal2=i,()=>{});
 const gecis=(()=>{let g,P,va,D=[],F=null,F0;return async function(e,n,yon,degis){const c=$('#gecis'),o=Math.min(devicePixelRatio||1,1.5),W=Math.round(this.W*o),H=Math.round(this.H*o);
   if(!g||g.isContextLost()){g=GL.ac(c,{preserveDrawingBuffer:false});if(!g){degis();return}D=[];F=F0=null;va=g.createVertexArray();P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',`in vec2 v;out vec4 o;uniform sampler2D a,b,F;uniform float p,y;uniform vec2 en;
   float h1(vec2 q){return fract(sin(dot(q,vec2(41.3,289.1)))*43758.5453);}float gur(vec2 q){vec2 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+1.),f.x),f.y);}

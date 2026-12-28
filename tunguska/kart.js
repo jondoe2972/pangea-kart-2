@@ -1,12 +1,12 @@
 'use strict';
 /* Tunguska Patlaması */
-const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="tunguska/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="tunguska/${f}.avif" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 const B=t=>`<b class="by">${t}</b>`;
 /* kapaktaki ad: ortadaki harfler ayakta, kenardakiler dışa yatık. Ağaçlar da böyle devrildi */
 const EG=[-31,-19,-9,-2,2,9,19,31],AD=[...'TUNGUSKA'].map((h,i)=>`<i style="--e:${EG[i]}deg;--s:${Math.abs(i-3.5)-.5}">${h}</i>`).join('');
 Kur('tunguska','M12 21V4M12 21L4 10M12 21l8-11M12 21L2.500 17M12 21l9.500-4',[
-['kapak','Tunguska Patlaması',{ek:'bel',html:`<img class="f" src="tunguska/kapak.webp" alt="Yukarıdan devrik bir orman: binlerce gri gövde ortadan dışa doğru yatmış, ortadaki ağaçlar dalsız ama ayakta"><div class="yz"><div class="u"><h1 aria-label="Tunguska Patlaması"><span id="ad" class="resimsiz" aria-hidden="true">${AD}</span><span id="ad2" aria-hidden="true">Patlaması</span></h1></div><div class="a"><p>1908’de Sibirya’da gökte bir şey patladı. Yaklaşık 2.150 kilometrekare ormanı devirdi ama yerde krater bırakmadı.</p></div></div><small class="et">Canlandırma</small>`}],
-['bul','Merkezi bul',{ek:'bel',html:`<img id="yedek" class="f" data-src="tunguska/yedek.webp" alt="Yukarıdan devrik ağaçlar: kökleri ortaya, tepeleri dışa bakıyor, ortadakiler ayakta" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Ormanın üstünde sürükleyerek gez. Ok tuşları da gezdirir."></canvas>
+['kapak','Tunguska Patlaması',{ek:'bel',html:`<img class="f" src="tunguska/kapak.avif" alt="Yukarıdan devrik bir orman: binlerce gri gövde ortadan dışa doğru yatmış, ortadaki ağaçlar dalsız ama ayakta"><div class="yz"><div class="u"><h1 aria-label="Tunguska Patlaması"><span id="ad" class="resimsiz" aria-hidden="true">${AD}</span><span id="ad2" aria-hidden="true">Patlaması</span></h1></div><div class="a"><p>1908’de Sibirya’da gökte bir şey patladı. Yaklaşık 2.150 kilometrekare ormanı devirdi ama yerde krater bırakmadı.</p></div></div><small class="et">Canlandırma</small>`}],
+['bul','Merkezi bul',{ek:'bel',html:`<img id="yedek" class="f" data-src="tunguska/yedek.avif" alt="Yukarıdan devrik ağaçlar: kökleri ortaya, tepeleri dışa bakıyor, ortadakiler ayakta" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Ormanın üstünde sürükleyerek gez. Ok tuşları da gezdirir."></canvas>
 <canvas id="gol" class="zm" width="2" height="256" aria-hidden="true"></canvas><div id="ilk"><h2 id="b1">Merkezi bul</h2><p id="b2">Patlamanın yeri kayıptı. Onu ağaçlar gösterdi. Kalın kökler patlamaya bakar. Köklerin yönüne git.</p></div>
 <div id="iz" aria-hidden="true"><i></i></div>
 <div id="uz" aria-live="polite"><b></b><span></span></div>

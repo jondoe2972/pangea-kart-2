@@ -62,7 +62,7 @@ const Kapi=(()=>{
     for(let i=0;i<(sakin?14:70);i++){const[x,y]=ekr(-.7+R()*1.4,-.42,1.62+R()*.1);toz(0,x,y,(R()-.5)*20,R()*40,.9+R()*1.7,.55+R()*.4,1.2)}};
   const cek=m=>{ipucu=0;$('#ok').classList.add('yok');if(evre===0)E=Math.min(E+m*(.23+kis((zm-9)/9)*.30),.34);else if(evre===2||evre===3)dene+=m};
   const S={oyun:1,
-    async yukle(){if(hazir)return;hazir=1;await 0;while(!window.M)await bekle(5);M=window.M;c=$('#kc');const Y=await Promise.all(['ic0','ic1','ic2','tas','dis'].map(n=>GL.yuk('derinkuyu/'+n+'.webp')));
+    async yukle(){if(hazir)return;hazir=1;await 0;while(!window.M)await bekle(5);M=window.M;c=$('#kc');const Y=await Promise.all(['ic0','ic1','ic2','tas','dis'].map(n=>GL.yuk('derinkuyu/'+n+'.avif')));
       g=/WEBGLSIZ/.test(location.search)?null:GL.ac(c,{alpha:false});if(!g){$('#kapi').classList.add('glsiz');return}
       const kur=()=>{P=GL.prog(g,GL.tam,KAPI_FS.replace(/\bS(\d)\b/g,(m,n)=>{const v=ISIK['S'+n];return v%1?String(v):v+'.'}));Q=GL.prog(g,TOZ_VS,TOZ_FS);D=Y.map(i=>GL.doku(g,i));va=g.createVertexArray();vb=g.createVertexArray();g.bindVertexArray(vb);const b=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,tz.byteLength,g.DYNAMIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,4,g.FLOAT,false,24,0);g.enableVertexAttribArray(1);g.vertexAttribPointer(1,2,g.FLOAT,false,24,16);vb.b=b;g.bindVertexArray(null)};
       kur();c.addEventListener('webglcontextlost',e=>e.preventDefault());c.addEventListener('webglcontextrestored',kur);S.boyut()},
@@ -104,7 +104,7 @@ const Kapi=(()=>{
         g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);g.useProgram(Q.p);g.bindVertexArray(vb);g.bindBuffer(g.ARRAY_BUFFER,vb.b);g.bufferSubData(g.ARRAY_BUFFER,0,tz.subarray(0,i*6));g.uniform3f(Q.u.e,M.W,M.H,W/M.W);const l=1-kp*.35;g.uniform3f(Q.u.r,.80*l,.62*l,.50*l);g.drawArrays(g.POINTS,0,i);g.disable(g.BLEND)}
       g.bindVertexArray(null)},
     /* WebGL yoksa: aynı oda resmi, üstünde dönen taş */
-    duz(){const e=$('#kt'),z=$('#kz');if(!e)return;const d=evre>1?'dis':'ic0';if(z.dataset.r!==d&&!z.dataset.src){z.dataset.r=d;z.src='derinkuyu/'+d+'.webp'}e.hidden=evre>1;const[x,y]=ekr(X,-.385,.775),[x2]=ekr(X+R0*1.02,-.385,.775),r=x2-x;e.style.cssText=`width:${2*r}px;height:${2*r}px;transform:translate(${x-r}px,${y-r}px) rotate(${(X-X0)/R0}rad)`},
+    duz(){const e=$('#kt'),z=$('#kz');if(!e)return;const d=evre>1?'dis':'ic0';if(z.dataset.r!==d&&!z.dataset.src){z.dataset.r=d;z.src='derinkuyu/'+d+'.avif'}e.hidden=evre>1;const[x,y]=ekr(X,-.385,.775),[x2]=ekr(X+R0*1.02,-.385,.775),r=x2-x;e.style.cssText=`width:${2*r}px;height:${2*r}px;transform:translate(${x-r}px,${y-r}px) rotate(${(X-X0)/R0}rad)`},
     bagla(){const a=$('#oy');let p=null;a.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;p={x:e.clientX,id:e.pointerId};try{a.setPointerCapture(e.pointerId)}catch(h){}});
       a.addEventListener('pointermove',e=>{if(!p||e.pointerId!==p.id||!M)return;const d=(e.clientX-p.x)/M.W*2.4;p.x=e.clientX;if(evre===0?d>0:d)cek(evre===0?d:Math.abs(d))});
       for(const n of['pointerup','pointercancel','lostpointercapture'])a.addEventListener(n,()=>p=null);

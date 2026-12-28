@@ -35,7 +35,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -47,7 +47,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- yumurtanın boyunu tahmin et: basılı tutunca büyür ---- */
-const C=L[OY].m,c2=C.getContext('2d'),GO=new Image();GO.src='kivi/govde.webp';
+const C=L[OY].m,c2=C.getContext('2d'),GO=new Image();GO.src='kivi/govde.avif';
 const YU=$('#yu'),yaz=t=>{$('#ps').textContent=t},ILK=$('#ps').textContent,GER=.235;/* gerçek boy, ekran enine göre */
 let on='',boy=.05,bas_=0,bit=0,tah=0,sonz=0;
 const YUM=document.createElement('canvas');YUM.width=420;YUM.height=280;{const c=YUM.getContext('2d');c.beginPath();for(let i=0;i<=90;i++){const a=i/90*TAU,x=Math.cos(a),y=Math.sin(a);c.lineTo(210+x*200,140+y*130*(1-.13*x))}c.closePath();c.clip();let g=c.createRadialGradient(165,80,10,205,140,215);g.addColorStop(0,'#fffef8');g.addColorStop(.45,'#f2efdf');g.addColorStop(.8,'#b9b69c');g.addColorStop(1,'#6f7257');c.fillStyle=g;c.fillRect(0,0,420,280);let r=5;const rs=()=>(r=(r*16807)%2147483647)/2147483647;for(let i=0;i<900;i++){c.fillStyle=rs()>.5?'#7d785a26':'#ffffff30';c.beginPath();c.arc(rs()*420,rs()*280,rs()*1.7,0,TAU);c.fill()}g=c.createRadialGradient(150,70,0,150,70,70);g.addColorStop(0,'#ffffffcc');g.addColorStop(1,'#fff0');c.fillStyle=g;c.fillRect(0,0,420,280)}

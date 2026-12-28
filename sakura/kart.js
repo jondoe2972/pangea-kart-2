@@ -11,7 +11,7 @@ const S=[
 ['soru','<h2>Merak edilenler</h2><dl><div><dt>Kirazı yenir mi?</dt><dd>Süs için yetiştirilir, meyvesi için değil. Sofradaki kiraz başka türlerden gelir.</dd></div><div><dt>Çiçeği yenir mi?</dt><dd>Evet. Tuzlanmış yaprağına pirinç tatlısı sarılır, adı sakuramochi. Tuzlu çiçeğinden de çay yapılır.</dd></div><div><dt>Hep pembe mi?</dt><dd>Hayır. Beyazdan koyu pembeye, tek kattan pofuduk çok katlıya kadar yüzlerce çeşidi var.</dd></div><div><dt>Amerika’da neden var?</dt><dd>Japonya 1912’de dostluk için 3.000 ağaç gönderdi. Washington’da her bahar hâlâ onların şenliği yapılıyor.</dd></div></dl>','u','linear-gradient(#26121fde,#26121fbd 66%,#26121f50)'],
 ['son','<h2>Seneye yine açacak</h2><p>Bir Japon atasözü “çiçekten önce köfte” der. Yani manzara güzel ama karnın tok olsun.</p><div class="ikili"><button data-git="2">Rüzgâr ol</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','linear-gradient(#0000 42%,#26121ff7 66%)']];
 /* geçiş: yaprak fırtınası soldan sağa eser, arkasında yeni sayfa kalır */
-const yp=[0,1,2].map(i=>{const r=new Image;r.src=document.currentScript.src.replace(/kart\.js.*/,`y${i}.webp`);return r});
+const yp=[0,1,2].map(i=>{const r=new Image;r.src=document.currentScript.src.replace(/kart\.js.*/,`y${i}.avif`);return r});
 const hr=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},kx_=(y,e,W,H)=>-.30*W+e*1.62*W+Math.sin(y/H*5+e*4)*W*.10+Math.sin(y/H*13-e*7)*W*.035,YF=Array.from({length:150},(_,i)=>[hr(i),(hr(i+200)-.5)+(hr(i+400)-.5),hr(i+600),hr(i+800)]);
 function kes(z,yeni,e,n,W,H){if(!yeni){z.style.setProperty('--k',e*.2);return}z.style.zIndex=40;if(e>.99){z.style.clipPath='none';return}let s=`M${-W} 0`;for(let i=0;i<=26;i++){const y=H*i/26;s+=`L${kx_(y,e,W,H).toFixed(1)} ${y.toFixed(1)}`}z.style.clipPath=`path("${s}L${-W} ${H}Z")`;z.style.setProperty('--k',0)}
 function ust(c,e,n,W,H){if(!yp[2].naturalWidth)return;for(const[a,b,k,d]of YF){const y=((a+e*(.25+k*.4))%1.1-.05)*H,x=kx_(y,e,W,H)+b*W*.40,s=W*(.07+k*k*.13)*(1.05-Math.abs(b)*.4);if(x<-s||x>W+s)continue;c.save();c.translate(x,y);c.rotate(d*6+e*(6+k*8));c.scale(1,.45+.55*Math.abs(Math.sin(d*9+e*9)));c.globalAlpha=.96;c.drawImage(yp[k*3|0],-s/2,-s/2,s,s);c.restore()}}
@@ -24,7 +24,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -34,7 +34,7 @@ $('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Foto�
 $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- rüzgâr: parmağın hızı yaprakları sürükler ---- */
-const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={t:0,r:0,ry:0};K.dataset.mod='bekle';let W=0,H=0,gd=1,Y=[];const gk=new Image;gk.src=KLS+'/gok.webp';
+const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={t:0,r:0,ry:0};K.dataset.mod='bekle';let W=0,H=0,gd=1,Y=[];const gk=new Image;gk.src=KLS+'/gok.avif';
 function olc(){gd=Math.min(2,devicePixelRatio||1);W=yol.clientWidth;H=yol.clientHeight;O.width=W*gd;O.height=H*gd}
 const yeni=(x,y)=>({x,y,h:.35+Math.random()*.9,vx:0,vy:0,a:Math.random()*7,d:(Math.random()-.5)*3,f:Math.random()*7,k:Math.random()*3|0});
 function kur(){olc();Y=Array.from({length:110},()=>yeni(Math.random()*W,Math.random()*H))}

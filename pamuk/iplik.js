@@ -43,7 +43,7 @@ class Iplik{
     vec2 e=min(f,1.-f);float di=smoothstep(.0,.035,min(e.x,e.y));vec3 c=t.rgb/max(t.a,.004);c=mix(c*.80,c,mix(di,1.,dk));c+=.35*(1.-smoothstep(0.,.16,do_*1.02-r))*g*(1.-dk);
     float ha=hy*(1.-g);c*=1.+.10*exp(-pow((v.x+v.y*.35-ce.x)/.13,2.));float a=t.a*max(g,ha*.30);vec3 hc=mix(vec3(1.),c,g);o=vec4(min(hc,1.05)*a,a)*al;}`)};
   this.va=g.createVertexArray();this.D={}}
- async yukle(kapak){const g=this.g,[z,s,t,go]=await Promise.all(['ipzemin','kapmalar','ilmek','gomlek'].map(n=>GL.yuk('pamuk/'+n+'.webp')));this.D={A:GL.doku(g,z,{}),S:GL.doku(g,s,{alfa:true,mip:true}),T:GL.doku(g,t,{mip:true,tekrar:true}),K:GL.doku(g,go,{alfa:true,mip:true})};
+ async yukle(kapak){const g=this.g,[z,s,t,go]=await Promise.all(['ipzemin','kapmalar','ilmek','gomlek'].map(n=>GL.yuk('pamuk/'+n+'.avif')));this.D={A:GL.doku(g,z,{}),S:GL.doku(g,s,{alfa:true,mip:true}),T:GL.doku(g,t,{mip:true,tekrar:true}),K:GL.doku(g,go,{alfa:true,mip:true})};
   /* kapaktaki gerçek tarla ve gök, bulanık zemin olur */const c=document.createElement('canvas');c.width=48;c.height=90;const x=c.getContext('2d');x.drawImage(kapak,0,kapak.naturalHeight*.0,kapak.naturalWidth,kapak.naturalHeight*.66,0,0,48,90);const y=document.createElement('canvas');y.width=10;y.height=18;const w=y.getContext('2d');w.imageSmoothingQuality='high';w.drawImage(c,0,0,10,18);this.D.G=GL.doku(g,y,{});this.hazir=1}
  boy(W,H,o){this.W=W;this.H=H;const c=this.c,w=Math.round(W*o),h=Math.round(H*o);if(c.width!==w||c.height!==h){c.width=w;c.height=h}const k=Math.max(W/1100,H/2200),a=1100*k,b=2200*k;this.yr=[(W-a)/2,(H-b)*.55,a,b];this.o=o}
  im(x,y){const r=this.yr;return[r[0]+r[2]*x,r[1]+r[3]*y]}

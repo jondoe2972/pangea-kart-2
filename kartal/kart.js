@@ -2,11 +2,11 @@
 /* Altın Kartal */
 const DYER=3445.7;
 const B=(r,m,c='')=>`<div class="b ${c}"><b>${r}</b><p>${m}</p></div>`;
-const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`${f?`<img class="f" ${id==='kapak'?'src':'data-src'}="kartal/${f}.webp" alt="${alt}">`:''}${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`${f?`<img class="f" ${id==='kapak'?'src':'data-src'}="kartal/${f}${UZANTI_(f)}" alt="${alt}">`:''}${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 const S0='Kartal, tavşanı bir buçuk kilometreden fark eder. Sen fark edebilecek misin?';
 Kur('kartal','M2 8q5-1 8 3l2 2 2-2q3-4 8-3M12 13l-3 7h6zM10.5 7.5L12 5l1.500 2.500',[
 Y('kapak','Altın Kartal','kapak','Altın kartalın başı yandan görünüyor, ensesindeki tüyler altın sarısı','','<h1><span>Altın</span><span>Kartal</span></h1><p>İnsandan yaklaşık iki kat keskin gören bu kartal, avına saatte 240 kilometreyi bulan bir hızla dalar.</p>'),
-['dal','Kartal gibi dal',{ek:'bel',html:`<img id="yedek" alt="" data-src="kartal/son.webp" hidden><canvas id="sahne" role="img" aria-label="Bir buçuk kilometre yukarıdan gerçek bir dağ vadisi: göller, kar ve kayalar"></canvas><img id="son" alt="Altın kartal kanatlarını açmış, pençeleri önde, tam karşıdan geliyor" data-src="kartal/son.webp"><canvas class="zm" id="kar" width="2" height="200" aria-hidden="true"></canvas><svg id="isr" class="resimsiz" viewBox="-30 -30 60 60" aria-hidden="true"><circle r="21"/><path d="M0-29v13M0 29V16M-29 0h13M29 0H16"/></svg>
+['dal','Kartal gibi dal',{ek:'bel',html:`<img id="yedek" alt="" data-src="kartal/son.avif" hidden><canvas id="sahne" role="img" aria-label="Bir buçuk kilometre yukarıdan gerçek bir dağ vadisi: göller, kar ve kayalar"></canvas><img id="son" alt="Altın kartal kanatlarını açmış, pençeleri önde, tam karşıdan geliyor" data-src="kartal/son.avif"><canvas class="zm" id="kar" width="2" height="200" aria-hidden="true"></canvas><svg id="isr" class="resimsiz" viewBox="-30 -30 60 60" aria-hidden="true"><circle r="21"/><path d="M0-29v13M0 29V16M-29 0h13M29 0H16"/></svg>
 <div class="yz"><div class="u"><div id="hz" aria-hidden="true"><b>0</b><span>kilometre<br>saatte</span></div></div><div class="a"><b id="sure" aria-hidden="true">10</b><p id="soz" role="status">${S0}</p><button id="dalb" data-ses hidden>Dal</button></div></div><small class="et">Gerçek yükselti verisiyle canlandırma</small>`}],
 Y('goz','Neden bu kadar iyi görür?','goz','Altın kartal başını çevirmiş, bal rengi gözüyle bakıyor','<h2>Neden bu kadar iyi görür?</h2><p>Keskin görmeyi sağlayan hücreler, gözün dibindeki küçük bir çukurda toplanır. Bizim gözümüzde bir çukur var, kartalın gözünde iki.</p>','<div class="ik">'+B('2 çukur','Biri öne, biri daha yana bakar. Kartal uzağı yandakiyle inceler.')+B('1 milyon','En keskin noktada yaklaşık bu kadar hücre var. İnsanda 200 bin.')+'</div>'),
 Y('boy','Ne kadar büyük?','boy','Kanatlarını iki yana açmış altın kartal mavi gökyüzünde','<h2>Ne kadar büyük?</h2><p>Kanatlarını açınca bir kapının boyundan daha geniş olur. Adını ensesindeki altın sarısı tüylerden alır.</p>','<div class="ik">'+B('3-6 kilo','Boyu 70-84 santimetredir. Dişi erkekten daha iridir.')+B('1 saniye','En hızlı dalışta Galata Kulesi boyunu bu sürede geçer.')+'</div>','','<div id="olc" aria-hidden="true"><i></i><i></i><i></i><i></i><b>185-220 cm</b></div>'),
@@ -92,7 +92,7 @@ const Dunya={r:0,coz(s,c){return s.split('|').map(r=>{const v=r.split(',').map(N
   yer(){const c=$('#dunya');tuvalO=tuval(c,M,2);const k=M.K.getBoundingClientRect(),a=$('#nerede .u').getBoundingClientRect().bottom-k.top,b=$('#nerede .a').getBoundingClientRect().top-k.top;this.R=Math.min((b-a-20)/2,M.W/2-14);this.X=M.W/2;this.Y=(a+b)/2},
   kare(z){const k=sakin?1:yumus(.4,5.2,z);this.ciz(lerp(-118,35.5,k)*Math.PI/180,lerp(48,40,k)*Math.PI/180,1)}};let tuvalO=1;
 /* ---- geçiş: iki pençe sayfanın üstünü kavrar, sayfa kumaş gibi buruşup yukarı taşınır */
-const pr=new Image;pr.src='kartal/kes.webp';let prG,prT;
+const pr=new Image;pr.src='kartal/kes.avif';let prG,prT;
 const gecis=GecGL(`uniform sampler2D ks;uniform float kv;uniform vec4 kk;
 float yu(float a,float b,float x){return smoothstep(a,b,x);}
 void main(){float E=en.x/en.y;vec2 q=vec2(v.x*E,v.y);float in1=1.-pow(1.-min(p/.26,1.),3.),tut=yu(.20,.36,p),k=max(0.,p-.30)/.70,L=1.55*k*k*(1.6-.6*k)-.022*sin(min(p/.34,1.)*3.1416)*step(p,.34);

@@ -43,7 +43,7 @@ const YF=`in float vQ,vY,vM;uniform float T,dal,tur;out vec4 o;void main(){if(vQ
  else{float k=smoothstep(1.,.72,y);float yz=sqrt(max(0.,1.-y*y));vec3 c=mix(vec3(.62,.30,.05),vec3(1.,.80,.34),yz);c=mix(c,vec3(1.,.97,.80),smoothstep(.55,1.,yz*.75+.25*(vY*.5+.5))*(.55+.25*ak));c+=vec3(.5,.42,.26)*(ak2*.8+ucu);o=vec4(c*k,k);}}`;
 class Sefer{
   constructor(cv){this.cv=cv;this.g=GL.ac(cv,{alpha:false,antialias:true,preserveDrawingBuffer:true});cv.addEventListener('webglcontextlost',e=>{e.preventDefault();this.hazir=false})}
-  async yukle(){if(!this.g||this.hazir)return;const g=this.g,I=await Promise.all(['harita1','harita2','yuk','zaman'].map(a=>GL.yuk('iskender/'+a+'.webp')));if(this.hazir)return;
+  async yukle(){if(!this.g||this.hazir)return;const g=this.g,I=await Promise.all(['harita1','harita2','yuk','zaman'].map(a=>GL.yuk('iskender/'+a+UZANTI_(a))));if(this.hazir)return;
     g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);
     this.PA=GL.prog(g,AV,AF);this.PY=GL.prog(g,YV,YF);for(const p of[this.PA,this.PY])if(!g.getProgramParameter(p.p,g.LINK_STATUS))throw new Error('gölgelendirici');
     this.D=I.map((i,n)=>GL.doku(g,i,{mip:n<3}));

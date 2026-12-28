@@ -84,7 +84,7 @@ void main(){vec2 px=vec2(gl_FragCoord.x,ek.y-gl_FragCoord.y),u=px/ek,c=u*bo;vec4
  /* ıslak parıltı fotoğrafın üstünde */if(is>0.)s+=oda(R,.10,dis)*F*.55*smoothstep(.32,.60,q.z)*is;
  
  o=vec4(pow(max(s,0.),vec3(1./2.2))+(h1(gl_FragCoord.xy)-.5)/170.,1.);}`);}
-  async yukle(){const g=this.g;if(!g||this.foto)return;const i=await GL.yuk('cikolata/tablet.webp');this.foto=GL.doku(g,i,{mip:1})}
+  async yukle(){const g=this.g;if(!g||this.foto)return;const i=await GL.yuk('cikolata/tablet.avif');this.foto=GL.doku(g,i,{mip:1})}
   kap(w,h,ic,tip,fl){const g=this.g,t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,ic,w,h,0,g.RGBA,tip,null);for(const[a,b]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,fl],[g.TEXTURE_MAG_FILTER,fl]])g.texParameteri(g.TEXTURE_2D,a,b);const f=g.createFramebuffer();g.bindFramebuffer(g.FRAMEBUFFER,f);g.framebufferTexture2D(g.FRAMEBUFFER,g.COLOR_ATTACHMENT0,g.TEXTURE_2D,t,0);return{t,f}}
   /* W,H css; T tablet dikdörtgeni css */
   olc(W,H,T){const g=this.g;if(!g)return;if(this.A&&this.W===W&&this.H===H){return}this.W=W;this.H=H;this.nx=200;this.hu=W/200;this.ny=Math.round(H/this.hu);this.tb=T.map(v=>v/this.hu);

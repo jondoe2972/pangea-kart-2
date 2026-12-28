@@ -16,7 +16,7 @@ h2{font-size:31px;line-height:1.05;letter-spacing:-.012em;text-wrap:balance}
 #k:is([data-s=meyve],[data-s=turk],[data-s=soru],[data-s=kim],[data-s=uyan]) :is(#kapat,#menu){filter:drop-shadow(0 0 2px #0009) drop-shadow(0 1px 5px #000a)}
 #kapak .f{object-position:46% 100%}#kapak .yz,#meyve .yz,#turk .yz{color:#fff}#kapak .yz{padding-top:58px}#kapak p{font-size:20px;line-height:1.28;font-weight:600;margin-top:8px}
 /* fal */
-#fal{background:#dfe6e9}#yedek{position:absolute;inset:0;pointer-events:none;background:url(tahta.webp) 50% 50%/cover}#yedek img{position:absolute;left:0;width:100%;height:100%;object-fit:cover}#yedek img:first-child{top:60.5%;height:auto;aspect-ratio:1;translate:0 -50%;clip-path:circle(48.3%)}#yedek img+img{opacity:0;transition:opacity .6s}#yedek.ac img+img{opacity:1}#yedek.ac{pointer-events:auto}
+#fal{background:#dfe6e9}#yedek{position:absolute;inset:0;pointer-events:none;background:url(tahta.avif) 50% 50%/cover}#yedek img{position:absolute;left:0;width:100%;height:100%;object-fit:cover}#yedek img:first-child{top:60.5%;height:auto;aspect-ratio:1;translate:0 -50%;clip-path:circle(48.3%)}#yedek img+img{opacity:0;transition:opacity .6s}#yedek.ac img+img{opacity:1}#yedek.ac{pointer-events:auto}
 #fal .yz{padding-top:60px;padding-bottom:58px}#fal .u{min-height:92px}#fal #soz{font-size:20px;line-height:1.26;font-weight:600;margin-top:0}#fal #fb{font-size:33px;margin-bottom:3px}
 #fal .a{display:flex;flex-direction:column;align-items:center;gap:10px}#fal #son{color:#fff;font-size:18.5px;font-weight:600;text-align:center;margin:0;text-shadow:0 0 10px #160a05,0 0 3px #160a05}
 .dg{pointer-events:auto;min-height:54px;padding:4px 26px 6px;border-radius:27px;background:var(--kir);color:#fff;font-size:22px;letter-spacing:.005em;box-shadow:0 0 0 3px #fff,0 6px 18px #2b130b55;transition:opacity .25s}.dg.yok{opacity:0;pointer-events:none}.dg:active{transform:scale(.97)}
@@ -24,7 +24,7 @@ h2{font-size:31px;line-height:1.05;letter-spacing:-.012em;text-wrap:balance}
 /* öbür sayfalar */
 #uyan .f{height:64%;object-position:50% 100%}
 #uyku{background:#2c1a14}#uyku .f{top:-14%;height:90%;object-position:42% 50%}#uyku .a{color:#fff}
-.dk{display:grid;grid-template-columns:1.2fr 1fr 1fr;align-items:end;gap:6px;text-align:center}.dk i{display:block;margin:0 auto 7px;border-radius:50%;background:url(fincan.webp) 43.4% 35.3%/230% no-repeat;width:104px;aspect-ratio:1;box-shadow:0 0 0 3px #fff,0 6px 16px #0007}.dk div:nth-child(2) i{width:73.5px}.dk div:nth-child(3) i{width:52px}.dk b{display:block;font-size:23px;line-height:1.05}.dk span{font-size:17px;font-weight:600}
+.dk{display:grid;grid-template-columns:1.2fr 1fr 1fr;align-items:end;gap:6px;text-align:center}.dk i{display:block;margin:0 auto 7px;border-radius:50%;background:url(fincan.avif) 43.4% 35.3%/230% no-repeat;width:104px;aspect-ratio:1;box-shadow:0 0 0 3px #fff,0 6px 16px #0007}.dk div:nth-child(2) i{width:73.5px}.dk div:nth-child(3) i{width:52px}.dk b{display:block;font-size:23px;line-height:1.05}.dk span{font-size:17px;font-weight:600}
 #gunde .f{top:-2.5%;object-position:50% 50%}
 #meyve{background:#460c10}#meyve .f{object-position:46% 50%;height:86%}
 #tane .f{object-position:50% 100%}

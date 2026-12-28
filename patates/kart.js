@@ -17,7 +17,7 @@ const S=[
 ['bitis','<h2>Çamurlu bir hazine</h2><p>Avrupalılar Amerika’ya altın aramaya gitti. Milyonlarca insanı doyuran şey ise <b>toprağın altındaki bu yumruydu.</b></p><div class="ikili"><button data-git="3">Patates soy</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: eski sayfa patates kabuğu gibi şerit şerit soyulur */
-const TAU=Math.PI*2,KB_=new Image();KB_.src='patates/kabuk.webp';const SR=6;
+const TAU=Math.PI*2,KB_=new Image();KB_.src='patates/kabuk.avif';const SR=6;
 const yerS=(e,W,H)=>{const s=Math.min(SR,yu(e)*.35*SR+e*.65*SR+e*.08),k=Math.min(SR-1,Math.floor(s)),u=Math.min(1,s-k),x=k%2?W*(1-u):W*u;return[k,u,x]};
 const dl=(k,x,W)=>Math.sin(x/W*5+k*1.9)*W*.02;
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;if(e>.985){s.clipPath='none';return}const[k,,x]=yerS(e,W,H),h=H/SR;let p='M0 -50';const alt=(q,a,b)=>{let t='';for(let i=0;i<=8;i++){const X=a+(b-a)*i/8;t+=`L${X.toFixed(1)} ${((q+1)*h+dl(q,X,W)+(q===SR-1?60:0)).toFixed(1)}`}return t};
@@ -43,7 +43,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -55,7 +55,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- patates soyma ---- */
-const C=L[OY].m,c2=C.getContext('2d'),R_={};for(const a of['tahta','kabuklu','soyulmus']){R_[a]=new Image();R_[a].src='patates/'+a+'.webp'}
+const C=L[OY].m,c2=C.getContext('2d'),R_={};for(const a of['tahta','kabuklu','soyulmus']){R_[a]=new Image();R_[a].src='patates/'+a+'.avif'}
 const SB=$('#sb'),yaz=t=>{$('#ps').textContent=t},MS=document.createElement('canvas'),mc=MS.getContext('2d'),PB=720;MS.width=MS.height=PB;
 let on='',hazirMi=false,son_=null,yolu=[],bitti=false,oran=0,za=0,des=null,bk=0,OR=null;const DUS=[],IZ=new Uint8Array(1024);
 const kur=()=>{mc.globalCompositeOperation='source-over';mc.clearRect(0,0,PB,PB);mc.drawImage(R_.kabuklu,0,0,PB,PB);IZ.fill(0);OR=new Uint8Array(1024);const d=mc.getImageData(0,0,PB,PB).data;for(let i=0;i<1024;i++){const x=(i%32+.5)*PB/32|0,y=((i>>5)+.5)*PB/32|0;OR[i]=d[(y*PB+x)*4+3]>120?1:0}oran=0;bitti=false;des=des||c2.createPattern(KB_,'repeat');hazirMi=true};

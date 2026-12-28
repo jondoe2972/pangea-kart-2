@@ -29,7 +29,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -41,13 +41,13 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- sayfa parçaları ---- */
 const BOS='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7',ekle=(i,h)=>{const t=document.createElement('template');t.innerHTML=h;L[i].z.insertBefore(t.content,L[i].t)},KOYU=[1,3,4,6,7,8,11];
 L[2].m.src=L[8].m.src=BOS;L[0].m.classList.add('kb');L[1].m.classList.add('kapali');L[5].m.classList.add('kb');
-ekle(1,`<img id="acik" src="${KLS}/rulo2.webp" alt="">`);ekle(2,`<img id="altyuz" src="${KLS}/altyaprak.webp" alt="Dev nilüfer yaprağının alt yüzü">`);
+ekle(1,`<img id="acik" src="${KLS}/rulo2.avif" alt="">`);ekle(2,`<img id="altyuz" src="${KLS}/altyaprak.avif" alt="Dev nilüfer yaprağının alt yüzü">`);
 
 /* ---- ortak gl ---- */
 function glAc(c,alfa){let g=null;for(const t of['webgl2','webgl'])if(g=c.getContext(t,{alpha:alfa,antialias:false,premultipliedAlpha:true}))break;return g}
 function prog(g,a,b){const P=g.createProgram();for(const[t,s]of[[g.VERTEX_SHADER,a],[g.FRAGMENT_SHADER,b]]){const k=g.createShader(t);g.shaderSource(k,s);g.compileShader(k);if(!g.getShaderParameter(k,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(k));g.attachShader(P,k)}g.linkProgram(P);const U={},n=g.getProgramParameter(P,g.ACTIVE_UNIFORMS)||0;for(let i=0;i<n;i++){const q=g.getActiveUniform(P,i).name;U[q.replace(/\[0\]$/,'')]=g.getUniformLocation(P,q)}
  g.useProgram(P);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const l=g.getAttribLocation(P,'a');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);return U}
-function doku(g,no,ad,tekrar,ok){const t=g.createTexture(),r=new Image;r.onload=()=>{g.activeTexture(g.TEXTURE0+no);g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,r);const w=tekrar?g.REPEAT:g.CLAMP_TO_EDGE;g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,w);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,w);if(tekrar)g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,tekrar?g.LINEAR_MIPMAP_LINEAR:g.LINEAR);ok()};r.src=`${KLS}/${ad}.webp`}
+function doku(g,no,ad,tekrar,ok){const t=g.createTexture(),r=new Image;r.onload=()=>{g.activeTexture(g.TEXTURE0+no);g.bindTexture(g.TEXTURE_2D,t);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,r);const w=tekrar?g.REPEAT:g.CLAMP_TO_EDGE;g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,w);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,w);if(tekrar)g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,tekrar?g.LINEAR_MIPMAP_LINEAR:g.LINEAR);ok()};r.src=`${KLS}/${ad}.avif`}
 const VS='attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x*.5+.5,.5-a.y*.5);gl_Position=vec4(a,0.,1.);}',boyut=(c,d)=>{const w=Math.round(yol.clientWidth*d),h=Math.round(yol.clientHeight*d);if(c.width!==w||c.height!==h){c.width=w;c.height=h}return[w,h]};
 
 /* ---- geçişteki iki rulo ---- */
@@ -92,7 +92,7 @@ kapan(){this.hisir(1.7,1500,140,.20);this.ton(92,44,.5,.26,'sine',1.35)},acil(){
 
 /* ---- oyun: bir gece böcek olmak ---- */
 const O=L[OY].m,K=L[OY].t,EL=$('#el'),c2=O.getContext('2d'),RS={},IPU=$('#ipucu');K.dataset.mod='bekle';let rsYuk=0;
-const rsAl=()=>{if(rsYuk)return;rsYuk=1;for(const a of['gece1','gece3','yaprak','bocek','ay']){const r=new Image;r.onload=()=>{RS[a]=r};r.src=`${KLS}/${a}.webp`}};
+const rsAl=()=>{if(rsYuk)return;rsYuk=1;for(const a of['gece1','gece3','yaprak','bocek','ay']){const r=new Image;r.onload=()=>{RS[a]=r};r.src=`${KLS}/${a}.avif`}};
 const Y=KB.y={e:0,t:0,x:.5,y:.625,hx:.5,hy:.80,r:0,hiz:0,kap:0,pem:0,toz:0,gr:[],n:0,par:[],zum:0,ge:0,cir:0},HED={1:[.515,.362],5:[.545,.385]};
 const ipu=s=>{if(IPU.textContent!==s)IPU.textContent=s};
 const karma=document.createElement('canvas');karma.width=1840;karma.height=900;let karK=-1;

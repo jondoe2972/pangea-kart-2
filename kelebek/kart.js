@@ -78,7 +78,7 @@ function yana(el,fn,bas){
 /* ---------- 1: otuz gün ---------- */
 const EVRE=[[1,4,'Yumurta','Toplu iğne başı kadar. Annesi yumurtaları tek tek, ipek otu yapraklarına bırakır.'],[5,17,'Tırtıl','İpek otundan başka bir şey yemez. İki haftada ağırlığı 2.000 katına çıkar.'],[18,18,'Askıda','Baş aşağı asılıp J harfi gibi kıvrıldı. Derisini son kez atacak.'],[19,27,'Krizalit','İçeride bedeninin çoğu çözülür, baştan kurulur. Altın beneklerin ne işe yaradığı hâlâ bilinmiyor.'],[28,29,'Saydam','Kabuk cam gibi oldu. İçinde katlanmış kanat görünüyor.'],[30,30,'Kelebek','Kanatlarını asılı kurutuyor. Birkaç saat sonra uçacak.']];
 let gunNo=1,gunEvre=-1,gunRes=[],gunOto=0;
-function gunYukle(){const z=Z[1];for(let i=1;i<7;i++){const m=new Image;m.alt='';m.decoding='async';m.src=`kelebek/gun${i}.webp`;m.style.cssText='opacity:0;transition:opacity .45s';z.append(m);gunRes.push(m)}gunKoy(gunNo,true)}
+function gunYukle(){const z=Z[1];for(let i=1;i<7;i++){const m=new Image;m.alt='';m.decoding='async';m.src=`kelebek/gun${i}.avif`;m.style.cssText='opacity:0;transition:opacity .45s';z.append(m);gunRes.push(m)}gunKoy(gunNo,true)}
 function gunKoy(g,zor){
   gunNo=kis(Math.round(g),1,30);const e=EVRE.findIndex(v=>gunNo<=v[1]);$('#gsay').textContent=gunNo;$('#gsur').value=gunNo;
   const c=$('.cetvel');c.style.setProperty('--x',((gunNo-1)/29*(c.clientWidth-2)).toFixed(1)+'px');
@@ -90,7 +90,7 @@ yana($('#s1'),x=>gunKoy(1+29*kis((x-.06)/.88)),()=>gunOto=-1);
 /* ---------- 3: güneş pusulası ---------- */
 const YK=[1,1.5,19.8,40,50,40.7,19.8,2],TN=[0,.08,.25,.4,.5,.6,.76,1];
 const pus={t:.06,h:.22,sap:0,kapali:false,t0:0,oto:0};let GK=[];
-function gokYukle(){for(let i=0;i<8;i++){const m=new Image;m.src=`kelebek/gok${i}.webp`;GK.push(m)}}
+function gokYukle(){for(let i=0;i<8;i++){const m=new Image;m.src=`kelebek/gok${i}.avif`;GK.push(m)}}
 function gokOlc(){const u=H*.00775;$$('.gok').forEach(m=>{m.style.width=150*u+'px';m.style.height=130*u+'px'});$('#gunes').style.cssText=`width:${40*u}px!important;height:${40*u}px!important`;$('#ilik').style.width=$('#ilik').style.height=50*u+'px'}
 let gA=-1;
 function gokCiz(dt){
@@ -161,7 +161,7 @@ function harita(dt,o){
 const DORT=[['vali','Vali kelebeği','Kral değil, ikizi. Arka kanadını boydan boya kesen siyah çizgiye bak: kralda yok. Onun da tadı kötüdür.'],['kralice','Kraliçe kelebeği','Kral değil, yakın akrabası. Kanadı daha koyu, siyah damarları neredeyse yok. O da ipek otuyla büyür, o da zehirli.'],['kral','Kral kelebeği','Buldun. Tırtılken yediği ipek otunun zehrini hâlâ taşır. Yiyen kuş kusar ve turuncuya bir daha dokunmaz.'],['sultan','Sultan kelebeği','Kral değil, Türkiye’deki akrabası. Kanat ucundaki beyaz banttan tanınır. En çok ekimde, Mersin ve Adana kıyısında görülür.']];
 let secD=-1;
 function dortKur(){
-  const d=$('#dort');d.innerHTML=DORT.map((v,i)=>`<button data-i="${i}" aria-label="${i+1}. kelebek"><img src="kelebek/b-${v[0]}.webp" alt="">${i?'':'<svg viewBox="0 0 1180 1180"><path d="M285 655Q312 700 340 712T385 740 420 770"/><path d="M472 770Q500 750 560 720T640 682 712 635"/></svg>'}</button>`).join('');
+  const d=$('#dort');d.innerHTML=DORT.map((v,i)=>`<button data-i="${i}" aria-label="${i+1}. kelebek"><img src="kelebek/b-${v[0]}.avif" alt="">${i?'':'<svg viewBox="0 0 1180 1180"><path d="M285 655Q312 700 340 712T385 740 420 770"/><path d="M472 770Q500 750 560 720T640 682 712 635"/></svg>'}</button>`).join('');
   d.onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,y=$('#dyaz');y.className='';
     if(secD===i){b.classList.remove('buyuk');secD=-1;y.textContent='Birine daha dokun.';return}
     $$('button',d).forEach(q=>q.classList.toggle('buyuk',q===b));b.classList.toggle('sars',i==2);secD=i;y.innerHTML='';const h=document.createElement('b');h.textContent=DORT[i][1];y.append(h,DORT[i][2])};
@@ -177,7 +177,7 @@ function agacKur(){
   DUG.forEach((d,i)=>{const b=document.createElement('button');b.className='dugum';b.style.cssText=`left:${d[1]}%;top:${d[2]+5}%`;b.textContent=d[0];b.onclick=()=>sec(b,d[0].replace('\n',d[0][0]=='K'?'':' '),d[3]);A.append(b)});
   YAP.forEach((y,i)=>{const b=document.createElement('button');b.className='yap'+(y[7]?' yok':'');b.style.cssText=`left:${y[2]}%;top:${y[3]}%`;
     const kb=document.createElement('span');kb.className='kb';
-    if(y[1]){const im=new Image;im.src=`kelebek/a-${y[1]}.webp`;const or=y[1]=='kus'?600/459:y[1]=='mor'?536/600:y[1]=='cok'?432/600:452/600,w=y[4],ek=y[5];
+    if(y[1]){const im=new Image;im.src=`kelebek/a-${y[1]}.avif`;const or=y[1]=='kus'?600/459:y[1]=='mor'?536/600:y[1]=='cok'?432/600:452/600,w=y[4],ek=y[5];
       const yap=(kl)=>{const s=document.createElement('span');s.style.cssText=`width:${w}cqw;height:${w*or}cqw;left:${-w/2}cqw;top:${-w*or/2}cqw`;const m=im.cloneNode();m.alt='';if(kl)m.style.clipPath=kl;s.append(m);kb.append(s);return s};
       if(ek){const[ax,ay,bx,by]=ek,dx=bx-ax,dy=by-ay,u=(k)=>[ax+dx*k,ay+dy*k],P=u(-6),Q=u(6),n=k=>`${(k[0]*100).toFixed(1)}% ${(k[1]*100).toFixed(1)}%`,yan=s=>[Q[0]-dy*s*9/or,Q[1]+dx*s*9*or];const nx=-dy,ny=dx;
         for(const s of[1,-1]){const v=yap(`polygon(${n(P)},${n(Q)},${n([Q[0]+nx*s*12,Q[1]+ny*s*12])},${n([P[0]+nx*s*12,P[1]+ny*s*12])})`),L=Math.hypot(dx,dy*or);v.style.transformOrigin=`${ax*100}% ${ay*100}%`;SAL.push({v,x:dx/L,y:dy*or/L,s,f:i*1.7})}}
@@ -194,7 +194,7 @@ function agac(dt){for(const q of SAL){q.k=Math.max(0,(q.k||0)-dt*.6);q.g=(q.g||0
 
 /* ---------- 10: tohumlar ---------- */
 const SOR=[['Adı neden kral?','İngilizcesi monarch, yani hükümdar. Bir görüşe göre turuncu rengi yüzünden İngiltere kralı Orange’lı William’ın adı verildi.'],['Kışladığı yeri kim buldu?','Kanadalı Fred Urquhart on yıllarca kanatlara minik etiketler yapıştırdı. 1975’te gönüllüleri Meksika dağlarındaki ormanı buldu.'],['Onu kim yiyebilir?','Kış ormanında iki kuş: bir sarıasma ve bir kocabaş. Zehrine dayanırlar. Bir kışta yüz binlerce kral yedikleri olur.'],['Neden azalıyor?','1996 kışında ormanda 18 hektar yer kaplıyorlardı. 2023’te 1 hektarın altına indiler, geçen kış 3 hektara döndüler. Tarlalarda ipek otu azalıyor.'],['Uçmayı başka kim buldu?','Pterozor, kuş ve yarasa. Dördü akraba değil, kanadı ayrı ayrı buldular. Kelebeğinki ince bir zar, yarasanınki parmak arasına gerili deri.'],['Başka nerede yaşar?','19. yüzyılda Pasifik adalarına, Avustralya’ya, Yeni Zelanda’ya ve İspanya’nın güneyine yerleşti. Oralarda uzun göç yapmıyor.']];
-function soruListe(){const s=$('#sorular');s.innerHTML='';SOR.forEach((q,i)=>{const b=document.createElement('button');b.innerHTML='<img src="kelebek/ucus.webp" alt="">';b.append(q[0]);b.onclick=()=>{const u=$('#ucan');u.classList.remove('git');void u.offsetWidth;u.classList.add('git');s.innerHTML='';const d=document.createElement('div'),h=document.createElement('b'),t=document.createElement('p'),g=document.createElement('button');h.textContent=q[0];t.textContent=q[1];g.textContent='Öbür tohumlar';g.onclick=soruListe;d.append(h,t,g);s.append(d);g.focus({preventScroll:true})};s.append(b)})}
+function soruListe(){const s=$('#sorular');s.innerHTML='';SOR.forEach((q,i)=>{const b=document.createElement('button');b.innerHTML='<img src="kelebek/ucus.avif" alt="">';b.append(q[0]);b.onclick=()=>{const u=$('#ucan');u.classList.remove('git');void u.offsetWidth;u.classList.add('git');s.innerHTML='';const d=document.createElement('div'),h=document.createElement('b'),t=document.createElement('p'),g=document.createElement('button');h.textContent=q[0];t.textContent=q[1];g.textContent='Öbür tohumlar';g.onclick=soruListe;d.append(h,t,g);s.append(d);g.focus({preventScroll:true})};s.append(b)})}
 soruListe();
 
 /* ---------- künye ---------- */

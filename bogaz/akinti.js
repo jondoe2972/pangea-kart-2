@@ -105,7 +105,7 @@ class S{
  constructor(c){this.c=c;const g=this.g=GL.ac(c,{alpha:false});if(!g)return;if(!g.getExtension('EXT_color_buffer_float'))g.getExtension('EXT_color_buffer_half_float');
   this.K=[0,.1,1,1];this.bu=0;this.sis=0;this.dip=0;this.C=[0,.5,0];this.B=[0,-.3,1];this.akar=1;this.L=0;this.zt=0;
   c.addEventListener('webglcontextlost',e=>{e.preventDefault();this.hazir=false})}
- async yukle(){const g=this.g,im=await GL.yuk('bogaz/hisar.webp');
+ async yukle(){const g=this.g,im=await GL.yuk('bogaz/hisar.avif');
   this.F=GL.doku(g,im,{mip:1});this.N=this.gurultu();this.H=this.taban();
   this.D=g.createTexture();g.bindTexture(g.TEXTURE_2D,this.D);for(const k of[g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER])g.texParameteri(g.TEXTURE_2D,k,g.NEAREST);this.d=new Float32Array(64*2*4);
   this.p={su:GL.prog(g,GL.tam,F_SU),ip:GL.prog(g,V_IP,F_IP),ma:GL.prog(g,V_MA,F_MA),dip:GL.prog(g,GL.tam,F_DIP),son:GL.prog(g,GL.tam,F_SON)};

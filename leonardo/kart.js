@@ -8,7 +8,7 @@ let W=0,H=0,D=1,saat=0,son=0;
 const yaz=(e,t)=>{if(e.textContent!==t)e.textContent=t};
 const resim=(s,f)=>{const m=new Image;m.alt='';if(f)m.onload=f;m.src=s;return m};
 const bos=(w,h)=>{const c=document.createElement('canvas');c.width=Math.max(1,Math.round(w));c.height=Math.max(1,Math.round(h));return c};
-const KAG=resim('leonardo/kagit.webp');
+const KAG=resim('leonardo/kagit.avif');
 // sayfa tuvalleri
 const T={};function tuv(n){const e=$('canvas',S[n]);if(!T[n]){T[n]=e.getContext('2d')}if(e.width!==Math.round(W*D)||e.height!==Math.round(H*D)){e.width=Math.round(W*D);e.height=Math.round(H*D)}const c=T[n];c.setTransform(D,0,0,D,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.clearRect(0,0,W,H);c.lineCap=c.lineJoin='round';c.strokeStyle=c.fillStyle=MUR;return c}
 // elle çizilmiş gibi, hafif titrek çizgi
@@ -59,7 +59,7 @@ let tek=0;K.addEventListener('wheel',e=>{if(e.target.closest('#kunye'))return;e.
 $('#kose').onclick=()=>git(def.h+1);
 
 /* ---------- 0: portre solak taramasıyla çizilir ---------- */
-const por={v:[],i:0,m:resim('leonardo/oto.webp')};
+const por={v:[],i:0,m:resim('leonardo/oto.avif')};
 function porKur(){if(!W)return;por.w=Math.min(W*1.02,H*.70*1150/1727);por.h=por.w*1727/1150;por.x=(W-por.w)/2;por.y=H*.005;por.ms=bos(por.w*D/2,por.h*D/2);por.ok=bos(por.w*D,por.h*D);por.v=[];for(let i=0;i<1500;i++){const x=R(),y=R(),d=Math.hypot((x-.60)*1.1,(y-.31)*1.25);por.v.push([x,y,d+R()*.16])}por.v.sort((a,b)=>a[2]-b[2]);por.i=por.bas=0;por.son=0}
 function porCiz(dt){
   const c=tuv(0);if(!por.m.complete||!por.ms)return;if(sakin||por.son){c.drawImage(por.m,por.x,por.y,por.w,por.h);$('#ad').classList.add('duz');return}
@@ -70,7 +70,7 @@ function porCiz(dt){
 }
 
 /* ---------- 1: el aynası ---------- */
-const ayn={x:.52,y:.30,m:resim('leonardo/yazi.webp')};
+const ayn={x:.52,y:.30,m:resim('leonardo/yazi.avif')};
 function aynKat(){const k=ayn.k=bos(W*D,H*D),c=k.getContext('2d');c.scale(D,D);if(KAG.complete&&KAG.naturalWidth)c.drawImage(KAG,0,0,W,H);const w=W*.90;c.drawImage(ayn.m,W*.06,H*.125,w,w*ayn.m.height/(ayn.m.width||1));c.save();c.translate(W/2,0);c.scale(-1,1);c.fillStyle=KIR;c.textAlign='center';c.font=`400 ${Math.min(W*.082,H*.044)}px Fondamento,serif`;['Okudun işte!','Şifre değil bu,','yalnız ters yazı.'].forEach((s,i)=>c.fillText(s,0,H*.615+i*Math.min(W*.098,H*.052)));c.restore();ayn.hz=ayn.m.complete&&KAG.complete}
 OYUN[1]={tut:(x,y)=>Math.hypot(x-ayn.x*W,y-ayn.y*H)<W*.33||(Math.abs(x-ayn.x*W)<W*.12&&y>ayn.y*H&&y<ayn.y*H+W*.62),git(x,y,dx,dy,b){if(b)return;ayn.x=kis(ayn.x+dx/W,.2,.8);ayn.y=kis(ayn.y+dy/H,.18,.72);ayn.el=1;if(ayn.y>.52&&Math.abs(ayn.x-.5)<.16&&!ayn.bit){ayn.bit=1;yaz($('#ayaz'),'Gizlemek için yapmıyordu. Sol eliyle böyle yazmak ona kolay geliyordu, büyük ihtimalle mürekkep de dağılmıyordu.');cin(1320,1.6,.05);cin(1980,1.3,.03,'sine',.09)}}};
 function aynCiz(dt){
@@ -83,7 +83,7 @@ function aynCiz(dt){
 }
 
 /* ---------- 2: hava vidası ---------- */
-const vid={a:.6,v:0,y:0,vy:0,ip:0,ipH:0,mot:0,m:resim('leonardo/vida.webp')};
+const vid={a:.6,v:0,y:0,vy:0,ip:0,ipH:0,mot:0,m:resim('leonardo/vida.avif')};
 OYUN[2]={eksen:'y',tut:(x,y)=>y>H*.2&&y<H*.8,git(x,y,dx,dy){if(vid.mot)return;vid.ipH=kis(vid.ipH+dy/H*3,0,1);if(dy>0&&vid.ipH<1){vid.v=Math.min(11,vid.v+dy*.055);if(AC&&saat-(vid.s||0)>.09){vid.s=saat;hisir(.09,.12,500,700+R()*300,3)}}if(vid.v>5&&!vid.g){vid.g=1;yaz($('#vyaz'),'Dönüyor ama kalkmıyor. İnsan gücü buna yetmez, onun yaptığına dair kanıt da yok.')}},birak(){vid.ipH=0}};
 $('#motor').onclick=()=>{ac();if(vid.mot)return;vid.mot=.01;yaz($('#vyaz'),'2022’de Maryland Üniversitesi’nde bir drona pervane yerine bu vidalardan dördünü taktılar. Uçtu.');hisir(3.6,.5,90,420,2,'lowpass');for(let i=0;i<26;i++)hisir(.1,.16,240+i*16,300+i*20,2,'bandpass',.3+i*.11-(i*i)*.0012)};
 function vidCiz(dt){
@@ -111,7 +111,7 @@ function vidCiz(dt){
 }
 
 /* ---------- 3: kanat; çizimin kendisi eğilir ---------- */
-const kan={a:0,h:0,n:0,m:resim('leonardo/kanat.webp')};
+const kan={a:0,h:0,n:0,m:resim('leonardo/kanat.avif')};
 OYUN[3]={eksen:'y',tut:(x,y)=>y>H*.15&&y<H*.8,git(x,y,dx,dy){kan.el=saat;kan.h=kis(kan.h+dy/H*4.2,-1,1);const y0=Math.sign(dy);if(y0&&y0!==kan.yon&&Math.abs(kan.h)>.35){kan.yon=y0;kan.n++;hisir(.38,.7,380,170,.7,'lowpass');if(kan.n===6)yaz($('#kyaz'),'Yoruldun mu? Kolla çırpmak yetmiyor. Sonra kuşlara bakıp süzülmeyi düşündü.')}}};
 function kanCiz(dt){
   const c=tuv(3);if(!kan.m.complete)return;if((!kan.el||saat-kan.el>2.5)&&!sakin)kan.h=Math.sin(saat*1.5)*.55;kan.a+=(kan.h-kan.a)*(1-Math.exp(-dt*9));
@@ -155,7 +155,7 @@ function kopCiz(dt){
 }
 
 /* ---------- 5: Vitruvius ---------- */
-const vit={t:0,h:0,m:resim('leonardo/vitruvius.webp')};
+const vit={t:0,h:0,m:resim('leonardo/vitruvius.avif')};
 const VP={bs:[[[553,882],[730,887],[718,1000],[705,1190],[818,1236],[806,1276],[528,1276],[588,1190],[545,1080]]],
  ks:[[[134,396],[250,414],[400,430],[515,437],[520,492],[390,496],[250,492],[134,478]],[[1168,396],[1050,408],[900,425],[775,437],[775,487],[900,494],[1060,489],[1168,480]]],
  ku:[[[160,245],[260,250],[300,308],[420,350],[515,384],[550,408],[515,436],[395,408],[300,382],[230,344],[162,292]],[[1146,245],[1040,250],[1010,298],[880,353],[790,380],[745,403],[790,438],[905,407],[1000,378],[1090,334],[1152,287]]],
@@ -173,7 +173,7 @@ function vitCiz(dt){
 }
 
 /* ---------- 6: bebek ---------- */
-const beb={on:0,b:0,m:resim('leonardo/bebek.webp')};
+const beb={on:0,b:0,m:resim('leonardo/bebek.avif')};
 $('#kalp').onclick=()=>{ac();beb.on=!beb.on;$('#kalp').textContent=beb.on?'Sustur':'Kalbini duy';if(beb.on)yaz($('#byaz'),'Ama rahmin üstündeki çiçek gibi tutamaklar insanda yok. Onları inekte görmüş, buraya da çizmiş.')};
 function bebCiz(dt){
   const c=tuv(6);if(!beb.m.complete)return;if(beb.on){beb.z=(beb.z||0)-dt;if(beb.z<=0){beb.z=60/138;beb.b=1;cin(64,.13,.7);cin(50,.12,.55,'sine',.13);hisir(.10,.35,130,70,.8,'lowpass')}}beb.b*=Math.exp(-dt*7);

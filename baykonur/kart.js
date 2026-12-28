@@ -11,7 +11,7 @@ const S=[
 ['oyun','','x','none'],
 ['son','<h2>Hâlâ çalışıyor</h2><p>Gagarin’in kalktığı ünlü rampadan 2019’dan beri roket fırlatılmıyor. Orası müze olacak.</p><p>Kasım 2025’te kullanılan öteki rampa bir kalkışta hasar gördü. Onarıldı ve Mart 2026’da oradan yeniden roket fırlatıldı.</p><div class="ikili"><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','u','none']];
 /* geçiş: roket aşağıdan yukarı kalkar, arkasında açılan duman yolundan yeni sayfa görünür */
-const RK=new Image,AL=new Image;RK.src='baykonur/r.webp';AL.src='baykonur/a.webp';
+const RK=new Image,AL=new Image;RK.src='baykonur/r.avif';AL.src='baykonur/a.avif';
 const rs=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)};const DM=[0,1,2].map(q=>{const b=document.createElement('canvas'),c=b.getContext('2d');b.width=b.height=160;for(let i=0;i<30;i++){const n=i+q*70,a=rs(n)*6.283,m=Math.sqrt(rs(n+40))*42,x=80+Math.cos(a)*m,y=80+Math.sin(a)*m,r=16+rs(n+90)*22,g=c.createRadialGradient(x-r*.25,y-r*.35,0,x,y,r),v=222+rs(n+9)*30|0;g.addColorStop(0,`rgba(${v+3},${v},${v-4},.62)`);g.addColorStop(.55,`rgba(${v-22},${v-26},${v-30},.34)`);g.addColorStop(1,`rgba(${v-40},${v-44},${v-46},0)`);c.fillStyle=g;c.fillRect(0,0,160,160)}return b});
 const taban=(e,H)=>H*1.30-(H*2.02)*Math.pow(e,1.32),yari=(e,y,b,W,H)=>y<b?0:W*Math.sqrt(sin(0,1,(y-b)/(H*.09)))*(.10+.9*Math.pow((y-b)/H,.85)+.5*sin(0,1,(e-.55)/.4));
 function kes(z,yeni,e,n,W,H){if(yeni){const b=taban(e,H)+H*.03,s=[],d=[];for(let i=0;i<=16;i++){const y=sin(0,H,b)+(H-sin(0,H,b))*i/16,w=yari(e,y,b,W,H);s.push(`${(W/2-w).toFixed(1)}px ${y.toFixed(1)}px`);d.unshift(`${(W/2+w).toFixed(1)}px ${y.toFixed(1)}px`)}z.style.clipPath=b>=H?'inset(100% 0 0 0)':`polygon(${s.concat(d)})`}else z.style.setProperty('--k',.15*Math.min(1,e*2.4))}
@@ -28,7 +28,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -39,7 +39,7 @@ $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- geri sayım: 10'dan 6'ya kadar görünür, sonra içinden sayılır; dokununca roket kalkar ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',t:0,k:0,f:null};let W=0,H=0,gd=1;
-const ZM=new Image,DR=new Image;ZM.src=KLS+'/zemin.webp';DR.src=KLS+'/s.webp';
+const ZM=new Image,DR=new Image;ZM.src=KLS+'/zemin.avif';DR.src=KLS+'/s.avif';
 function mod(m){U.mod=K.dataset.mod=m;const o=m==='oyna'||m==='kalk';yol.style.overflowY=o?'hidden':'';yol.style.touchAction=o?'none':'';if(m==='kalk')$('.ust',K).style.display='none';else $('.ust',K).style.display=''}
 const say=$('.say',K),ne=$('.not',K);
 function basla(){U.t=0;U.k=0;U.f=null;say.textContent='10';say.className='say';ne.textContent='';KB.git(OY);mod('oyna')}

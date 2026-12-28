@@ -40,7 +40,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -59,7 +59,7 @@ ekle(5,el(`<div class="dam">${[[12,.0],[31,.55],[47,.95],[66,.3],[84,.75]].map((
 ekle(6,el('<div id="oda"><img alt=""><img class="g" alt=""><img class="i" alt=""></div>'));
 ekle(7,el('<div class="tam carp"><svg class="cizgi" viewBox="0 0 1080 2340" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M74 812L1024 796"/><path pathLength="1" d="M62 886L930 864"/></svg></div>'));
 ekle(9,el('<div class="tam"><div class="odak"></div></div>'));
-const OD=$('#oda');let odaYok=1;const odaYukle=()=>{if(odaYok){odaYok=0;['gece','gecegun','geceisik'].forEach((a,i)=>OD.children[i].src=`${KLS}/${a}.webp`)}};
+const OD=$('#oda');let odaYok=1;const odaYukle=()=>{if(odaYok){odaYok=0;['gece','gecegun','geceisik'].forEach((a,i)=>OD.children[i].src=`${KLS}/${a}.avif`)}};
 OD.lastChild.addEventListener('animationend',e=>e.target.classList.add('nefes'));
 /* ---- kapak: başlığın çevresinde arada bir parçacık izi geçer ---- */
 const I0=$('#iz0'),I0x=I0.getContext('2d'),IP0=[];let izs=1.2;
@@ -70,7 +70,7 @@ tik(){const a=this.a;if(!a||a.state!=='running')return;const s=a.createBufferSou
 bul(){const a=this.a;if(!a||a.state!=='running')return;[587,880,1174].forEach((f,i)=>{const o=a.createOscillator(),k=a.createGain(),t=a.currentTime+i*.09;o.frequency.value=f;k.gain.setValueAtTime(0,t);k.gain.linearRampToValueAtTime(.07,t+.02);k.gain.exponentialRampToValueAtTime(.0005,t+1.5);o.connect(k).connect(a.destination);o.start(t);o.stop(t+1.6)})}};
 /* ---- oyun: ışın sayacıyla parmak izi arama ---- */
 L[OY].z.classList.add('oda2');const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,EL=$('#el'),IP=$('#ipucu',K),TK=$('#tik',K);K.dataset.mod='bekle';
-const res=a=>{const r=new Image;r.src=`${KLS}/${a}.webp`;return r},IZR=res('iz');
+const res=a=>{const r=new Image;r.src=`${KLS}/${a}.avif`;return r},IZR=res('iz');
 /* x,y: oda fotoğrafındaki yer. p: yakın çekimde parmaklar [x, y, en, dönüş, desen], 640'lık karede */
 const YR=[{x:.703,y:.483,r:'kol',y1:'Kapı kolu. Laboratuvardan odasına her gün buradan geçti.',p:[[312,316,128,-.18,2],[196,300,92,.55,0],[212,400,86,.75,3]]},
 {x:.283,y:.566,r:'sandalye',y1:'Sandalyenin arkası. Oturmak için hep buradan çekti.',p:[[248,330,84,-.16,0],[322,312,88,-.08,2],[392,356,80,.02,1],[284,420,76,-.1,3]]},

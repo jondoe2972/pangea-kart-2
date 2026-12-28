@@ -77,7 +77,7 @@ void main(){vec2 q=kadraj(v);q.x+=max(0.,1.-en.x/en.y/AS)*.27+.022;vec2 z=vec2(.
 return class{
  constructor(c){this.c=c;const g=this.g=GL.ac(c,{alpha:false});if(!g)return;c.addEventListener('webglcontextlost',e=>{e.preventDefault();this.hazir=0});
   this.P=[F1,F2,F3].map(f=>GL.prog(g,TEPE,f));this.va=g.createVertexArray();this.fb=g.createFramebuffer();this.fw=0}
- async yukle(){const g=this.g,A='bigben/',AD=['arka','arkab','el','sark','sarkb','raf','rafb','para','can','cekic'];const I=await Promise.all(AD.map(a=>GL.yuk(A+a+'.webp')));this.D={};I.forEach((i,k)=>this.D[AD[k]]=GL.doku(g,i,{mip:!/^(can|cekic|arka)/.test(AD[k])}));this.hazir=1}
+ async yukle(){const g=this.g,A='bigben/',AD=['arka','arkab','el','sark','sarkb','raf','rafb','para','can','cekic'];const I=await Promise.all(AD.map(a=>GL.yuk(A+a+'.avif')));this.D={};I.forEach((i,k)=>this.D[AD[k]]=GL.doku(g,i,{mip:!/^(can|cekic|arka)/.test(AD[k])}));this.hazir=1}
  bag(p,L){const g=this.g;L.forEach(([ad,d],i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,d);p.u[ad]&&g.uniform1i(p.u[ad],i)});g.activeTexture(g.TEXTURE0)}
  ciz(s){const g=this.g;if(!this.hazir||g.isContextLost())return;const W=this.c.width,H=this.c.height,D=this.D;g.disable(g.BLEND);g.bindVertexArray(this.va);
   const U=(p,o)=>{for(const k in o){const u=p.u[k];if(!u)continue;const v=o[k];Array.isArray(v)?g['uniform'+v.length+'f'](u,...v):g.uniform1f(u,v)}};

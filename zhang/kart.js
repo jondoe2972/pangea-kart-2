@@ -24,7 +24,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.webp`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.avif`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s);if(L[s+1])L[s+1].t.querySelectorAll('img').forEach(r=>r.decode?.().catch(()=>{}))}
 }
@@ -61,12 +61,12 @@ float s1=bul(q*vec2(2.2,4.2)+vec2(t*.035,t*.012));c=mix(c,Z,smoothstep(.30,.80,s
 vec2 k=(u-vec2(.3+x0,.0987+y0))/vec2(.4125,.49915);if(k.x>0.&&k.x<1.&&k.y>0.&&k.y<1.){vec4 m=texture2D(t1,k);float g=smoothstep(.55,1.,k.y);m.rgb=mix(m.rgb,vec3(.60,.68,.70)*m.a,g*.34);c=c*(1.-m.a)+m.rgb;}
 float s2=bul(q*vec2(2.7,5.4)+vec2(-t*.05,t*.02)+7.);float d=smoothstep(.42,.86,s2+(u.y-.555)*3.4)*smoothstep(.40,.56,u.y);c=mix(c,Z,d);
 gl_FragColor=vec4(c,1.);}`,(g,u)=>{g.uniform1i(u.t0,0);g.uniform1i(u.t1,1)});
-if(V){V.doku(0,'zhang/arka.webp');V.doku(1,'zhang/sutun.webp',0,1)}
+if(V){V.doku(0,'zhang/arka.avif');V.doku(1,'zhang/sutun.avif',0,1)}
 function kapakCiz(t){if(!V||V.hz<2){C0.style.display='none';return}C0.style.display='';const W=yol.clientWidth,H=yol.clientHeight,d=Math.min(1.75,devicePixelRatio||1),[w,h]=boyut(C0,W,H,d),[X,Y,sw,sh]=sap(W,H),g=V.g,u=V.u,s=RM?4:t/1000,k=RM?1:sin(0,1,(t-KT-500)/2600);g.viewport(0,0,w,h);g.uniform2f(u.r,w,h);g.uniform4f(u.b,X(0)*d,Y(0)*d,sw*d,sh*d);g.uniform1f(u.t,s);g.uniform1f(u.y0,-.030*k+(RM?0:Math.sin(s*.8)*.0065*k));g.uniform1f(u.x0,RM?0:Math.sin(s*.47)*.004*k);g.drawArrays(g.TRIANGLE_STRIP,0,4)}
 /* vadi: sis yükselir, sütunların ayakları kaybolur, sonra çekilir. koyu olan yakındır, sis onu en son örter */
 const C1=tuv(1),S1=gl_(C1,`uniform vec2 r;uniform vec4 b;uniform float t,s;uniform sampler2D t0;${GUR}
 void main(){vec2 f=vec2(gl_FragCoord.x,r.y-gl_FragCoord.y),u=(f-b.xy)/b.zw,q=vec2(u.x,u.y*2.1667);vec3 c=texture2D(t0,u).rgb;float l=dot(c,vec3(.3,.5,.2)),n=bul(q*vec2(2.4,4.6)+vec2(t*.05,-t*.015)),e=.50-s*.31+(n-.5)*.17+smoothstep(.35,.05,l)*.075*s;
-float a=smoothstep(e-.035,e+.10,u.y);a*=.97;c=mix(c,vec3(.8745,.9098,.9216)-(1.-n)*.07*smoothstep(.52,.36,u.y),a*smoothstep(.0,.12,s+.02));gl_FragColor=vec4(c,1.);}`,(g,u)=>g.uniform1i(u.t0,0));if(S1)S1.doku(0,'zhang/sis.webp');
+float a=smoothstep(e-.035,e+.10,u.y);a*=.97;c=mix(c,vec3(.8745,.9098,.9216)-(1.-n)*.07*smoothstep(.52,.36,u.y),a*smoothstep(.0,.12,s+.02));gl_FragColor=vec4(c,1.);}`,(g,u)=>g.uniform1i(u.t0,0));if(S1)S1.doku(0,'zhang/sis.avif');
 let G1=0;function sisCiz(t){if(!S1||!S1.hz){C1.style.display='none';return}C1.style.display='';const W=yol.clientWidth,H=yol.clientHeight,d=Math.min(1.5,devicePixelRatio||1),[w,h]=boyut(C1,W,H,d),[X,Y,sw,sh]=sap(W,H),g=S1.g,u=S1.u,a=(t-G1)/1000,s=RM?.8:.5-.5*Math.cos(Math.max(0,a-.5)*.62);g.viewport(0,0,w,h);g.uniform2f(u.r,w,h);g.uniform4f(u.b,X(0)*d,Y(0)*d,sw*d,sh*d);g.uniform1f(u.t,RM?3:t/1000);g.uniform1f(u.s,s);g.drawArrays(g.TRIANGLE_STRIP,0,4)}
 /* asansör: üç cam kabin inip çıkar */
 const C3=tuv(3),x3=C3.getContext('2d');

@@ -1,11 +1,11 @@
 'use strict';
 /* İstanbul Boğazı */
-const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="bogaz/${f}.webp" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et='',ic='')=>[id,ad,{ek:'bel',html:`<img class="f" data-src="bogaz/${f}.avif" alt="${alt}">${ic}<div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 const B=t=>`<b class="by">${t}</b>`;
 const OK=y=>`<svg class="ok" viewBox="0 0 64 20" aria-hidden="true"><path d="${y<0?'M62 10H4M13 2L4 10l9 8':'M2 10h58M51 2l9 8-9 8'}"/></svg>`;
 Kur('bogaz','M9 2.500c3 3-2 6 1 9.500s-2 6 1 9.500M15 2.500c3 3-2 6 1 9.500s-2 6 1 9.500',[
-['kapak','İstanbul Boğazı',{ek:'bel',html:`<img class="f" src="bogaz/kapak.webp" alt="Uzaydan İstanbul Boğazı: Karadeniz’in açık renkli suyu Boğaz’dan geçip Marmara’nın koyu suyuna yayılıyor"><div class="yz"><div class="u"><h1><span>İstanbul</span><span>Boğazı</span></h1></div><div class="a"><p>Üstünden Karadeniz’in suyu güneye, altından Marmara’nın suyu kuzeye akar. Aynı boğazda iki ayrı akıntı vardır.</p></div></div><small class="et">Uzaydan, 2004. Açık renkli su Karadeniz’den geliyor.</small>`}],
-['mantar','Mantarı indir',{ek:'bel',html:`<img id="yedek" class="f" data-src="bogaz/yedek.webp" alt="Suya inen mantarlı ip: üstteki mantarlar güneye, alttakiler kuzeye savruluyor" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Basılı tutunca mantarlı ip Boğaz’ın dibine iner."></canvas>
+['kapak','İstanbul Boğazı',{ek:'bel',html:`<img class="f" src="bogaz/kapak.avif" alt="Uzaydan İstanbul Boğazı: Karadeniz’in açık renkli suyu Boğaz’dan geçip Marmara’nın koyu suyuna yayılıyor"><div class="yz"><div class="u"><h1><span>İstanbul</span><span>Boğazı</span></h1></div><div class="a"><p>Üstünden Karadeniz’in suyu güneye, altından Marmara’nın suyu kuzeye akar. Aynı boğazda iki ayrı akıntı vardır.</p></div></div><small class="et">Uzaydan, 2004. Açık renkli su Karadeniz’den geliyor.</small>`}],
+['mantar','Mantarı indir',{ek:'bel',html:`<img id="yedek" class="f" data-src="bogaz/yedek.avif" alt="Suya inen mantarlı ip: üstteki mantarlar güneye, alttakiler kuzeye savruluyor" hidden><canvas id="sahne" data-tut="" role="button" tabindex="0" aria-label="Basılı tutunca mantarlı ip Boğaz’ın dibine iner."></canvas>
 <div id="ilk"><h2>Mantarı indir</h2><p>1679’da genç bir araştırmacı ipe mantar bağladı ve Boğaz’ın sırrını buldu. Sen de indir.</p></div>
 <div id="tut" aria-hidden="true"><i></i><b>Basılı tut</b></div>
 <div id="ust" class="ak">${OK(-1)}<b>Güneye</b><p>Karadeniz’in suyu daha az tuzlu ve hafiftir. Üstten akar.</p></div>

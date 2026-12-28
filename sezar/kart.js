@@ -23,7 +23,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -35,7 +35,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- şifre çarkı: dış halka düz alfabe, iç halka kaydırılmış alfabe ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',t:0,n:3,yon:1,a:-3,d:0,g:0,ac:'',sf:''};let W=0,H=0,gd=1,ZK=null,CK=null;
 const AB='ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ',N=29,AC_=Math.PI*2/N,md=(a,b)=>(a%b+b)%b;
-const FO=new Image;FO.onload=()=>{ZK=null};FO.src=KLS+'/tas.webp';
+const FO=new Image;FO.onload=()=>{ZK=null};FO.src=KLS+'/tas.avif';
 const buy=s=>s.toLocaleUpperCase('tr').replace(/[ÂÀÁ]/g,'A').replace(/Î/g,'İ').replace(/Û/g,'U').replace(/Q/g,'K').replace(/W/g,'V').replace(/X/g,'KS');
 const cev=(h,n)=>{const i=AB.indexOf(h);return i<0?h:AB[md(i+n,N)]};
 /* halkalar bir kez büyük çizilir */

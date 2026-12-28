@@ -83,7 +83,7 @@ void main(){
   c*=1.-kr*smoothstep(1120.,1330.,P.y);
   o=vec4(c,1.);}`;
 class Su{constructor(c){this.c=c;this.q=0;this.g=GL.ac(c,{alpha:false,preserveDrawingBuffer:true})}
-  async yukle(){const g=this.g;if(!g||this.P)return;const[a,b,m]=await Promise.all(['niagara/bugun.webp','niagara/kuru.webp','niagara/maske.webp'].map(x=>GL.yuk(x)));this.d=[a,b,m].map((i,n)=>GL.doku(g,i,{mip:n<2}));this.P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',SuFs);this.va=g.createVertexArray();this.hz=1}
+  async yukle(){const g=this.g;if(!g||this.P)return;const[a,b,m]=await Promise.all(['niagara/bugun.avif','niagara/kuru.avif','niagara/maske.avif'].map(x=>GL.yuk(x)));this.d=[a,b,m].map((i,n)=>GL.doku(g,i,{mip:n<2}));this.P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',SuFs);this.va=g.createVertexArray();this.hz=1}
   /* görülen yer: ırmak kıyısı ekranın altından üçte birde, sağ kenar şelalenin bittiği yer */
   bak(W,H){const u=H<620?1560:1512;let s=Math.max(H/u,W/1014);const w=W/s,h=H/s,x=Math.max(0,Math.min(1014-w,1000-w)),y=Math.max(0,1116-(H<620?.588:.655)*h);return[x,y,w,h]}
   ciz(t,W,H){const g=this.g,P=this.P;if(!P||g.isContextLost())return;const u=P.u;g.viewport(0,0,this.c.width,this.c.height);g.useProgram(P.p);g.bindVertexArray(this.va);this.d.forEach((d,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,d);g.uniform1i(u['abm'[i]],i)});g.uniform1f(u.t,t);g.uniform1f(u.q,this.q);g.uniform1f(u.kr,.34);g.uniform4f(u.k,...this.bak(W,H));g.drawArrays(g.TRIANGLES,0,3)}}
@@ -97,7 +97,7 @@ void main(){vec2 u=k.xy+v*k.zw;vec3 A=texture(a,u).rgb,B=texture(b,u).rgb;float 
   float r=mix(.013,.040,s*s);vec2 e=(u-n)*vec2(1.,1.9)/r;float d=length(e*vec2(.62,1.)+vec2(0.,.35)),sis=exp(-d*d*.9)*smoothstep(.22,.72,fb(u*vec2(46.,80.)+vec2(t*.1,t*.55))+.34*exp(-d*d));
   c=mix(c,vec3(1.),clamp(sis*1.25,0.,1.));o=vec4(c,1.);}`;
 class Kabartma{constructor(c){this.c=c;this.s=0;this.g=GL.ac(c,{alpha:false,preserveDrawingBuffer:true})}
-  async yukle(){const g=this.g;if(!g||this.P)return;const[a,b,m]=await Promise.all(['niagara/yer1.webp','niagara/yer2.webp','niagara/yer3.webp'].map(x=>GL.yuk(x)));this.d=[a,b,m].map(i=>GL.doku(g,i));this.P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',YerFs);this.va=g.createVertexArray()}
+  async yukle(){const g=this.g;if(!g||this.P)return;const[a,b,m]=await Promise.all(['niagara/yer1.avif','niagara/yer2.avif','niagara/yer3.avif'].map(x=>GL.yuk(x)));this.d=[a,b,m].map(i=>GL.doku(g,i));this.P=GL.prog(g,'out vec2 v;void main(){vec2 q=vec2((gl_VertexID<<1)&2,gl_VertexID&2);v=vec2(q.x,1.-q.y);gl_Position=vec4(q*2.-1.,0.,1.);}',YerFs);this.va=g.createVertexArray()}
   /* object-fit:cover ile aynı kırpma */
   bak(W,H){const r=W/H,i=1000/1900,y=this.g?(H<620?.03:H<840?.045:0):0;return r<i?[.5-.5*r/i,y,r/i,1]:[0,y+.5-.5*i/r,1,i/r]}
   ciz(t,W,H,n){const g=this.g,P=this.P;if(!P||g.isContextLost())return;const u=P.u;g.viewport(0,0,this.c.width,this.c.height);g.useProgram(P.p);g.bindVertexArray(this.va);this.d.forEach((d,i)=>{g.activeTexture(g.TEXTURE0+i);g.bindTexture(g.TEXTURE_2D,d);g.uniform1i(u['abm'[i]],i)});g.uniform1f(u.t,t);g.uniform1f(u.s,this.s);g.uniform2f(u.n,n[0],n[1]);g.uniform4f(u.k,...this.bak(W,H));g.drawArrays(g.TRIANGLES,0,3)}}

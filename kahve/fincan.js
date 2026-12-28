@@ -13,7 +13,7 @@ const BICIM={
 const Telve={
   W:4080,H:1216,w:2040,h:608,
   /* fotoğraf: solda ince tane, sağda gerçek akış izleri */
-  async yukle(){const i=await GL.yuk('kahve/telve.webp'),n=1024,c=document.createElement('canvas');c.width=n*2;c.height=n;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(i,0,0,n*2,n);const d=x.getImageData(0,0,n*2,n).data,E=this.E=new Uint8Array(n*n*4);
+  async yukle(){const i=await GL.yuk('kahve/telve.avif'),n=1024,c=document.createElement('canvas');c.width=n*2;c.height=n;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(i,0,0,n*2,n);const d=x.getImageData(0,0,n*2,n).data,E=this.E=new Uint8Array(n*n*4);
     for(let j=0;j<n;j++)for(let k=0;k<n;k++){const q=(j*n+k)*4,z=(j*n*2+k)*4;E[q]=d[z];E[q+1]=d[z+n*4];E[q+3]=255}c.width=0},
   /* biçim: noktalar (doku pikseli), hafifçe eğilip bükülür ki çizim gibi durmasın */
   hat:{},
@@ -137,7 +137,7 @@ class Fincan{
     const T=parca([[yum([[0,.10],[.62,.10],[.70,.112],[.80,.12],[1.3,.165],[1.8,.235],[2.2,.31],[2.40,.355]],6).reverse(),0],[yum([[2.40,.355],[2.438,.35],[2.43,.325],[2.2,.265],[1.8,.19],[1.42,.13],[1.33,.10],[1.30,.012],[1.24,0],[1.18,.012],[1.15,.07],[1.0,.075],[0,.075]],5).reverse(),1]]),K=parca([[[[1,0],[.5,0],[0,0]],4]]);
     const kur=([V,I])=>{const a=g.createVertexArray();g.bindVertexArray(a);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array(V),g.STATIC_DRAW);g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ELEMENT_ARRAY_BUFFER,new Uint32Array(I),g.STATIC_DRAW);[0,1,2].forEach(i=>{g.enableVertexAttribArray(i);g.vertexAttribPointer(i,3,g.FLOAT,false,36,i*12)});g.bindVertexArray(null);return{a,n:I.length}};
     this.mf=kur([V,I]);this.mt=kur(T);this.mk=kur(K)}
-  async yukle(){const g=this.g,[ta,th,kh]=await Promise.all(['tabak','tahta','fincan'].map(n=>GL.yuk('kahve/'+n+'.webp')));this.ta=GL.doku(g,ta,{mip:1});this.th=GL.doku(g,th,{mip:1});this.kh=GL.doku(g,kh,{mip:1});this.to=th.naturalWidth/th.naturalHeight;
+  async yukle(){const g=this.g,[ta,th,kh]=await Promise.all(['tabak','tahta','fincan'].map(n=>GL.yuk('kahve/'+n+'.avif')));this.ta=GL.doku(g,ta,{mip:1});this.th=GL.doku(g,th,{mip:1});this.kh=GL.doku(g,kh,{mip:1});this.to=th.naturalWidth/th.naturalHeight;
     const b=(r,x)=>{const t=GL.doku(g,null,{tekrar:1});g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE);g.texImage2D(g.TEXTURE_2D,0,g.R8,1,1,0,g.RED,g.UNSIGNED_BYTE,new Uint8Array([x]));return t};this.tl=b(0,190);this.sp=b(0,0);await Telve.yukle();
     this.gr=GL.doku(g,null,{tekrar:1});g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,1024,1024,0,g.RGBA,g.UNSIGNED_BYTE,Telve.E);this.mip(g)}
   mip(g){g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);const e=g.getExtension('EXT_texture_filter_anisotropic');if(e)g.texParameterf(g.TEXTURE_2D,e.TEXTURE_MAX_ANISOTROPY_EXT,4)}

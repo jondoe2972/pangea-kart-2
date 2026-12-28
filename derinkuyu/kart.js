@@ -3,7 +3,7 @@
 let M;
 const B=(r,m)=>`<div class="b"><b>${r}</b><p>${m}</p></div>`,H=(r,m)=>`<div class="b"><h3>${r}</h3><p>${m}</p></div>`,P=m=>`<div class="b"><p>${m}</p></div>`;
 /* tam ekran fotoğraf; u üstteki, a alttaki yazılar. Zemini zemin() fotoğrafın kendi rengiyle yumuşatır. */
-const Y=(id,ad,f,alt,u,a,et,ek='')=>[id,ad,{ek:'bel '+ek,html:`<img class="f" ${id==='kapak'?'src':'data-src'}="derinkuyu/${f}.webp" alt="${alt}"><canvas class="zm" width="4" height="8" aria-hidden="true"></canvas><div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
+const Y=(id,ad,f,alt,u,a,et,ek='')=>[id,ad,{ek:'bel '+ek,html:`<img class="f" ${id==='kapak'?'src':'data-src'}="derinkuyu/${f}.avif" alt="${alt}"><canvas class="zm" width="4" height="8" aria-hidden="true"></canvas><div class="yz"><div class="u">${u}</div><div class="a">${a}</div></div>${et?`<small class="et">${et}</small>`:''}`}];
 /* kat adı, derinlik (m): katların derinliği temsilîdir, yalnız en dip (85 m) ve yeryüzü gerçektir */
 const DER={kapak:['Yeryüzü',0],bulundu:['1. kat',8],neden:['2. kat',17],kapi:['3. kat',26],nefes:['4. kat',36],icinde:['5. kat',47],kac:['6. kat',58],kim:['7. kat',68],bosaldi:['8. kat',77],sss:['En dip',85],son:['Yeryüzü',0]};
 const L=[
@@ -19,7 +19,7 @@ Y('neden','Neden yaptılar?','neden','Derinkuyu’da, ortasında delik olan büy
   '',
   '<h2>Neden yaptılar?</h2>'+H('Saklanmak için','Yaklaşık 780 ile 1180 arasında Araplarla Bizanslılar bu bölgede sık sık savaştı. Halk, baskın olunca yerin altına iniyordu.')+H('Kapıları taştandı','Geçitler böyle yuvarlak taşlarla kapanırdı. Bir taşın ağırlığı 200 ile 500 kilo arasındaydı.'),
   'Fotoğraf: Derinkuyu’da bir taş kapı'),
-['kapi','Kapıyı kapat',{ek:'bel oyn',html:`<div id="oy" data-tut="yan"><canvas id="kc" role="img" aria-label="Kayaya oyulmuş bir oda. Solda büyük yuvarlak taş kapı, ortada meşale ışığı gelen geçit."></canvas><img id="kz" class="f" data-src="derinkuyu/ic0.webp" alt=""><div id="kt" aria-hidden="true"></div><i id="ok" class="gz" aria-hidden="true"></i></div>
+['kapi','Kapıyı kapat',{ek:'bel oyn',html:`<div id="oy" data-tut="yan"><canvas id="kc" role="img" aria-label="Kayaya oyulmuş bir oda. Solda büyük yuvarlak taş kapı, ortada meşale ışığı gelen geçit."></canvas><img id="kz" class="f" data-src="derinkuyu/ic0.avif" alt=""><div id="kt" aria-hidden="true"></div><i id="ok" class="gz" aria-hidden="true"></i></div>
 <div class="yz"><div class="u"><h2>Kapıyı kapat</h2><p>Baskın olunca bu yuvarlak taşı içeriden yuvarlar, geçidi kapatırlardı.</p></div>
 <div class="a"><p class="d0"><strong>Akıncılar geliyor. Taşı sağa çek.</strong></p><div class="d1"><p>Geçit kapandı. Işık yalnız taşın ortasındaki delikten sızıyor.</p><button class="dg" id="dd">Şimdi dışarıdan dene</button></div><p class="d2"><strong>Dışarıdasın. Taşı yana itmeyi dene.</strong></p><div class="d3"><p>Taş dışarıdan kımıldamıyor. Kapıyı yalnız içeridekiler açabilirdi.</p><button class="dg" id="yd">Yeniden oyna</button></div></div></div><p id="ko" role="status" class="gz"></p><small class="et">Canlandırma. Taşın yüzü gerçek kapının fotoğrafıdır.</small>`}],
 Y('nefes','Nasıl nefes aldılar?','baca','Kayaya oyulmuş yuvarlak bacanın dibinden gökyüzüne bakış; duvarında ayak oyukları var',
@@ -42,7 +42,7 @@ Y('bosaldi','Neden boşaldı?','bosaldi','Derinkuyu’da kapısı kapalı eski R
   '<h2>Neden boşaldı?</h2>',
   P('Derinkuyu’da yaşayan Rumlar yeraltı odalarını 20. yüzyılın başında hâlâ kullanıyordu.')+P('1923’te Türkiye ile Yunanistan nüfus değişimi yaptı. Rumlar Yunanistan’a gitti, yeraltı şehri de boş kaldı. İlçedeki bu kilise onlardan kaldı.'),
   'Fotoğraf: Derinkuyu’daki kilise'),
-['sss','Merak edilenler',{ek:'sss-s bel',html:`<img class="f" data-src="derinkuyu/sss.webp" alt=""><canvas class="zm" width="4" height="8" aria-hidden="true"></canvas><h2>Merak edilenler</h2><div class="kay sss">${[
+['sss','Merak edilenler',{ek:'sss-s bel',html:`<img class="f" data-src="derinkuyu/sss.avif" alt=""><canvas class="zm" width="4" height="8" aria-hidden="true"></canvas><h2>Merak edilenler</h2><div class="kay sss">${[
   ['Burası en derini mi?','Kapadokya’daki yeraltı şehirleri arasında en derini olarak anılır.'],
   ['Başka yeraltı şehri var mı?','Evet, Kapadokya’da çok sayıda var. Kaymaklı, Özkonak ve Mazı gezilebilenlerdendir.'],
   ['Kaymaklı’ya tüneli var mı?','İki şehri bir tünelin bağladığı anlatılır. Uzunluğu için kesin bir bilgi yok.'],
@@ -90,5 +90,5 @@ void main(){float as=en.y/en.x;vec2 q=vec2(v.x,(v.y-.5)*as);float s=y,R=as*.56,e
  gir(n){if(M)derinlik(n)},
  boyut(){if(M){zemin();derinlik(M.ku);Kapi.konum()}},
  async on(){window.M=M=this;const e=document.createElement('div');e.id='der';e.className='resimsiz';e.setAttribute('aria-hidden','true');e.innerHTML='<i></i><em><svg viewBox="0 0 26 40"><path class="ip" d="M13 0v9M13 9L5 24M13 9l8 15"/><path class="kl" d="M2 24h22q-1 9-7 10h-8q-6-1-7-10z"/><path class="kk" d="M2 24h22l-.6 2.6H2.6z"/><path class="av" d="M13 11.500c3 4 4 6.200 4 8.400a4 4 0 01-8 0c0-2.200 1-4.400 4-8.400z"/></svg><b></b><span></span></em>';this.K.append(e);
-  Kapi.bagla();GL.yuk('derinkuyu/tas.webp').then(i=>TI=i);
+  Kapi.bagla();GL.yuk('derinkuyu/tas.avif').then(i=>TI=i);
   await Promise.all([document.fonts.load('40px Oyma','ÜĞİŞğı'),document.fonts.load('500 17px Eczar','ğşİ'),document.fonts.load('700 17px Eczar','ğşİ')]).catch(()=>0);kaynakBagla(this);zemin();derinlik(this.ku)}});

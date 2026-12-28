@@ -21,7 +21,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.webp`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.avif`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -32,7 +32,7 @@ $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- Güneş'in yüksekliğini değiştir, gökkuşağını bul; sonra havalan ---- */
 const O=L[OY].m,ox=O.getContext('2d'),K=L[OY].t,U=KB.u={mod:'bekle',t:0,a:56,h:56,r:0,uc:0,bul:0,sur:0,hv:0};let W=0,H=0,gd=1;
-const resim=a=>{const i=new Image;i.src=KLS+'/'+a+'.webp';return i},yus=(a,b,x)=>yum(sin(0,1,(x-a)/(b-a))),YR=resim('yer'),GO=resim('gok'),HV=resim('hava'),DM=Array.from({length:120},(_,i)=>[rast(i),rast(i+200),.5+rast(i+400)*.9]);
+const resim=a=>{const i=new Image;i.src=KLS+'/'+a+'.avif';return i},yus=(a,b,x)=>yum(sin(0,1,(x-a)/(b-a))),YR=resim('yer'),GO=resim('gok'),HV=resim('hava'),DM=Array.from({length:120},(_,i)=>[rast(i),rast(i+200),.5+rast(i+400)*.9]);
 const GY=$('#gya'),HB=$('#havb'),UF=()=>H*.57,RR=()=>W*.40,GU=.20;
 function mod(m){U.mod=m;K.dataset.mod=m;yol.style.overflowY=m==='oyna'?'hidden':'';yol.style.touchAction=m==='oyna'?'none':''}
 function basla(){U.h=U.a=56;U.r=0;U.uc=0;U.bul=0;U.son=0;U.hv=0;HB.hidden=true;mod('oyna')}

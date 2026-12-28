@@ -1,6 +1,6 @@
 /* Sayfa geçişi: torosy. Kalın buz levhaları bir hat boyunca dikilir, birbirine yaslanır, sonra iki yana devrilir. */
 'use strict';
-const Toros=(ms=1180)=>{let g,Ps,Pz,va,dk,ct,L=null,img=null,nt;GL.yuk('baykal/catlak.webp').then(i=>img=i,()=>{});
+const Toros=(ms=1180)=>{let g,Ps,Pz,va,dk,ct,L=null,img=null,nt;GL.yuk('baykal/catlak.avif').then(i=>img=i,()=>{});
   const VS='layout(location=0)in vec3 p;layout(location=1)in vec3 n;out vec3 l,w,nn;uniform mat3 uR;uniform vec3 uO,uP;uniform vec2 uE;uniform float uY;void main(){vec3 q=uR*(p-uP)+uP+uO;l=p;w=q;nn=uR*n;float z=uE.y-q.z;gl_Position=vec4(q.x*2./uE.x,(q.y-.5)*2.*uY,(z*z-.02)/(z+3.)*.3-.0,z/uE.y);gl_Position.z=(z-.2)/(uE.y+3.)*2.*gl_Position.w-gl_Position.w;}';
   const FS=`in vec3 l,w,nn;out vec4 o;uniform mat3 uR;uniform sampler2D c,a,nz;uniform vec2 uE,en;uniform float uS,uY,uK,uA,uT;const vec3 SG=vec3(5.4,.62,.52);
    vec4 g4(vec2 q){return texture(nz,q/256.);}
@@ -36,7 +36,7 @@ const Toros=(ms=1180)=>{let g,Ps,Pz,va,dk,ct,L=null,img=null,nt;GL.yuk('baykal/c
   return async function(e,n,yon,degis){const c=$('#gecis'),o=Math.min(devicePixelRatio||1,1.6),W=Math.round(this.W*o),H=Math.round(this.H*o);
     if(!g){g=GL.ac(c,{antialias:true,depth:true,preserveDrawingBuffer:false});if(!g){degis();return}Ps=GL.prog(g,VS,FS);Pz=GL.prog(g,GL.tam,FZ);const k=kur();L=k.l;va=g.createVertexArray();g.bindVertexArray(va);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,k.v,g.STATIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,3,g.FLOAT,false,24,0);g.enableVertexAttribArray(1);g.vertexAttribPointer(1,3,g.FLOAT,false,24,12);g.bindVertexArray(null);
       const d=new Uint8Array(256*256*4);let s=11;for(let i=0;i<d.length;i++){s=(s*1103515245+12345)&0x7fffffff;d[i]=s>>16}nt=g.createTexture();g.bindTexture(g.TEXTURE_2D,nt);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,256,256,0,g.RGBA,g.UNSIGNED_BYTE,d);g.generateMipmap(g.TEXTURE_2D)}
-    if(g.isContextLost()){g=null;degis();return}if(!ct&&img)ct=GL.doku(g,img,{tekrar:1,mip:1});if(!ct){try{img=img||await GL.yuk('baykal/catlak.webp');ct=GL.doku(g,img,{tekrar:1,mip:1})}catch(h){degis();return}}
+    if(g.isContextLost()){g=null;degis();return}if(!ct&&img)ct=GL.doku(g,img,{tekrar:1,mip:1});if(!ct){try{img=img||await GL.yuk('baykal/catlak.avif');ct=GL.doku(g,img,{tekrar:1,mip:1})}catch(h){degis();return}}
     if(c.width!==W||c.height!==H){c.width=W;c.height=H}const R1=this.resim(e,o);if(dk)g.deleteTexture(dk);dk=GL.doku(g,R1);const en=W/H,FZK=1.9;
     const ciz=p=>{g.viewport(0,0,W,H);g.clearColor(0,0,0,0);g.disable(g.DEPTH_TEST);g.enable(g.BLEND);g.blendFunc(g.ONE,g.ONE_MINUS_SRC_ALPHA);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);g.activeTexture(g.TEXTURE0);g.bindTexture(g.TEXTURE_2D,dk);
       const kap=p<.485;g.useProgram(Pz.p);g.uniform1i(Pz.u.a,0);g.uniform1f(Pz.u.uK,kap?1:0);g.uniform1f(Pz.u.uY,yon);g.uniform1f(Pz.u.uG,kap?E(0,.10,p):1-E(.62,.97,p));g.uniform1f(Pz.u.uX,kap?1.25*E(.02,.42,p):1.3);g.bindVertexArray(va);g.drawArrays(g.TRIANGLES,0,3);

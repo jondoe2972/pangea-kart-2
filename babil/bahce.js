@@ -66,7 +66,7 @@ class Bahce{
  static gurultu(){const n=256,d=new Uint8Array(n*n*4),r=(a=>()=>{a=a*1664525+1013904223>>>0;return a/4294967296})(7),L=[8,16,32,64,128].map(m=>{const q=new Float32Array(m*m);for(let i=0;i<m*m;i++)q[i]=r();return[m,q]});
   const al=(i,x,y)=>{const[m,q]=L[i],f=n/m,a=x/f,b=y/f,X=a|0,Y=b|0;let u=a-X,v=b-Y;u=u*u*(3-2*u);v=v*v*(3-2*v);const X1=(X+1)%m,Y1=(Y+1)%m;return(q[Y*m+X]*(1-u)+q[Y*m+X1]*u)*(1-v)+(q[Y1*m+X]*(1-u)+q[Y1*m+X1]*u)*v};
   for(let y=0;y<n;y++)for(let x=0;x<n;x++){const i=(y*n+x)*4;d[i]=r()*256;d[i+1]=255*kis((al(1,x,y)-.5)*1.25+.5);d[i+2]=255*kis((al(0,x,y)*.42+al(1,x,y)*.27+al(2,x,y)*.17+al(3,x,y)*.09+al(4,x,y)*.05-.5)*1.7+.5);d[i+3]=r()*256}return[n,d]}
- async yukle(){if(this.hz)return;const g=this.g;if(!g)return;const[A,B,C,D,E]=await Promise.all(['kuru','yesil','harabe','veri','burgu'].map(f=>GL.yuk('babil/'+f+'.webp')));
+ async yukle(){if(this.hz)return;const g=this.g;if(!g)return;const[A,B,C,D,E]=await Promise.all(['kuru','yesil','harabe','veri','burgu'].map(f=>GL.yuk('babil/'+f+UZANTI_(f))));
   this.P=GL.prog(g,GL.tam,BG.fs);this.R=GL.prog(g,BG.pv,BG.pf);this.va=g.createVertexArray();const[n,d]=Bahce.gurultu();
   const N=GL.doku(g,null,{tekrar:1});g.pixelStorei(g.UNPACK_PREMULTIPLY_ALPHA_WEBGL,false);g.texImage2D(g.TEXTURE_2D,0,g.RGBA,n,n,0,g.RGBA,g.UNSIGNED_BYTE,d);
   g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);const VD=GL.doku(g,D);g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.BROWSER_DEFAULT_WEBGL);/* veri resmi: renk çevirisi yok */

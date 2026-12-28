@@ -26,7 +26,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -36,7 +36,7 @@ $('#kac').onclick=()=>{const k=$('#kunye');k.hidden=false;k.innerHTML=`<h2>Foto�
 $('#kapat').onclick=()=>{const k=$('#kunye');if(!k.hidden){k.hidden=true;return}if(parent!==window)parent.postMessage('kart-kapat','*');else if(history.length>1)history.back();else location.href='index.html'};
 const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>';
 /* ---- adını taşa kaz: işaretler tek tek oyulur, ışık parmağı izler ---- */
-const O=L[OY].m;let ox=O.getContext('2d');const K=L[OY].t,GR=new Image;GR.src='rosetta/granit.webp';
+const O=L[OY].m;let ox=O.getContext('2d');const K=L[OY].t,GR=new Image;GR.src='rosetta/granit.avif';
 const HARF={a:['𓄿','akbaba'],b:['𓃀','bacak'],c:['𓍿','ip'],ç:['𓍿','ip'],d:['𓂧','el'],e:['𓇋','kamış yaprağı'],f:['𓆑','boynuzlu yılan'],g:['𓎼','testi altlığı'],ğ:['𓎼','testi altlığı'],h:['𓉔','avlu'],ı:['𓇋','kamış yaprağı'],i:['𓇋','kamış yaprağı'],j:['𓆓','kobra'],k:['𓎡','sepet'],l:['𓃭','aslan'],m:['𓅓','baykuş'],n:['𓈖','su'],o:['𓍯','kement'],ö:['𓍯','kement'],p:['𓊪','tabure'],q:['𓈎','yamaç'],r:['𓂋','ağız'],s:['𓋴','katlı kumaş'],ş:['𓈙','havuz'],t:['𓏏','ekmek'],u:['𓅱','bıldırcın yavrusu'],ü:['𓅱','bıldırcın yavrusu'],v:['𓆑','boynuzlu yılan'],w:['𓅱','bıldırcın yavrusu'],y:['𓇌','çift kamış'],z:['𓊃','kapı sürgüsü']};
 const ORN=[['𓊪','p'],['𓏏','t'],['𓍯','o'],['𓃭','l'],['𓐝','m'],['𓇌','y'],['𓋴','s']].map(([g,h])=>({g,h,ad:''}));
 const U=KB.u={mod:'bekle',i:ORN,t:0,bas:-99,lx:.2,ly:.12,hx:.2,hy:.12,k:[]};let W=0,H=0,gd=1,m1,m2,hal=null;

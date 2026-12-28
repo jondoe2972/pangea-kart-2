@@ -67,7 +67,7 @@ h1{font-size:min(29cqw,14.2cqh);line-height:.74;letter-spacing:-.035em;margin:0 
 /* odadaki tek kadın */
 .odak{position:absolute;inset:0;height:43%;opacity:0;background:radial-gradient(circle at 24.6% 70%,#0b071600 0 15.5cqw,#0b071699 31cqw,#0b0716a8);-webkit-mask-image:linear-gradient(#000 92%,#0000);mask-image:linear-gradient(#000 92%,#0000)}.gor .odak{animation:odak 2.6s 1.5s ease-in-out both}@keyframes odak{to{opacity:1}}
 /* oyun */
-.oda2{background:#0d0918 url(ofis.webp) center/cover no-repeat}
+.oda2{background:#0d0918 url(ofis.avif) center/cover no-repeat}
 .once,.sonuc{background:linear-gradient(#0d091800,#0d0918f0 38%);padding-top:110px}
 .ust{left:7cqw;right:78px;text-shadow:0 1px 12px #06040d}.ust p{font-size:min(19px,2.3cqh);font-weight:700;line-height:1.32}.ust #tik{font:700 min(19cqw,9.6cqh)/.8 "Cormorant Upright",serif;font-variant-numeric:lining-nums tabular-nums;color:#c9faff;margin:0}.ust .var+small{font-size:16px;font-weight:700;margin-left:7px}#ipucu{margin-top:9px;min-height:2.7em}
 .sonuc .ikili{margin-top:14px}.sonuc .ikili button{margin:0}

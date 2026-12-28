@@ -15,7 +15,7 @@ class Dal{
     /* çizim sırası: arka yan önce; her yanda uçtan dibe */
     this.sira=[2,0,1,3].map(p=>{const s=Math.sign(this.P[p].yat),f=y=>(y.sg===s?1:0);return this.Y.filter(y=>y.p===p).sort((a,b)=>f(a)-f(b)||b.h-a.h)});
     this.sig=[];this.son=-99;if(this.g)this.kurGL()}
-  async yukle(ad='kustum/'){const[a,b,c,d]=await Promise.all(['zemin','yaprak','sap','damar'].map(n=>GL.yuk(ad+n+'.webp'))),g=this.g;this.tz=GL.doku(g,a,{mip:true});g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.MIRRORED_REPEAT);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.MIRRORED_REPEAT);
+  async yukle(ad='kustum/'){const[a,b,c,d]=await Promise.all(['zemin','yaprak','sap','damar'].map(n=>GL.yuk(ad+n+'.avif'))),g=this.g;this.tz=GL.doku(g,a,{mip:true});g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_S,g.MIRRORED_REPEAT);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_WRAP_T,g.MIRRORED_REPEAT);
     this.ty=GL.doku(g,b,{alfa:true,mip:true});g.texParameterf(g.TEXTURE_2D,g.TEXTURE_MAX_LOD,1.6);this.ts=GL.doku(g,c,{alfa:true,mip:true});this.td=GL.doku(g,d,{alfa:true,mip:true});g.texParameterf(g.TEXTURE_2D,g.TEXTURE_MAX_LOD,1);this.hazir=1}
   kurGL(){const g=this.g,izd=`uniform vec4 kam;uniform vec2 en;const float F=2600.;vec4 iz(vec3 p){float m=F/(F-p.z);vec2 q=(vec2(460.,38.)+(p.xy-vec2(460.,38.))*m-kam.xy)*kam.z;return vec4(q.x/en.x*2.,-(q.y+kam.w)/en.y*2.,0.,1.);}\n`;
     /* yaprakçık */

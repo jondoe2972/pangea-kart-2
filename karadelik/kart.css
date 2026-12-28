@@ -22,4 +22,4 @@ canvas.bh{position:absolute;inset:0;width:100%;height:100%;-webkit-touch-callout
 #sss{background:#1a0d06;--st:max(110px,min(28vw,140px))}.sss button::after{background:#000;width:16px;height:16px;border-radius:50%;box-shadow:0 0 0 2px #fff2dc,0 0 8px 3px #ff8a3c}.sss [aria-expanded=true]::after{scale:1.5}
 #liste{background:#000}#liste button{font-size:min(27px,3.4vh)}#liste [aria-current=true]{color:#ff9d52}#kaynak{background:#000}#kaynak h3{font-size:30px}
 @media(max-width:360px){#buk .dg{left:12px;gap:6px}#buk .dg .d{padding-left:11px;padding-right:11px;font-size:14px}#spag p.al{bottom:62px;left:22px;right:22px;font-size:15px}}
-#buk,#halka{background:#000 url(gok.webp) 50% 50%/cover}
+#buk,#halka{background:#000 url(gok.avif) 50% 50%/cover}

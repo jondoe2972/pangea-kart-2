@@ -68,7 +68,7 @@ class S{
   this.nI=n;g.bindVertexArray(this.va);const ib=g.createBuffer();g.bindBuffer(g.ELEMENT_ARRAY_BUFFER,ib);g.bufferData(g.ELEMENT_ARRAY_BUFFER,I,g.STATIC_DRAW);
   this.pv=g.createVertexArray();g.bindVertexArray(this.pv);this.pb=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,this.pb);this.pd=new Float32Array(1400*4);g.bufferData(g.ARRAY_BUFFER,this.pd,g.DYNAMIC_DRAW);g.enableVertexAttribArray(0);g.vertexAttribPointer(0,4,g.FLOAT,false,0,0);g.bindVertexArray(null);
   this.T=new Float32Array(N);this.s=new Float32Array(N);this.h=new Float32Array(N);this.ak=new Float32Array(N);this.bz=new Float32Array(N);this.ilk=new Float32Array(N);this.V=new Float32Array(N*4);this.tan=[];this.akis=0;this.gr=[92,-360,600,1128]}
- async yukle(){const g=this.g,[f,d,y]=await Promise.all(['sahne','derin','yer'].map(n=>GL.yuk('sfenks/'+n+'.webp')));this.tF=GL.doku(g,f);
+ async yukle(){const g=this.g,[f,d,y]=await Promise.all(['sahne','derin','yer'].map(n=>GL.yuk('sfenks/'+n+UZANTI_(n))));this.tF=GL.doku(g,f);
   g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);this.tD=GL.doku(g,d);for(const q of[g.TEXTURE_MIN_FILTER,g.TEXTURE_MAG_FILTER])g.texParameteri(g.TEXTURE_2D,q,g.NEAREST);g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.BROWSER_DEFAULT_WEBGL);
   const c=document.createElement('canvas');c.width=NX;c.height=NZ;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(y,0,0);const p=x.getImageData(0,0,NX,NZ).data;for(let i=0;i<N;i++)this.T[i]=(p[i*4]*256+p[i*4+1])/65535*24;
   for(let j=0;j<NZ;j++)for(let i=0;i<NX;i++){const k=j*NX+i;this.ilk[k]=Math.max(0,ilkY(X0+i*DX,Z0+j*DX)-this.T[k])}

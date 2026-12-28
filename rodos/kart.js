@@ -19,7 +19,7 @@ const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(k
 const rnd=n=>{const x=Math.sin(n*127.1+31.7)*43758.5453;return x-Math.floor(x)};
 /* geçiş: tunç levhalar alttan yukarı çakılır, yeşerir, sonra sökülüp düşer */
 function kes(z,yeni,e,n,W,H){const s=z.style;if(!yeni){s.setProperty('--k',(.35*kad(0,.5,e)).toFixed(3));return}s.setProperty('--k','0');s.clipPath=e<.5?'inset(0 0 100% 0)':'none'}
-const temiz=()=>{},LV=new Image();LV.src='rodos/levha.webp';
+const temiz=()=>{},LV=new Image();LV.src='rodos/levha.avif';
 function ust(c,e,n,W,H){if(e<=.004||e>=.996||!LV.naturalWidth)return;const a=W/4,R=Math.ceil(H/a)+1,q=LV.naturalHeight,y0=H-a*R+a*.35;for(let r=0;r<R;r++)for(let s=0;s<4;s++){const o=n*41+r*7.3+s*3.1,al=R-1-r,g=(al/R)*.30+rnd(o)*.055,u=kos(0,1,(e-g)/.10);if(u<=0)continue;const d=.55+(r/R)*.0+(al/R)*.0+rnd(o+2)*.13+(r/R)*.13,v=kos(0,1,(e-d)/.19);if(v>=1)continue;const x=(s+.5)*a,y=y0+(r+.5)*a+v*v*H*1.25,b=1+(1-yu(u))*.7;c.save();c.globalAlpha=Math.min(1,u*2.2);c.translate(x,y);c.rotate(v*(rnd(o+5)-.5)*2.6+(1-u)*(rnd(o+6)-.5)*.5);c.scale(b,b*(1-v*.35));const i=e<.30?0:e<.42?(rnd(o+8)<(e-.30)/.12?1:0):e<.54?(rnd(o+8)<(e-.42)/.12?2:1):2;if(v>0){c.shadowColor='#0007';c.shadowBlur=14;c.shadowOffsetY=8}c.drawImage(LV,i*q+1,1,q-2,q-2,-a/2-.6,-a/2-.6,a+1.2,a+1.2);c.restore()}}
 /* ortak iskelet: sayfalar, kaydırma, künye. Her kart kendi kes() ve ust() geçişini verir */
 const sah=$('#sahne'),yol=$('#yol'),L=[],KLS=document.currentScript.src.replace(/^.*\/([^/]+)\/kart\.js.*$/,'$1');
@@ -30,7 +30,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -42,7 +42,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 const KOYU=[2,6,8,11,13];S.forEach((s,i)=>{if(s[3]==='koyu')L[i].z.classList.add('koyu')});
 /* ---- boyunu heykelle karşılaştır ---- */
-const C=L[OY].m,c2=C.getContext('2d'),BG=new Image(),HE=new Image();BG.src='rodos/boyzemin.webp';HE.src='rodos/boy.webp';let boy=1.7,bg=1.7;
+const C=L[OY].m,c2=C.getContext('2d'),BG=new Image(),HE=new Image();BG.src='rodos/boyzemin.avif';HE.src='rodos/boy.avif';let boy=1.7,bg=1.7;
 const EK=n=>{const s=n%10,o=n%100;return n};
 function yazB(){const n=Math.round(33/boy);$('#bb').textContent=`${EK(n)} tane sen, bir heykel`;$('#by').textContent=`${n} kişi üst üste çıksa ancak heykelin başına ulaşırdı. Yanında dursan boyun ayak bileğine gelirdi. Heykel 11 katlı bir bina kadardı.`;$('#bc').textContent=boy.toFixed(2).replace('.',',')+' m'}
 $('#boy').oninput=e=>{boy=+e.target.value/100;yazB()};yazB();

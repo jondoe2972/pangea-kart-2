@@ -187,7 +187,7 @@ function silindir(o,d,uz,yr,tur,uo,n=40,m=36,bas=0){const a=abs(d[1])<.9?[0,1,0]
 
 class Dugum{
   constructor(cv){this.cv=cv;this.g=GL.ac(cv,{alpha:false,antialias:true,preserveDrawingBuffer:true});cv.addEventListener('webglcontextlost',e=>{e.preventDefault();this.hazir=false})}
-  async yukle(){if(!this.g||this.hazir)return;const g=this.g,[ah,si]=await Promise.all(['ahsap','siva'].map(a=>GL.yuk('iskender/'+a+'.webp')));if(this.hazir)return;this.sim=new Sim();
+  async yukle(){if(!this.g||this.hazir)return;const g=this.g,[ah,si]=await Promise.all(['ahsap','siva'].map(a=>GL.yuk('iskender/'+a+UZANTI_(a))));if(this.hazir)return;this.sim=new Sim();
     const bos='void main(){}',gf='in vec4 vK;in float vR;in vec3 vP,vN,vT;in vec2 vS;'+'float h3(vec2 q){q=fract(q*vec2(123.34,456.21));q+=dot(q,q+45.32);return fract(q.x*q.y);}void main(){if(vK.y>.5&&abs(vK.x)<.075+.11*h3(vec2(round(vK.z),round(vK.w)*2.+step(0.,vK.x))))discard;}';
     this.PL=GL.prog(g,LV,LF);this.PLg=GL.prog(g,LV,gf);this.PT=GL.prog(g,TV,TF);this.PK=GL.prog(g,KV,KF);this.PKg=GL.prog(g,KV,bos);
     for(const p of[this.PL,this.PT,this.PK])if(!g.getProgramParameter(p.p,g.LINK_STATUS))throw new Error('gölgelendirici');

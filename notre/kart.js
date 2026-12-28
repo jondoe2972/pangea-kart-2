@@ -24,7 +24,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.webp`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.avif`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s);if(L[s+1])L[s+1].t.querySelectorAll('img').forEach(r=>r.decode?.().catch(()=>{}))}
 }
@@ -108,7 +108,7 @@ const IS=document.createElement('canvas');IS.className='tuv';L[0].m.after(IS);co
 vec3 al(vec2 p){return texture2D(s,p).rgb;}
 void main(){vec2 f=vec2(gl_FragCoord.x,r.y-gl_FragCoord.y);vec2 u=(f-b.xy)/b.zw;vec3 c=al(u);vec2 d=(u-o)*vec2(1.,2.1667);float g=exp(-dot(d,d)*4.2);float h=fract(sin(dot(f,vec2(12.98,78.2)))*43758.5);vec3 t=vec3(0.);vec2 a=(o-u)/22.*.8;vec2 p=u+a*h;float k=1.;for(int i=0;i<22;i++){vec3 q=al(p);vec2 e=(p-o)*vec2(1.,2.1667);t+=q*q*k*exp(-dot(e,e)*7.);k*=.95;p+=a;}
 vec3 z=c*(.34+1.25*g*w)+t*.105*w;z=mix(z,vec3(.047,.035,.078),smoothstep(.62,.8,u.y)*.55);gl_FragColor=vec4(z,1.);}`,(g,u)=>g.uniform1i(u.s,0));
-let SG=[.5,.42],SY=null,BT=0;if(GL)GL.doku(0,'notre/kapak.webp');dokun(0,(x,y)=>{ses();const[X,Y,sw,sh]=sap(yol.clientWidth,yol.clientHeight);SY=[(x-X(0))/sw,(y-Y(0))/sh,performance.now()];[262,392,523,784].forEach((f,i)=>nota(f,.04,1.6,i*.09))});
+let SG=[.5,.42],SY=null,BT=0;if(GL)GL.doku(0,'notre/kapak.avif');dokun(0,(x,y)=>{ses();const[X,Y,sw,sh]=sap(yol.clientWidth,yol.clientHeight);SY=[(x-X(0))/sw,(y-Y(0))/sh,performance.now()];[262,392,523,784].forEach((f,i)=>nota(f,.04,1.6,i*.09))});
 function isikCiz(t){if(!GL||!GL.hz)return;BT=BT||t;const W=yol.clientWidth,H=yol.clientHeight,d=Math.min(1.5,devicePixelRatio||1),[w,h]=boyut(IS,W,H,d),q=t*.00035,g=GL.g,[X,Y,sw,sh]=sap(W,H);let hx=.5+.34*Math.sin(q*1.3),hy=.38+.2*Math.sin(q*2.1+1.2);if(RM){hx=.5;hy=.38}if(SY){const k=sin(0,1,1-(t-SY[2]-2600)/1800);hx+=(SY[0]-hx)*k;hy+=(SY[1]-hy)*k}SG[0]+=(hx-SG[0])*.07;SG[1]+=(hy-SG[1])*.07;g.viewport(0,0,w,h);g.uniform2f(GL.u.r,w,h);g.uniform2f(GL.u.o,SG[0],SG[1]);g.uniform4f(GL.u.b,X(0)*d,Y(0)*d,sw*d,sh*d);g.uniform1f(GL.u.w,sin(0,1,(t-BT)/1400));g.drawArrays(g.TRIANGLE_STRIP,0,4)}
 /* yangın: kıvılcımlar */
 const KV=document.createElement('canvas');KV.className='tuv';L[6].m.after(KV);const KP=Array.from({length:RM?0:70},(_,i)=>({f:rast(i*3+1),x:rast(i*5+2),h:.5+rast(i*7+3),b:.7+rast(i*11+4)*1.6}));

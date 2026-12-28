@@ -1,7 +1,7 @@
 'use strict';
 const AK=['ozcekim','Curiosity'];
 Kur('mars','M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9zM3 12l9 9 9-9M9 12l3 9 3-9',[
-['kapak','Mars',{html:`<img id="kure" src="mars/kure.webp" alt="Mars, bütün küre"><h1>MARS</h1><p>Adını onun göğünde açılan paraşüte yaz.</p>`}],
+['kapak','Mars',{html:`<img id="kure" src="mars/kure.avif" alt="Mars, bütün küre"><h1>MARS</h1><p>Adını onun göğünde açılan paraşüte yaz.</p>`}],
 ['par','Adın paraşütte',{html:`<canvas id="pc" role="img" aria-label="Mars göğünde açılan, adınla desenlenmiş paraşüt"></canvas>
 <form id="pf" autocomplete="off"><h2>Adın paraşütte</h2><canvas id="pd" aria-hidden="true"></canvas><input id="pa" maxlength="26" placeholder="Adın" aria-label="Adın" enterkeyhint="go" autocapitalize="words" spellcheck="false"><p id="pu" role="status">NASA da 2021'de böyle gizli bir söz yazdı.</p><button class="d" id="pb" type="submit">Paraşütü aç</button></form>
 <div id="po" hidden><div id="ph" role="status"></div><p id="pt"></p><div id="pz" hidden><button class="d" id="pp">Şifreli afişini al</button><button class="i" id="py">Başka ad yaz</button></div></div>`}],

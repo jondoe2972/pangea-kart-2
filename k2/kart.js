@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Bulutların üstünde K2 (kapak)", "Muhammadbinmasood, Wikimedia Commons, CC BY-SA 4.0"], ["Buz dokusu (kapaktaki harfler)", "Adha65, Wikimedia Commons, CC BY-SA 3.0"], ["Montgomerie’nin çizimi, 1856", "Thomas Montgomerie (1830-1878), Wikimedia Commons, kamu malı"], ["Concordia’dan K2", "Sallahuddin shah, Wikimedia Commons, CC BY-SA 4.0"], ["K2, akşam ışığı", "Çeken bilinmiyor, Wikimedia Commons, CC BY 2.0"], ["İkinci kamp", "Adha65, Wikimedia Commons, CC BY-SA 3.0"], ["Darboğaz’ın üstündeki buz", "Rolf Zemp, Wikimedia Commons, CC BY-SA 3.0"], ["Son metreler", "Adha65, Wikimedia Commons, CC BY-SA 3.0"], ["Zirve, 1954", "Achille Compagnoni, Wikimedia Commons, kamu malı"], ["Üçüncü kampta gün doğumu", "Adha65, Wikimedia Commons, CC BY-SA 3.0"], ["Dağın gölgesi", "Adha65, Wikimedia Commons, CC BY-SA 3.0"], ["Muhammed Ali Sadpara zirvede", "Rao Ahmad, Wikimedia Commons, CC BY-SA 4.0"], ["Omuzda yürüyen dağcı", "Adha65, Wikimedia Commons, CC BY-SA 3.0"], ["Zirvede dinlenen dağcı", "Adha65, Wikimedia Commons, CC BY-SA 3.0"]],OY=5,NOT='';
 const S=[
-['kapak','<h1 aria-label="K2"><span class="tam"><img src="k2/g_harf.webp" alt=""><img src="k2/g_on.webp" alt=""></span></h1><div class="alt"><p>Dünyanın en yüksek ikinci dağı, tırmanması Everest’ten çok daha zor.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1 aria-label="K2"><span class="tam"><img src="k2/g_harf.avif" alt=""><img src="k2/g_on.avif" alt=""></span></h1><div class="alt"><p>Dünyanın en yüksek ikinci dağı, tırmanması Everest’ten çok daha zor.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['ad','<h2>Adı bir harita notu</h2><p>1856’da bir İngiliz subayı uzaktan iki zirve gördü ve <b>bu çizimi yaptı</b>. Birine K1, ötekine K2 yazdı. K, Karakurum dağları demek.</p><p>K1’in yerel adı bulundu, haritaya o yazıldı. K2’nin adı hiç değişmedi.</p>','u',''],
 ['zor','<h2>Kolay tarafı yok</h2><p>Everest’ten yalnız 238 metre alçak. Ama <b>her yanı dik</b>, havası da daha sert.</p><p>2023 yazına kadar yaklaşık 800 kişi zirveye çıktı, 96 kişi hayatını kaybetti. <b>Sekiz çıkışa bir ölüm</b> düşüyor.</p>','a',''],
 ['kamp','<h2>Çadırın yanı uçurum</h2><p>Zirve yolunda dört kamp kurulur. Düz yer yok, çadırlar <b>kaya çıkıntılarına</b> sıkıştırılır.</p><p>Gece rüzgâr çadırı uçurmasın diye her şey iplerle dağa bağlanır.</p>','u',''],
@@ -36,7 +36,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -48,7 +48,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- son sekiz metre: halka dolunca bir adım. Erken basarsan nefesin yetmez ---- */
-const C=L[OY].m,c2=C.getContext('2d'),BG=new Image();BG.src='k2/oyun.webp';
+const C=L[OY].m,c2=C.getContext('2d'),BG=new Image();BG.src='k2/oyun.avif';
 const YN=$('#yn'),yaz=t=>{$('#ps').innerHTML=t},ILK=$('#ps').textContent,MT=$('#mt'),SUR=2150;
 let hal=0,ad_=0,t0=0,ts=0,hata=-9e9,yak=1.55,ac=null,gec_=0;
 const nefes=(iyi,s=.9)=>{try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume?.();const n=ac.sampleRate*s|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(Math.sin(i/n*Math.PI),1.6);const q=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();f.type='bandpass';f.frequency.setValueAtTime(iyi?620:1300,ac.currentTime);f.frequency.linearRampToValueAtTime(iyi?360:700,ac.currentTime+s);f.Q.value=1.1;g.gain.value=.3;q.buffer=b;q.connect(f);f.connect(g);g.connect(ac.destination);q.start()}catch(_){}};

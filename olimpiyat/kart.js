@@ -21,7 +21,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.webp`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src){l.m.src=`${KLS}/${l.f}.avif`;l.m.decode?.().catch(()=>{})}const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s);if(L[s+1])L[s+1].t.querySelectorAll('img').forEach(r=>r.decode?.().catch(()=>{}))}
 }
@@ -52,7 +52,7 @@ const K=L[OY].t,C=L[OY].m,U=KB.u={mod:'bekle',d:0,v:0,t:0,p:0},SU=$('#sure'),KA=
 const tuv=i=>{const c=document.createElement('canvas');c.className='tuv';L[i].m.after(c);return c};
 const CV=tuv(OY),x_=CV.getContext('2d'),YOLU=192;
 const mod=m=>{U.mod=m;K.dataset.mod=m;const o=m==='oyna';yol.style.overflowY=o?'hidden':'';yol.style.touchAction=o?'none':'';if(o)KB.git(OY)};
-const resim=(s,f)=>{const m=new Image;m.onload=()=>f(m);m.src='olimpiyat/'+s+'.webp';return m};
+const resim=(s,f)=>{const m=new Image;m.onload=()=>f(m);m.src='olimpiyat/'+s+'.avif';return m};
 /* vazodaki koşucu: gövde, iki kol, iki bacak. ölçüler 950 birimlik çizimden */
 const PR={
  b1:[[540,650],[560,560],[612,480],[700,520],[800,600],[795,650],[770,680],[700,680],[620,680]],
@@ -104,7 +104,7 @@ const C0=tuv(0),V=gl_(C0,`uniform vec2 r;uniform vec4 b;uniform float s,z;unifor
 void main(){vec2 f=vec2(gl_FragCoord.x,r.y-gl_FragCoord.y),u=(f-b.xy)/b.zw;vec3 c=texture2D(t0,u).rgb;float X=230.+u.x*1250.,Y=u.y*2708.3;
 if(Y<1400.){float P=1.96,h0=asin(clamp((X-960.)/905.,-1.,1.))-s,a=texture2D(t2,u).r;h0=mod(h0+1.3,P)-1.3;for(int i=0;i<2;i++){float h=h0-(i==0?0.:P);if(h>-1.5){float w=sin(z*6.2+h*3.6),q=(Y+w*7.-270.)/1020.,x=960.+905.*sin(h)+w*13.*max(0.,q-.45);vec2 k=vec2((x-60.)/1660.,q);if(k.x>0.&&k.x<1.&&q>0.&&q<1.){vec4 m=texture2D(t1,k);c=c*(1.-m.a*a)+m.rgb*a;}}}}
 gl_FragColor=vec4(c,1.);}`,(g,u)=>{g.uniform1i(u.t0,0);g.uniform1i(u.t1,1);g.uniform1i(u.t2,2)});
-if(V){V.doku(0,'olimpiyat/temiz.webp');V.doku(1,'olimpiyat/kosu.webp',0,1);V.doku(2,'olimpiyat/pano.webp')}
+if(V){V.doku(0,'olimpiyat/temiz.avif');V.doku(1,'olimpiyat/kosu.avif',0,1);V.doku(2,'olimpiyat/pano.avif')}
 function kapakCiz(t){if(!V||V.hz<3){C0.style.display='none';return}C0.style.display='';const W=yol.clientWidth,H=yol.clientHeight,d=Math.min(2,devicePixelRatio||1),[w,h]=boyut(C0,W,H,d),[X,Y,sw,sh]=sap(W,H),g=V.g,u=V.u,s=RM?0:Math.max(0,t-KT-900)/1000;g.viewport(0,0,w,h);g.uniform2f(u.r,w,h);g.uniform4f(u.b,X(0)*d,Y(0)*d,sw*d,sh*d);g.uniform1f(u.s,s*s/(s+1.2)*.42);g.uniform1f(u.z,s*Math.min(1,s));g.drawArrays(g.TRIANGLE_STRIP,0,4)}
 let KT=performance.now(),ON=0;
 hazir=i=>{if(i!==OY&&U.mod!=='bekle')mod('bekle')};mod('bekle');

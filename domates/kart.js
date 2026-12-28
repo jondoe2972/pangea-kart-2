@@ -1,7 +1,7 @@
 'use strict';
 const $=(s,e=document)=>e.querySelector(s),FOT=[["Domates, üstten (kapak ve geçiş)", "Dmitry Makeev, Wikimedia Commons, CC BY-SA 4.0"], ["Domates, alttan (geçiş)", "Dmitry Makeev, Wikimedia Commons, CC BY-SA 4.0"], ["Domates, saplı (geçiş)", "Dmitry Makeev, Wikimedia Commons, CC BY-SA 4.0"], ["Yabani domates ve bir el", "Oscar Alejandro Morales Juárez, iNaturalist, CC BY-SA 4.0"], ["Koyu renkli domatesler", "Eric Polk, Wikimedia Commons, CC BY-SA 4.0"], ["Dilimli turuncu domatesler", "Nskjnv, Wikimedia Commons, CC BY 4.0"], ["Bahçede olgunlaşan domatesler", "Andrea, iNaturalist, CC BY 4.0"], ["Kırmızı domatesler", "Dmitry Makeev, Wikimedia Commons, CC BY-SA 4.0"], ["Solmaya başlayan domates bitkisi", "zebedeugalinha, iNaturalist, CC BY 4.0"], ["Domates çiçeği", "capacoscar, iNaturalist, CC BY 4.0"], ["Uzay istasyonunda süzülen domatesler", "NASA"], ["Uzayda kaybolup bulunan domates", "NASA"], ["Altı domates", "Dmitry Makeev, Wikimedia Commons, CC BY-SA 4.0"], ["Luksor’da kuruyan domatesler", "ksjaw, Wikimedia Commons, CC BY-SA 4.0"], ["Margherita pizza", "ノボホショコロトソ, Wikimedia Commons, CC BY 4.0"], ["Farklı domates çeşitleri", "I'm the author, Wikimedia Commons, kamu malı"], ["Yabani domates bitkisi", "Cody Hinchliff, iNaturalist, CC BY 4.0"]],OY=6,NOT='Ses sayfasındaki tıkırtıları biz canlandırdık. Sayıları araştırmadan aldık: susuz bitki saatte yaklaşık 35, sulanmış bitki saatte birden az ses çıkarıyor.';
 const S=[
-['kapak','<h1 aria-label="Domates"><span>D<img src="domates/t1.webp" alt=""></span><span>ma</span><span>tes</span></h1><div class="alt"><p>Bir zamanlar Avrupa’nın zehirli sanıp yemediği, bugün ise dünyanın neredeyse her mutfağında bulunan meyvedir.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
+['kapak','<h1 aria-label="Domates"><span>D<img src="domates/t1.avif" alt=""></span><span>ma</span><span>tes</span></h1><div class="alt"><p>Bir zamanlar Avrupa’nın zehirli sanıp yemediği, bugün ise dünyanın neredeyse her mutfağında bulunan meyvedir.</p><button id="kaydir" data-git="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-7 7 7"/></svg>Yukarı kaydır</button></div>','x',''],
 ['ata','<h2>Atası bezelye kadardı</h2><p>Yabani domates Peru, Ekvador ve Şili’de hâlâ yetişiyor. Meyvesi <b>bir bezelye tanesi</b> kadar küçük.</p><p>Meksika’daki çiftçiler onu yüzlerce yıl boyunca seçe seçe büyüttü. Aztekler ona ksitomatl diyordu. Domates adı da buradan geldi.</p>','a',''],
 ['zehir','<h2>Avrupa onu zehirli sandı</h2><p>Domates 1500’lerde gemilerle Avrupa’ya geldi. Zehirli bir bitkiye benzediği için pek çok kişi <b>yemeye korktu.</b></p><p>Floransa’daki zenginler onu uzun süre yalnız masa süsü olarak kullandı.</p>','a',''],
 ['altin','<h2>İtalyanlar ona altın elma dedi</h2><p>Bir İtalyan bilgin 1500’lerde ona bu adı verdi. O dönemde bilinen domateslerin arasında sarı olanlar da vardı.</p><p>İtalyanca adı bugün hâlâ <b>pomodoro,</b> yani altın elmadır.</p>','a',''],
@@ -18,7 +18,7 @@ const S=[
 ['bitis','<h2>Hepsi bu küçük meyveden geldi</h2><p>Salça, ketçap ve menemen Güney Amerika’daki bu minik kırmızı tanelerle başladı. Yabani domates <b>bugün hâlâ orada</b> büyüyor.</p><div class="ikili"><button data-git="6">Sesi dinle</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: dört sıra hâlinde gerçek domatesler yuvarlanır, arkalarında yeni sayfa kalır */
-const TM=['t1','t2','t3'].map(a=>{const i=new Image();i.src=`domates/${a}.webp`;return i}),SI=4,GC=[.26,0,.34,.12];
+const TM=['t1','t2','t3'].map(a=>{const i=new Image();i.src=`domates/${a}.avif`;return i}),SI=4,GC=[.26,0,.34,.12];
 function sira(i,e,W,H){const D=H*.355,u=kos(0,1,(e-GC[i])/(1-.34)),y=i%2?-1:1,x=-D*.62+(W+D*1.24)*u;return{D,y,x:y>0?x:W-x,cy:(i+.5)*H/SI}}
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;if(e<=.001){s.clipPath='inset(0 0 100% 0)';return}if(e>=.999){s.clipPath='none';return}let p='';for(let i=0;i<SI;i++){const r=sira(i,e,W,H),a=r.y>0?0:Math.max(0,r.x),b=r.y>0?Math.min(W,r.x):W;if(b>a)p+=`M${a} ${Math.floor(i*H/SI)-1}H${b}V${Math.ceil((i+1)*H/SI)+1}H${a}Z`}s.clipPath=p?`path("${p}")`:'inset(0 0 100% 0)'}
 const temiz=()=>{};
@@ -33,7 +33,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -45,7 +45,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- ses: susuz bitki tıkırdar, sulanmış bitki neredeyse susar ---- */
-const C=L[OY].m,c2=C.getContext('2d'),RS=['susuz','sulu'].map(a=>{const i=new Image();i.src=`domates/${a}.webp`;return i}),SU=10000;
+const C=L[OY].m,c2=C.getContext('2d'),RS=['susuz','sulu'].map(a=>{const i=new Image();i.src=`domates/${a}.avif`;return i}),SU=10000;
 let kip=0,gc=1,bas_=0,say=0,ZA=[],VU=[],ac=null,on='';
 const GV=[[.455,.10],[.47,.16],[.475,.22],[.47,.28],[.46,.35],[.455,.42],[.47,.50],[.62,.13],[.60,.30],[.30,.22],[.36,.45],[.72,.33]];
 function tik(){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();const n=ac.currentTime,N=Math.floor(ac.sampleRate*.035),b=ac.createBuffer(1,N,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<N;i++)d[i]=(Math.random()*2-1)*Math.exp(-i/(N*.10));const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=1500+Math.random()*1500;f.Q.value=3;g.gain.value=1.1;s.connect(f).connect(g).connect(ac.destination);s.start(n)}catch(e){}}

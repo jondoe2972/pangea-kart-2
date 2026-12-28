@@ -16,7 +16,7 @@ const S=[
 ['bitis','<h2>Söz kaldı</h2><p>Sarayı, ordusu, parası yoktu. Elinde yalnız konuştuğu dil vardı ve o dil <b>700 yıldır</b> onu taşıyor.</p><div class="ikili"><button data-git="4">Kelimeleri çöz</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: el yazması satırları sağdan sola yazılır, arkasından yeni sayfa gelir */
-const TAU=Math.PI*2,ST=new Image();ST.src='yunus/satir.webp';const SA=13;
+const TAU=Math.PI*2,ST=new Image();ST.src='yunus/satir.avif';const SA=13;
 const on_=(i,e,W)=>{const d=i/SA*.46,u=kos(0,1,(e-.02-d)/.48);return W*(1.03-1.66*(u<.5?2*u*u:1-2*(1-u)*(1-u)))};
 function kes(z,yeni,e,n,W,H){const s=z.style;s.setProperty('--k','0');if(!yeni)return;if(e>.985){s.clipPath='none';return}let p='';for(let i=0;i<SA;i++){const x=Math.max(0,on_(i,e,W)+3);if(x<W)p+=`M${x.toFixed(1)} ${(i*H/SA-.5).toFixed(1)}H${W}V${((i+1)*H/SA+.5).toFixed(1)}H${x.toFixed(1)}Z`}s.clipPath=p?`path("${p}")`:'inset(0 0 100% 0)'}
 const temiz=()=>{};
@@ -30,7 +30,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -42,7 +42,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- eski kelimeyi çöz ---- */
-const C=L[OY].m,c2=C.getContext('2d'),KG=new Image();KG.src='yunus/kagit.webp';let on='',sno=0;
+const C=L[OY].m,c2=C.getContext('2d'),KG=new Image();KG.src='yunus/kagit.avif';let on='',sno=0;
 const SZ=[['Çıktım erik dalına,<br><u>anda</u> yedim üzümü.','orada',['orada','o an'],'“Anda” burada “orada” demek. Türkçede “bunda” da “burada” anlamına gelirdi.'],
 ['Söz ola <u>ağulu</u> aşı<br>bal ile yağ ede bir söz.','zehirli',['ağır','zehirli'],'“Ağu” zehir demekti. Güzel bir söz, zehirli yemeği bile bala çevirir.'],
 ['<u>Keleci</u> bilen kişinin<br>yüzünü ağ ede bir söz.','Söz',['Söz','Yol'],'“Keleci” söz demekti. Söz söylemeyi bilenin yüzü ak olur.'],

@@ -21,7 +21,7 @@ void main(){vec2 q=(v*2.-1.)*vec2(ek.x/ek.y,1.);q.y+=ofs;vec3 d=normalize(sz*oda
    e*=gol*.985+.015;float ince=clamp(abs(d.y)*9.,.0,1.);float A=1.-pow(1.-h.a,1./max(abs(d.y)*2.2,.12));A*=smoothstep(0.,.012,abs(d.y)+.004);c=mix(c,e,clamp(A,0.,1.));}}
  c=1.-exp(-c*1.55);c=pow(clamp(c,0.,1.),vec3(1./2.2));c+=(h1(v*ek)-.5)/255.;o=vec4(c*(1.-soluk),1.);}`);
     g.bindVertexArray(g.createVertexArray());this.hazir=0}
-  async yukle(){const g=this.g,[a,b]=await Promise.all([GL.yuk('saturn/bulut.webp'),GL.yuk('saturn/halka.png')]);this.tb=GL.doku(g,a,{mip:1,tekrar:1});this.th=GL.doku(g,b,{mip:1});this.hazir=1}
+  async yukle(){const g=this.g,[a,b]=await Promise.all([GL.yuk('saturn/bulut.avif'),GL.yuk('saturn/halka.png')]);this.tb=GL.doku(g,a,{mip:1,tekrar:1});this.th=GL.doku(g,b,{mip:1});this.hazir=1}
   boy(w,h,o){this.c.width=Math.round(w*o);this.c.height=Math.round(h*o)}
   /* B: halka eğimi (derece), az: bakış yönü, u: uzaklık, od: odak, yan: ekranda yatırma, gun: güneş yönü */
   ciz(o){const g=this.g,P=this.P,r=Math.PI/180;if(!this.hazir)return;const B=o.B*r,a=(o.az||0)*r,z0=[Math.cos(B)*Math.sin(a),Math.sin(B),Math.cos(B)*Math.cos(a)],cam=o.cam||z0.map(v=>v*o.u),hd=o.hedef||[0,0,0];let z=hd.map((v,i)=>v-cam[i]);const n=v=>{const m=Math.hypot(...v)||1;return v.map(q=>q/m)},x=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];z=n(z);let X=n(x(z,[0,1,0])),Y=x(X,z);const y=(o.yan||0)*r,c=Math.cos(y),s=Math.sin(y);const X2=X.map((v,i)=>v*c+Y[i]*s),Y2=Y.map((v,i)=>v*c-X[i]*s);

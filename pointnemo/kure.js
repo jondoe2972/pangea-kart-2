@@ -39,7 +39,7 @@ void main(){vec2 q=vec2(gl_FragCoord.x/o1-pj.x,gl_FragCoord.y/o1-(en.y-pj.y));ve
   c=mix(c,s,ka);}
  c=1.-exp(-c*1.6);c=pow(c,vec3(.86));c+=(h(vec3(gl_FragCoord.xy,1.))-.5)/255.;o=vec4(c,1.);}`;
 class Kure{constructor(c,u){this.c=c;this.u=u;this.bu=.8}
-  async kur(A){if(this.va||this.yok)return;const[h,b]=await Promise.all([GL.yuk(A+'doku.webp'),GL.yuk(A+'bulut.webp')]);const g=this.g=GL.ac(this.c,{preserveDrawingBuffer:true});
+  async kur(A){if(this.va||this.yok)return;const[h,b]=await Promise.all([GL.yuk(A+'doku.avif'),GL.yuk(A+'bulut.avif')]);const g=this.g=GL.ac(this.c,{preserveDrawingBuffer:true});
     if(!g||g.getParameter(g.MAX_TEXTURE_SIZE)<4096){this.yok=1;const al=(i,w)=>{const c=document.createElement('canvas');c.width=w;c.height=w/2;const x=c.getContext('2d',{willReadFrequently:true});x.drawImage(i,0,0,w,w/2);return x.getImageData(0,0,w,w/2).data};this.h2=al(h,1440);this.b2=al(b,720);return}
     this.H=h;this.B=b;this.gkur();this.c.addEventListener('webglcontextlost',e=>e.preventDefault());this.c.addEventListener('webglcontextrestored',()=>this.gkur())}
   gkur(){const g=this.g;this.P=GL.prog(g,GL.tam,KFS);this.va=g.createVertexArray();const o={mip:1,tekrar:1};this.d1=GL.doku(g,this.H,o);this.d2=GL.doku(g,this.B,o)}

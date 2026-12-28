@@ -16,7 +16,7 @@ const S=[
 ['bitis','<h2>Bir kralın korkusu geride kaldı</h2><p>Kaşyapa burayı kardeşinden saklanmak için yaptırdı. Bugün aynı kayaya her yıl <b>yüz binlerce insan</b> tırmanıyor.</p><div class="ikili"><button data-git="7">Yağmur yağdır</button><button data-git="0">Başa dön</button><button id="kac">Fotoğraflar</button></div>','a','']];
 const kos=(a,b,x)=>Math.min(b,Math.max(a,x)),yu=x=>x*x*(3-2*x),kad=(a,b,x)=>yu(kos(0,1,(x-a)/(b-a)));
 /* geçiş: eski sıva parça parça dökülür, altından yeni sayfa çıkar */
-const TAU=Math.PI*2,SV=new Image();SV.src='sigiriya/siva.webp';
+const TAU=Math.PI*2,SV=new Image();SV.src='sigiriya/siva.avif';
 const NX=5,NY=9,RS=(a,b)=>{const s=Math.sin(a*127.1+b*311.7)*43758.5453;return s-Math.floor(s)},KN=[];
 {const N=(i,j)=>[(i+(i>0&&i<NX?(RS(i,j)-.5)*.74:0))/NX,(j+(j>0&&j<NY?(RS(j+9,i+4)-.5)*.74:0))/NY],ar=(a,b,s)=>{const L=[];for(let q=1;q<4;q++){const u=q/4,d=(RS(s,q)-.5)*.055;L.push([a[0]+(b[0]-a[0])*u+(b[1]-a[1])*d*2,a[1]+(b[1]-a[1])*u-(b[0]-a[0])*d*2])}return L};
  const Y={},ke=(i,j,k,l)=>{const s=`${i},${j},${k},${l}`;return Y[s]||(Y[s]=ar(N(i,j),N(k,l),i*7+j*13+k*3+l*5))};
@@ -34,7 +34,7 @@ const KB=window.KB={p:-1,git(i,yumusak){yol.scrollTo({top:i*yol.clientHeight,beh
 const sin=(a,b,x)=>Math.min(b,Math.max(a,x)),rast=n=>{const s=Math.sin(n*127.1+31.7)*43758.5453;return s-Math.floor(s)},yum=x=>x*x*(3-2*x);let son=-1,hazir=()=>{};
 function ciz(){
   const H=yol.clientHeight,W=yol.clientWidth,p=yol.scrollTop/H;if(p===KB.p)return;KB.p=p;const n=Math.floor(p+1e-4),e=sin(0,1,p-n),g=e>.001;
-  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.webp`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
+  L.forEach((l,i)=>{if(Math.abs(i-p)<2.2&&i!==OY&&!l.m.src)l.m.src=`${KLS}/${l.f}.avif`;const ac=i===n||i===n+1&&g;l.z.style.visibility=ac?'visible':'hidden';if(!ac)return;const y=i===n+1;l.z.style.zIndex=y?40:20-i;l.z.style.clipPath=l.z.style.transform='none';l.z.style.opacity=1;if(g)kes(l.z,y,e,n,W,H)});
   gec.hidden=!g;if(g){const d=Math.min(1.5,devicePixelRatio||1);if(gec.width!==Math.round(W*d)||gec.height!==Math.round(H*d)){gec.width=Math.round(W*d);gec.height=Math.round(H*d)}kx.setTransform(d,0,0,d,0,0);kx.clearRect(0,0,W,H);ust(kx,e,n,W,H)}else L[n].z.style.setProperty('--k',0);
   const s=Math.round(p);if(s!==son){son=s;L.forEach((l,i)=>{l.z.classList.toggle('on',i===s);l.t.inert=i!==s});hazir(s)}
 }
@@ -46,7 +46,7 @@ const OK_='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5M5 12l7-
 /* ---- ortak ---- */
 S.forEach((s,i)=>{if(s[3])L[i].z.classList.add(s[3])});
 /* ---- yağmur yağdır, fıskiyeler yükselsin ---- */
-const C=L[OY].m,c2=C.getContext('2d'),MZ=new Image();MZ.src='sigiriya/manzara.webp';
+const C=L[OY].m,c2=C.getContext('2d'),MZ=new Image();MZ.src='sigiriya/manzara.avif';
 const M=$('#yagdir');let ya=0,yg=0,su=0,on='',za=0,ne=0,yn=-1;const DM=[],FS=[],HL=[];
 const YZ=['Parmağını düğmede tut ve bahçeye yağmur yağdır.','Yağmur havuzda toplanıyor. Su yükseldikçe kanala basınç yapıyor.','Fıskiyeleri çalıştıran şey yalnız bu basınç. Motor da pompa da yok.','Yağmur durunca su iner ve fıskiyeler söner. İstersen yeniden dene.'];
 const yaz=i=>{if(i===yn)return;yn=i;$('#ys').textContent=YZ[i]};
