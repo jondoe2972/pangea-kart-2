@@ -1,0 +1,1 @@
+window.PK={"02-kapi.webp":"mysore-sarayi/p1.avif","03-gunduz.webp":"mysore-sarayi/p2.avif","04-fil.webp":"mysore-sarayi/p3.avif","05-salon.webp":"mysore-sarayi/p4.avif"};dispatchEvent(new Event('pakgel'))

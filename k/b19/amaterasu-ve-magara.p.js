@@ -1,0 +1,1 @@
+window.PK={"02-magara.webp":"amaterasu-ve-magara/p1.avif","03-resim.webp":"amaterasu-ve-magara/p2.avif","04-ayna.webp":"amaterasu-ve-magara/p3.avif","05-horoz.webp":"amaterasu-ve-magara/p4.avif","06-ise.webp":"amaterasu-ve-magara/p5.avif","07-kagura.webp":"amaterasu-ve-magara/p6.avif","08-gundogumu.webp":"amaterasu-ve-magara/p7.avif"};dispatchEvent(new Event('pakgel'))

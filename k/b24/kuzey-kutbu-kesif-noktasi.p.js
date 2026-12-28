@@ -1,0 +1,1 @@
+window.PK={"02-derin.webp":"kuzey-kutbu-kesif-noktasi/p1.avif","03-peary.webp":"kuzey-kutbu-kesif-noktasi/p2.avif","04-henson.webp":"kuzey-kutbu-kesif-noktasi/p3.avif","05-norge.webp":"kuzey-kutbu-kesif-noktasi/p4.avif","06-gunes.webp":"kuzey-kutbu-kesif-noktasi/p5.avif","07-gemi.webp":"kuzey-kutbu-kesif-noktasi/p6.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-agac.webp":"karakurum/p1.avif","03-at.webp":"karakurum/p2.avif","04-ogeday.webp":"karakurum/p3.avif","05-kaplumbaga.webp":"karakurum/p4.avif","06-vadi.webp":"karakurum/p5.avif"};dispatchEvent(new Event('pakgel'))

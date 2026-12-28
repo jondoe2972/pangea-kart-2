@@ -1,0 +1,1 @@
+window.PK={"02-dalga.webp":"polinezya-okyanus-gocu/p1.avif","03-yildiz.webp":"polinezya-okyanus-gocu/p2.avif","04-kano.webp":"polinezya-okyanus-gocu/p3.avif","05-patates.webp":"polinezya-okyanus-gocu/p4.avif","06-yelken.webp":"polinezya-okyanus-gocu/p5.avif","07-ada.webp":"polinezya-okyanus-gocu/p6.avif"};dispatchEvent(new Event('pakgel'))

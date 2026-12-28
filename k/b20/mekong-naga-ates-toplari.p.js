@@ -1,0 +1,1 @@
+window.PK={"02-irmak.webp":"mekong-naga-ates-toplari/p1.avif","03-naga.webp":"mekong-naga-ates-toplari/p2.avif","04-gece.webp":"mekong-naga-ates-toplari/p3.avif","05-merdiven.webp":"mekong-naga-ates-toplari/p4.avif","06-tekne.webp":"mekong-naga-ates-toplari/p5.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-dunya.webp":"orta-cag/p1.avif","03-gozluk.webp":"orta-cag/p2.avif","04-hamam.webp":"orta-cag/p3.avif","05-domuz.webp":"orta-cag/p4.avif","06-veba.webp":"orta-cag/p5.avif","07-universite.webp":"orta-cag/p6.avif"};dispatchEvent(new Event('pakgel'))

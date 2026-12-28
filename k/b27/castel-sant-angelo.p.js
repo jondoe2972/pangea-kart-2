@@ -1,0 +1,1 @@
+window.PK={"02-hadrian.webp":"castel-sant-angelo/p1.avif","03-gecit.webp":"castel-sant-angelo/p2.avif","04-papa.webp":"castel-sant-angelo/p3.avif","05-kale.webp":"castel-sant-angelo/p4.avif","06-kapak.webp":"castel-sant-angelo/p5.avif"};dispatchEvent(new Event('pakgel'))

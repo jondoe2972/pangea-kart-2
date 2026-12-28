@@ -1,0 +1,1 @@
+window.PK={"02-kanal.webp":"mohenjo-daro/p1.avif","03-muhur.webp":"mohenjo-daro/p2.avif","04-havuz.webp":"mohenjo-daro/p3.avif","05-kiz.webp":"mohenjo-daro/p4.avif","06-rahip.webp":"mohenjo-daro/p5.avif","07-sokak.webp":"mohenjo-daro/p6.avif"};dispatchEvent(new Event('pakgel'))

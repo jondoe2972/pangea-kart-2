@@ -1,0 +1,1 @@
+window.PK={"02-ispanak.webp":"kinoa/p1.avif","03-tane.webp":"kinoa/p2.avif","04-yer.webp":"kinoa/p3.avif","05-tarla.webp":"kinoa/p4.avif","06-salata.webp":"kinoa/p5.avif"};dispatchEvent(new Event('pakgel'))

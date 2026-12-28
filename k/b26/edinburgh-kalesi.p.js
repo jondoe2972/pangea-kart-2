@@ -1,0 +1,1 @@
+window.PK={"02-saat.webp":"edinburgh-kalesi/p1.avif","03-top.webp":"edinburgh-kalesi/p2.avif","04-tas.webp":"edinburgh-kalesi/p3.avif","05-tac.webp":"edinburgh-kalesi/p4.avif","06-kilise.webp":"edinburgh-kalesi/p5.avif"};dispatchEvent(new Event('pakgel'))

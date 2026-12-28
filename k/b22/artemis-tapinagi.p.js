@@ -1,0 +1,1 @@
+window.PK={"02-cizim.webp":"artemis-tapinagi/p1.avif","03-ates.webp":"artemis-tapinagi/p2.avif","04-iskender.webp":"artemis-tapinagi/p3.avif","05-heykel.webp":"artemis-tapinagi/p4.avif","06-kaide.webp":"artemis-tapinagi/p5.avif","07-sutun.webp":"artemis-tapinagi/p6.avif"};dispatchEvent(new Event('pakgel'))

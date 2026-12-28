@@ -1,0 +1,1 @@
+window.PK={"02-traian.webp":"roma-imparatorlugu/p1.avif","03-yol.webp":"roma-imparatorlugu/p2.avif","04-pantheon.webp":"roma-imparatorlugu/p3.avif","05-cocuk.webp":"roma-imparatorlugu/p4.avif","06-latin.webp":"roma-imparatorlugu/p5.avif","07-kemer.webp":"roma-imparatorlugu/p6.avif"};dispatchEvent(new Event('pakgel'))

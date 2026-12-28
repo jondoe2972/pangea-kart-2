@@ -1,0 +1,1 @@
+window.PK={"02-kiyi.webp":"sardalya-kosusu/p1.avif","03-yunus.webp":"sardalya-kosusu/p2.avif","04-top.webp":"sardalya-kosusu/p3.avif","05-sumsuk.webp":"sardalya-kosusu/p4.avif","06-kopekbaligi.webp":"sardalya-kosusu/p5.avif","07-ag.webp":"sardalya-kosusu/p6.avif"};dispatchEvent(new Event('pakgel'))

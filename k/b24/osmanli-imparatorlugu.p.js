@@ -1,0 +1,1 @@
+window.PK={"02-padisah.webp":"osmanli-imparatorlugu/p1.avif","03-mutfak.webp":"osmanli-imparatorlugu/p2.avif","04-kahve.webp":"osmanli-imparatorlugu/p3.avif","05-mehter.webp":"osmanli-imparatorlugu/p4.avif","06-sinan.webp":"osmanli-imparatorlugu/p5.avif","07-tugra.webp":"osmanli-imparatorlugu/p6.avif"};dispatchEvent(new Event('pakgel'))

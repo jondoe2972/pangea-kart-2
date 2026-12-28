@@ -1,0 +1,1 @@
+window.PK={"03-sarmasik.webp":"karabiber/p1.avif","04-ramses.webp":"karabiber/p2.avif","05-iri.webp":"karabiber/p3.avif","06-tane.webp":"karabiber/p4.avif","07-calicut.webp":"karabiber/p5.avif","08-marco.webp":"karabiber/p6.avif","09-alice.webp":"karabiber/p7.avif","10-pazar.webp":"karabiber/p8.avif"};dispatchEvent(new Event('pakgel'))

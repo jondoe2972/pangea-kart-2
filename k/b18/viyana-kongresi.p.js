@@ -1,0 +1,1 @@
+window.PK={"02-karikatur.webp":"viyana-kongresi/p1.avif","03-vals.webp":"viyana-kongresi/p2.avif","04-peynir.webp":"viyana-kongresi/p3.avif","05-talleyrand.webp":"viyana-kongresi/p4.avif","06-waterloo.webp":"viyana-kongresi/p5.avif","07-belge.webp":"viyana-kongresi/p6.avif"};dispatchEvent(new Event('pakgel'))

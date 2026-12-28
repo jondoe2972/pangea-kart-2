@@ -1,0 +1,1 @@
+window.PK={"02-gemi.webp":"stoacilik/p1.avif","03-stoa.webp":"stoacilik/p2.avif","04-epiktetos.webp":"stoacilik/p3.avif","05-savas.webp":"stoacilik/p4.avif","06-zenon.webp":"stoacilik/p5.avif"};dispatchEvent(new Event('pakgel'))

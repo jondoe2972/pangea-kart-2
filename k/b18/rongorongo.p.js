@@ -1,0 +1,1 @@
+window.PK={"02-tablet.webp":"rongorongo/p1.avif","03-tablet.webp":"rongorongo/p2.avif","04-tablet.webp":"rongorongo/p3.avif","05-isaret.webp":"rongorongo/p4.avif","06-dis.webp":"rongorongo/p5.avif","07-ada.webp":"rongorongo/p6.avif","08-balik.webp":"rongorongo/p7.avif","09-tablet2.webp":"rongorongo/p8.avif","10-moai.webp":"rongorongo/p9.avif"};dispatchEvent(new Event('pakgel'))

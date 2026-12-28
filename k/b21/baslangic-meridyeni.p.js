@@ -1,0 +1,1 @@
+window.PK={"02-gemi.webp":"baslangic-meridyeni/p1.avif","03-gozlemevi.webp":"baslangic-meridyeni/p2.avif","04-paris.webp":"baslangic-meridyeni/p3.avif","05-cizgi.webp":"baslangic-meridyeni/p4.avif","06-top.webp":"baslangic-meridyeni/p5.avif","07-lazer.webp":"baslangic-meridyeni/p6.avif"};dispatchEvent(new Event('pakgel'))

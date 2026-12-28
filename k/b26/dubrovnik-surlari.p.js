@@ -1,0 +1,1 @@
+window.PK={"02-sur.webp":"dubrovnik-surlari/p1.avif","03-karantina.webp":"dubrovnik-surlari/p2.avif","04-cadde.webp":"dubrovnik-surlari/p3.avif","05-cati.webp":"dubrovnik-surlari/p4.avif","06-kale.webp":"dubrovnik-surlari/p5.avif"};dispatchEvent(new Event('pakgel'))

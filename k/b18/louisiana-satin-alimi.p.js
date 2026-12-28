@@ -1,0 +1,1 @@
+window.PK={"02-orleans.webp":"louisiana-satin-alimi/p1.avif","03-harita.webp":"louisiana-satin-alimi/p2.avif","04-napolyon.webp":"louisiana-satin-alimi/p3.avif","05-haiti.webp":"louisiana-satin-alimi/p4.avif","06-bizon.webp":"louisiana-satin-alimi/p5.avif","07-lewis.webp":"louisiana-satin-alimi/p6.avif"};dispatchEvent(new Event('pakgel'))

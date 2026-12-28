@@ -1,0 +1,1 @@
+window.PK={"02-dag.webp":"bisutun-yaziti/p1.avif","03-kabartma.webp":"bisutun-yaziti/p2.avif","04-yakin.webp":"bisutun-yaziti/p3.avif","05-cikinti.webp":"bisutun-yaziti/p4.avif","06-ucurum.webp":"bisutun-yaziti/p5.avif","07-civi.webp":"bisutun-yaziti/p6.avif"};dispatchEvent(new Event('pakgel'))

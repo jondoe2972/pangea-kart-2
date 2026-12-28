@@ -1,0 +1,1 @@
+window.PK={"02-delik.webp":"aloe-vera/p1.avif","03-jel.webp":"aloe-vera/p2.avif","04-kedi.webp":"aloe-vera/p3.avif","05-cicek.webp":"aloe-vera/p4.avif","06-agac.webp":"aloe-vera/p5.avif","07-cit.webp":"aloe-vera/p6.avif"};dispatchEvent(new Event('pakgel'))

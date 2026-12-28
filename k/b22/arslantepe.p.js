@@ -1,0 +1,1 @@
+window.PK={"02-kilic.webp":"arslantepe/p1.avif","03-muhur.webp":"arslantepe/p2.avif","04-resim.webp":"arslantepe/p3.avif","05-aslan.webp":"arslantepe/p4.avif","06-hoyuk.webp":"arslantepe/p5.avif"};dispatchEvent(new Event('pakgel'))

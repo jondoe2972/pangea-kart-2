@@ -1,0 +1,1 @@
+window.PK={"02-picot.webp":"sykes-picot-anlasmasi/p1.avif","03-harita.webp":"sykes-picot-anlasmasi/p2.avif","04-isyan.webp":"sykes-picot-anlasmasi/p3.avif","05-izvestiya.webp":"sykes-picot-anlasmasi/p4.avif","06-faysal.webp":"sykes-picot-anlasmasi/p5.avif","07-sam.webp":"sykes-picot-anlasmasi/p6.avif"};dispatchEvent(new Event('pakgel'))

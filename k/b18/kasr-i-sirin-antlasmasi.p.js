@@ -1,0 +1,1 @@
+window.PK={"02-murad.webp":"kasr-i-sirin-antlasmasi/p1.avif","03-kosk.webp":"kasr-i-sirin-antlasmasi/p2.avif","04-sofra.webp":"kasr-i-sirin-antlasmasi/p3.avif","05-sinir.webp":"kasr-i-sirin-antlasmasi/p4.avif","06-daglar.webp":"kasr-i-sirin-antlasmasi/p5.avif","07-saray.webp":"kasr-i-sirin-antlasmasi/p6.avif"};dispatchEvent(new Event('pakgel'))

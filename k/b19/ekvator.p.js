@@ -1,0 +1,1 @@
+window.PK={"02-dunya.webp":"ekvator/p1.avif","03-kenya.webp":"ekvator/p2.avif","04-cayambe.webp":"ekvator/p3.avif","05-gunbatimi.webp":"ekvator/p4.avif","06-gemi.webp":"ekvator/p5.avif","07-anit.webp":"ekvator/p6.avif"};dispatchEvent(new Event('pakgel'))

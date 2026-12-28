@@ -1,0 +1,1 @@
+window.PK={"02-kalkan.webp":"guney-atlantik-anomalisi/p1.avif","03-hubble.webp":"guney-atlantik-anomalisi/p2.avif","04-astronot.webp":"guney-atlantik-anomalisi/p3.avif","05-cekirdek.webp":"guney-atlantik-anomalisi/p4.avif","06-isik.webp":"guney-atlantik-anomalisi/p5.avif","07-harita.webp":"guney-atlantik-anomalisi/p6.avif"};dispatchEvent(new Event('pakgel'))

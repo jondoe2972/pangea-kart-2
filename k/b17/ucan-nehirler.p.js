@@ -1,0 +1,1 @@
+window.PK={"02-nehir.webp":"ucan-nehirler/p1.avif","03-agac.webp":"ucan-nehirler/p2.avif","04-uzay.webp":"ucan-nehirler/p3.avif","05-and.webp":"ucan-nehirler/p4.avif","06-selale.webp":"ucan-nehirler/p5.avif","07-kesik.webp":"ucan-nehirler/p6.avif","08-yaprak.webp":"ucan-nehirler/p7.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-yol.webp":"trans-alaska-boru-hatti/p1.avif","03-zikzak.webp":"trans-alaska-boru-hatti/p2.avif","04-ayak.webp":"trans-alaska-boru-hatti/p3.avif","05-kizak.webp":"trans-alaska-boru-hatti/p4.avif","06-geyik.webp":"trans-alaska-boru-hatti/p5.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-maske.webp":"miken/p1.avif","03-kapi.webp":"miken/p2.avif","04-atreus.webp":"miken/p3.avif","05-tablet.webp":"miken/p4.avif","06-mezar.webp":"miken/p5.avif","07-tepe.webp":"miken/p6.avif"};dispatchEvent(new Event('pakgel'))

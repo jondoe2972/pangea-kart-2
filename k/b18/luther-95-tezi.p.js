@@ -1,0 +1,1 @@
+window.PK={"02-kagit.webp":"luther-95-tezi/p1.avif","03-kapi.webp":"luther-95-tezi/p2.avif","04-tezler.webp":"luther-95-tezi/p3.avif","05-worms.webp":"luther-95-tezi/p4.avif","06-wartburg.webp":"luther-95-tezi/p5.avif","07-luther.webp":"luther-95-tezi/p6.avif"};dispatchEvent(new Event('pakgel'))

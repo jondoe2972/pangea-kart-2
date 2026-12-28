@@ -1,0 +1,1 @@
+window.PK={"02-napolyon.webp":"brandenburg-kapisi/p1.avif","03-atlar.webp":"brandenburg-kapisi/p2.avif","04-duvar.webp":"brandenburg-kapisi/p3.avif","05-kalabalik.webp":"brandenburg-kapisi/p4.avif","06-gece.webp":"brandenburg-kapisi/p5.avif"};dispatchEvent(new Event('pakgel'))

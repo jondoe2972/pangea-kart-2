@@ -1,0 +1,1 @@
+window.PK={"03-coban.webp":"romulus-ve-remus/p1.avif","04-sunak.webp":"romulus-ve-remus/p2.avif","05-sunak.webp":"romulus-ve-remus/p3.avif","06-siena.webp":"romulus-ve-remus/p4.avif","07-palatin.webp":"romulus-ve-remus/p5.avif","08-kurt2.webp":"romulus-ve-remus/p6.avif","09-kurt.webp":"romulus-ve-remus/p7.avif"};dispatchEvent(new Event('pakgel'))

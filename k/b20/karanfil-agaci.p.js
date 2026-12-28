@@ -1,0 +1,1 @@
+window.PK={"02-tomurcuk.webp":"karanfil-agaci/p1.avif","03-ternate.webp":"karanfil-agaci/p2.avif","04-gemi.webp":"karanfil-agaci/p3.avif","05-harita.webp":"karanfil-agaci/p4.avif","06-kurutma.webp":"karanfil-agaci/p5.avif","07-tane.webp":"karanfil-agaci/p6.avif"};dispatchEvent(new Event('pakgel'))

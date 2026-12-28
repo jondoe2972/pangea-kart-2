@@ -1,0 +1,1 @@
+window.PK={"02-harita.webp":"beringia/p1.avif","03-mamut.webp":"beringia/p2.avif","04-at.webp":"beringia/p3.avif","05-iz.webp":"beringia/p4.avif","06-uc.webp":"beringia/p5.avif","07-bogaz.webp":"beringia/p6.avif","08-koy.webp":"beringia/p7.avif"};dispatchEvent(new Event('pakgel'))

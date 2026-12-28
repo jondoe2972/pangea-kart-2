@@ -1,0 +1,1 @@
+window.PK={"02-vapur.webp":"etezyen-lodos-poyraz-sistemi/p1.avif","03-soba.webp":"etezyen-lodos-poyraz-sistemi/p2.avif","04-poyraz.webp":"etezyen-lodos-poyraz-sistemi/p3.avif","05-degirmen.webp":"etezyen-lodos-poyraz-sistemi/p4.avif","06-kule.webp":"etezyen-lodos-poyraz-sistemi/p5.avif","07-turbin.webp":"etezyen-lodos-poyraz-sistemi/p6.avif"};dispatchEvent(new Event('pakgel'))

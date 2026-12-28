@@ -1,0 +1,1 @@
+window.PK={"02-yaban.webp":"tarim-devrimi/p1.avif","03-siyez.webp":"tarim-devrimi/p2.avif","04-koyun.webp":"tarim-devrimi/p3.avif","05-ogutme.webp":"tarim-devrimi/p4.avif","06-catal.webp":"tarim-devrimi/p5.avif","07-pirinc.webp":"tarim-devrimi/p6.avif","08-tarla.webp":"tarim-devrimi/p7.avif"};dispatchEvent(new Event('pakgel'))

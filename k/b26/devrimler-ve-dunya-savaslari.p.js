@@ -1,0 +1,1 @@
+window.PK={"02-araba.webp":"devrimler-ve-dunya-savaslari/p1.avif","03-noel.webp":"devrimler-ve-dunya-savaslari/p2.avif","04-kadin.webp":"devrimler-ve-dunya-savaslari/p3.avif","05-cikarma.webp":"devrimler-ve-dunya-savaslari/p4.avif","06-kubbe.webp":"devrimler-ve-dunya-savaslari/p5.avif","07-bm.webp":"devrimler-ve-dunya-savaslari/p6.avif"};dispatchEvent(new Event('pakgel'))

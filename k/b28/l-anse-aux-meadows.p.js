@@ -1,0 +1,1 @@
+window.PK={"02-kiyi.webp":"l-anse-aux-meadows/p1.avif","03-tepe.webp":"l-anse-aux-meadows/p2.avif","04-agirlik.webp":"l-anse-aux-meadows/p3.avif","05-gemi.webp":"l-anse-aux-meadows/p4.avif"};dispatchEvent(new Event('pakgel'))

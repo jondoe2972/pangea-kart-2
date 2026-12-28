@@ -1,0 +1,1 @@
+window.PK={"02-harita.webp":"tarcin/p1.avif","03-usta.webp":"tarcin/p2.avif","04-iki.webp":"tarcin/p3.avif","05-agac.webp":"tarcin/p4.avif","06-corek.webp":"tarcin/p5.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-inek.webp":"roma-forumu/p1.avif","03-sat\u00fcrn.webp":"roma-forumu/p2.avif","04-vesta.webp":"roma-forumu/p3.avif","05-sezar.webp":"roma-forumu/p4.avif","06-meclis.webp":"roma-forumu/p5.avif","07-titus.webp":"roma-forumu/p6.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-sayi.webp":"sumer-akad-ve-babil/p1.avif","03-sikayet.webp":"sumer-akad-ve-babil/p2.avif","04-yazi.webp":"sumer-akad-ve-babil/p3.avif","05-bira.webp":"sumer-akad-ve-babil/p4.avif","06-sargon.webp":"sumer-akad-ve-babil/p5.avif","07-iste.webp":"sumer-akad-ve-babil/p6.avif"};dispatchEvent(new Event('pakgel'))

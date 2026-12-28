@@ -1,0 +1,1 @@
+window.PK={"02-kemer.webp":"kurtuba-ulu-camii/p1.avif","03-salon.webp":"kurtuba-ulu-camii/p2.avif","04-kapak.webp":"kurtuba-ulu-camii/p3.avif","05-mihrap.webp":"kurtuba-ulu-camii/p4.avif","06-katedral.webp":"kurtuba-ulu-camii/p5.avif","07-avlu.webp":"kurtuba-ulu-camii/p6.avif"};dispatchEvent(new Event('pakgel'))

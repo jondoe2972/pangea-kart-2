@@ -1,0 +1,1 @@
+window.PK={"02-yazit.webp":"yunan-alfabesi/p1.avif","03-gortyn.webp":"yunan-alfabesi/p2.avif","04-testi.webp":"yunan-alfabesi/p3.avif","05-nestor.webp":"yunan-alfabesi/p4.avif","06-papirus.webp":"yunan-alfabesi/p5.avif","07-tabela.webp":"yunan-alfabesi/p6.avif"};dispatchEvent(new Event('pakgel'))

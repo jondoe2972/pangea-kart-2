@@ -1,0 +1,1 @@
+window.PK={"02-pencere.webp":"vestfalya-barisi/p1.avif","03-savas.webp":"vestfalya-barisi/p2.avif","04-munster.webp":"vestfalya-barisi/p3.avif","05-haber.webp":"vestfalya-barisi/p4.avif","06-yemin.webp":"vestfalya-barisi/p5.avif","07-solen.webp":"vestfalya-barisi/p6.avif"};dispatchEvent(new Event('pakgel'))

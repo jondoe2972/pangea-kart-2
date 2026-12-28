@@ -1,0 +1,1 @@
+window.PK={"02-isci.webp":"tuz-yuruyusu/p1.avif","03-gandhi.webp":"tuz-yuruyusu/p2.avif","04-asram.webp":"tuz-yuruyusu/p3.avif","05-dandi.webp":"tuz-yuruyusu/p4.avif","06-tuz.webp":"tuz-yuruyusu/p5.avif","07-naidu.webp":"tuz-yuruyusu/p6.avif","08-son.webp":"tuz-yuruyusu/p7.avif"};dispatchEvent(new Event('pakgel'))

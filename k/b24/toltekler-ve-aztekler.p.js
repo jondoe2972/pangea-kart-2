@@ -1,0 +1,1 @@
+window.PK={"02-sehir.webp":"toltekler-ve-aztekler/p1.avif","03-kakao.webp":"toltekler-ve-aztekler/p2.avif","04-bahce.webp":"toltekler-ve-aztekler/p3.avif","05-ay.webp":"toltekler-ve-aztekler/p4.avif","06-tula.webp":"toltekler-ve-aztekler/p5.avif","07-top.webp":"toltekler-ve-aztekler/p6.avif"};dispatchEvent(new Event('pakgel'))

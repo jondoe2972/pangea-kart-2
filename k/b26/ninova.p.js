@@ -1,0 +1,1 @@
+window.PK={"02-tablet.webp":"ninova/p1.avif","03-tufan.webp":"ninova/p2.avif","04-boga.webp":"ninova/p3.avif","05-aslan.webp":"ninova/p4.avif","06-kapi.webp":"ninova/p5.avif"};dispatchEvent(new Event('pakgel'))

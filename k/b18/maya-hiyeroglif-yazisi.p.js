@@ -1,0 +1,1 @@
+window.PK={"02-stuk.webp":"maya-hiyeroglif-yazisi/p1.avif","03-dresden.webp":"maya-hiyeroglif-yazisi/p2.avif","04-dresden.webp":"maya-hiyeroglif-yazisi/p3.avif","05-kakao.webp":"maya-hiyeroglif-yazisi/p4.avif","06-merdiven.webp":"maya-hiyeroglif-yazisi/p5.avif","07-palenque.webp":"maya-hiyeroglif-yazisi/p6.avif"};dispatchEvent(new Event('pakgel'))

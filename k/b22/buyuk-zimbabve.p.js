@@ -1,0 +1,1 @@
+window.PK={"02-duvar.webp":"buyuk-zimbabve/p1.avif","03-tepe.webp":"buyuk-zimbabve/p2.avif","04-kus.webp":"buyuk-zimbabve/p3.avif","05-kule.webp":"buyuk-zimbabve/p4.avif","06-hava.webp":"buyuk-zimbabve/p5.avif","07-koridor.webp":"buyuk-zimbabve/p6.avif"};dispatchEvent(new Event('pakgel'))

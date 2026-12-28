@@ -1,0 +1,1 @@
+window.PK={"02-raylar.webp":"hohensalzburg-kalesi/p1.avif","03-tren.webp":"hohensalzburg-kalesi/p2.avif","04-leo.webp":"hohensalzburg-kalesi/p3.avif","05-uzak.webp":"hohensalzburg-kalesi/p4.avif"};dispatchEvent(new Event('pakgel'))

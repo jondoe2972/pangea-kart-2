@@ -1,0 +1,1 @@
+window.PK={"02-cam.webp":"kehribar-yolu/p1.avif","03-kehribar.webp":"kehribar-yolu/p2.avif","04-taki.webp":"kehribar-yolu/p3.avif","05-kiyi.webp":"kehribar-yolu/p4.avif","06-bocek.webp":"kehribar-yolu/p5.avif","07-oda.webp":"kehribar-yolu/p6.avif"};dispatchEvent(new Event('pakgel'))

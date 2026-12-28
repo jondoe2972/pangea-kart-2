@@ -1,0 +1,1 @@
+window.PK={"02-ozanlar.webp":"kalevala-ve-sampo/p1.avif","03-lonnrot.webp":"kalevala-ve-sampo/p2.avif","04-dovme.webp":"kalevala-ve-sampo/p3.avif","05-sampo.webp":"kalevala-ve-sampo/p4.avif","06-kantele.webp":"kalevala-ve-sampo/p5.avif","07-kullervo.webp":"kalevala-ve-sampo/p6.avif","08-gol.webp":"kalevala-ve-sampo/p7.avif"};dispatchEvent(new Event('pakgel'))

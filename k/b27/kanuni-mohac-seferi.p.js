@@ -1,0 +1,1 @@
+window.PK={"02-suleyman.webp":"kanuni-mohac-seferi/p1.avif","03-yeniceri.webp":"kanuni-mohac-seferi/p2.avif","04-lajos.webp":"kanuni-mohac-seferi/p3.avif","05-zigetvar.webp":"kanuni-mohac-seferi/p4.avif","06-buda.webp":"kanuni-mohac-seferi/p5.avif"};dispatchEvent(new Event('pakgel'))

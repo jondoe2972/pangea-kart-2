@@ -1,0 +1,1 @@
+window.PK={"02-duvar.webp":"mogao-magaralari/p1.avif","03-wang.webp":"mogao-magaralari/p2.avif","04-elmas.webp":"mogao-magaralari/p3.avif","05-yazma.webp":"mogao-magaralari/p4.avif","06-gol.webp":"mogao-magaralari/p5.avif"};dispatchEvent(new Event('pakgel'))

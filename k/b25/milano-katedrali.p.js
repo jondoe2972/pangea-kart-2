@@ -1,0 +1,1 @@
+window.PK={"02-cati.webp":"milano-katedrali/p1.avif","03-kanal.webp":"milano-katedrali/p2.avif","04-meryem.webp":"milano-katedrali/p3.avif","05-heykel.webp":"milano-katedrali/p4.avif","06-cam.webp":"milano-katedrali/p5.avif"};dispatchEvent(new Event('pakgel'))

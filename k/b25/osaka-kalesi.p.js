@@ -1,0 +1,1 @@
+window.PK={"02-kapak.webp":"osaka-kalesi/p1.avif","03-zirh.webp":"osaka-kalesi/p2.avif","04-tas.webp":"osaka-kalesi/p3.avif","05-kusatma.webp":"osaka-kalesi/p4.avif","06-kiraz.webp":"osaka-kalesi/p5.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-halka.webp":"sogan/p1.avif","03-kesik.webp":"sogan/p2.avif","04-dilim.webp":"sogan/p3.avif","05-dilim.webp":"sogan/p4.avif","06-kat.webp":"sogan/p5.avif","07-zar.webp":"sogan/p6.avif","08-misir.webp":"sogan/p7.avif","09-cicek.webp":"sogan/p8.avif","10-mor.webp":"sogan/p9.avif","11-kavur.webp":"sogan/p10.avif"};dispatchEvent(new Event('pakgel'))

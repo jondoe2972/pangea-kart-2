@@ -1,0 +1,1 @@
+window.PK={"02-semsiye.webp":"beyaz-yilan-efsanesi/p1.avif","03-opera.webp":"beyaz-yilan-efsanesi/p2.avif","04-pagoda.webp":"beyaz-yilan-efsanesi/p3.avif","05-eski.webp":"beyaz-yilan-efsanesi/p4.avif","06-kopru.webp":"beyaz-yilan-efsanesi/p5.avif","07-gol.webp":"beyaz-yilan-efsanesi/p6.avif"};dispatchEvent(new Event('pakgel'))

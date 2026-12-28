@@ -1,0 +1,1 @@
+window.PK={"02-collier.webp":"delphi-kahini/p1.avif","03-hazine.webp":"delphi-kahini/p2.avif","04-kup.webp":"delphi-kahini/p3.avif","05-tholos.webp":"delphi-kahini/p4.avif","06-tapinak.webp":"delphi-kahini/p5.avif","07-arabaci.webp":"delphi-kahini/p6.avif","08-tiyatro.webp":"delphi-kahini/p7.avif","09-manzara.webp":"delphi-kahini/p8.avif"};dispatchEvent(new Event('pakgel'))

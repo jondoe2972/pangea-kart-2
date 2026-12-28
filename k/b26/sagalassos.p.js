@@ -1,0 +1,1 @@
+window.PK={"02-agora.webp":"sagalassos/p1.avif","03-sehir.webp":"sagalassos/p2.avif","04-hadrian.webp":"sagalassos/p3.avif","05-kizlar.webp":"sagalassos/p4.avif","06-anit.webp":"sagalassos/p5.avif"};dispatchEvent(new Event('pakgel'))

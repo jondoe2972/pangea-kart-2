@@ -1,0 +1,1 @@
+window.PK={"02-avci.webp":"kis-sarayi-ve-ermitaj/p1.avif","03-saat.webp":"kis-sarayi-ve-ermitaj/p2.avif","04-katerina.webp":"kis-sarayi-ve-ermitaj/p3.avif","05-baskin.webp":"kis-sarayi-ve-ermitaj/p4.avif","06-hava.webp":"kis-sarayi-ve-ermitaj/p5.avif"};dispatchEvent(new Event('pakgel'))

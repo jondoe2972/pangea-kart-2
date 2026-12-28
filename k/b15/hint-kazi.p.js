@@ -1,0 +1,1 @@
+window.PK={"02-yuruyen.webp":"hint-kazi/p1.avif","03-everest.webp":"hint-kazi/p2.avif","04-makalu.webp":"hint-kazi/p3.avif","05-ucan.webp":"hint-kazi/p4.avif","06-vadi.webp":"hint-kazi/p5.avif","07-surucan.webp":"hint-kazi/p6.avif","08-buzgol.webp":"hint-kazi/p7.avif","09-inen.webp":"hint-kazi/p8.avif"};dispatchEvent(new Event('pakgel'))

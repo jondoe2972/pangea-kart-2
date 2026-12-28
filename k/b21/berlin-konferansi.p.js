@@ -1,0 +1,1 @@
+window.PK={"02-masa.webp":"berlin-konferansi/p1.avif","03-harita.webp":"berlin-konferansi/p2.avif","04-leopold.webp":"berlin-konferansi/p3.avif","05-kaucuk.webp":"berlin-konferansi/p4.avif","06-adwa.webp":"berlin-konferansi/p5.avif","07-harita.webp":"berlin-konferansi/p6.avif"};dispatchEvent(new Event('pakgel'))

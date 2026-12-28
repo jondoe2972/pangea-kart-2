@@ -1,0 +1,1 @@
+window.PK={"02-liman.webp":"museion-ve-buyuk-kutuphane/p1.avif","03-ptolemaios.webp":"museion-ve-buyuk-kutuphane/p2.avif","04-eratosthenes.webp":"museion-ve-buyuk-kutuphane/p3.avif","05-tomar.webp":"museion-ve-buyuk-kutuphane/p4.avif","06-yangin.webp":"museion-ve-buyuk-kutuphane/p5.avif","07-yeni.webp":"museion-ve-buyuk-kutuphane/p6.avif"};dispatchEvent(new Event('pakgel'))

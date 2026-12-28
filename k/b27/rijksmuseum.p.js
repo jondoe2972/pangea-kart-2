@@ -1,0 +1,1 @@
+window.PK={"02-gece.webp":"rijksmuseum/p1.avif","03-ev.webp":"rijksmuseum/p2.avif","04-bina.webp":"rijksmuseum/p3.avif","05-sut.webp":"rijksmuseum/p4.avif","06-yakin.webp":"rijksmuseum/p5.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-dalga.webp":"kamakura-buyuk-budasi/p1.avif","03-yuz.webp":"kamakura-buyuk-budasi/p2.avif","04-arka.webp":"kamakura-buyuk-budasi/p3.avif","05-sahil.webp":"kamakura-buyuk-budasi/p4.avif","06-tren.webp":"kamakura-buyuk-budasi/p5.avif"};dispatchEvent(new Event('pakgel'))

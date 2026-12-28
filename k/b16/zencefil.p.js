@@ -1,0 +1,1 @@
+window.PK={"02-kano.webp":"zencefil/p1.avif","03-kesit.webp":"zencefil/p2.avif","04-kralice.webp":"zencefil/p3.avif","05-ev.webp":"zencefil/p4.avif","06-cicek.webp":"zencefil/p5.avif"};dispatchEvent(new Event('pakgel'))

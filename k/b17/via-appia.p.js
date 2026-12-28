@@ -1,0 +1,1 @@
+window.PK={"02-tas.webp":"via-appia/p1.avif","03-sutun.webp":"via-appia/p2.avif","04-mezar.webp":"via-appia/p3.avif","05-spartakus.webp":"via-appia/p4.avif","06-katakomp.webp":"via-appia/p5.avif","07-kapi2.webp":"via-appia/p6.avif","08-mil.webp":"via-appia/p7.avif"};dispatchEvent(new Event('pakgel'))

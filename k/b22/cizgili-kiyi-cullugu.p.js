@@ -1,0 +1,1 @@
+window.PK={"02-ucus.webp":"cizgili-kiyi-cullugu/p1.avif","03-okyanus.webp":"cizgili-kiyi-cullugu/p2.avif","04-gaga.webp":"cizgili-kiyi-cullugu/p3.avif","05-camur.webp":"cizgili-kiyi-cullugu/p4.avif","06-suru.webp":"cizgili-kiyi-cullugu/p5.avif","07-kus.webp":"cizgili-kiyi-cullugu/p6.avif"};dispatchEvent(new Event('pakgel'))

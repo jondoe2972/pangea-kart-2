@@ -1,0 +1,1 @@
+window.PK={"02-kayik.webp":"deniz-anasi-sedna/p1.avif","03-fok.webp":"deniz-anasi-sedna/p2.avif","04-mors.webp":"deniz-anasi-sedna/p3.avif","05-balina.webp":"deniz-anasi-sedna/p4.avif","06-buz.webp":"deniz-anasi-sedna/p5.avif","07-gezegen.webp":"deniz-anasi-sedna/p6.avif","08-heykel.webp":"deniz-anasi-sedna/p7.avif"};dispatchEvent(new Event('pakgel'))

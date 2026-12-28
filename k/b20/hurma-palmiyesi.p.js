@@ -1,0 +1,1 @@
+window.PK={"02-masada.webp":"hurma-palmiyesi/p1.avif","03-metusela.webp":"hurma-palmiyesi/p2.avif","04-kabartma.webp":"hurma-palmiyesi/p3.avif","05-vaha.webp":"hurma-palmiyesi/p4.avif","06-tirmanan.webp":"hurma-palmiyesi/p5.avif","07-kuru.webp":"hurma-palmiyesi/p6.avif"};dispatchEvent(new Event('pakgel'))

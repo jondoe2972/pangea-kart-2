@@ -1,0 +1,1 @@
+window.PK={"02-poster.webp":"mango/p1.avif","03-desen.webp":"mango/p2.avif","04-agac.webp":"mango/p3.avif","05-cicek.webp":"mango/p4.avif","06-dal.webp":"mango/p5.avif","07-dilim.webp":"mango/p6.avif"};dispatchEvent(new Event('pakgel'))

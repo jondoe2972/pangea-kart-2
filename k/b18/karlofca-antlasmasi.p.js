@@ -1,0 +1,1 @@
+window.PK={"02-viyana.webp":"karlofca-antlasmasi/p1.avif","03-gorusme.webp":"karlofca-antlasmasi/p2.avif","04-metin.webp":"karlofca-antlasmasi/p3.avif","05-zenta.webp":"karlofca-antlasmasi/p4.avif","06-kasaba.webp":"karlofca-antlasmasi/p5.avif","07-sapel.webp":"karlofca-antlasmasi/p6.avif"};dispatchEvent(new Event('pakgel'))

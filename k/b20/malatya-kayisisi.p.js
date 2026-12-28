@@ -1,0 +1,1 @@
+window.PK={"02-agac.webp":"malatya-kayisisi/p1.avif","03-kuru.webp":"malatya-kayisisi/p2.avif","04-serme.webp":"malatya-kayisisi/p3.avif","05-cicek.webp":"malatya-kayisisi/p4.avif","06-cekirdek.webp":"malatya-kayisisi/p5.avif","07-meyve.webp":"malatya-kayisisi/p6.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"02-kubbe.webp":"ronesans-ve-kesifler/p1.avif","03-davut.webp":"ronesans-ve-kesifler/p2.avif","04-sistine.webp":"ronesans-ve-kesifler/p3.avif","05-leonardo.webp":"ronesans-ve-kesifler/p4.avif","06-matbaa.webp":"ronesans-ve-kesifler/p5.avif","07-gemi.webp":"ronesans-ve-kesifler/p6.avif"};dispatchEvent(new Event('pakgel'))

@@ -1,0 +1,1 @@
+window.PK={"03-yanlis.webp":"magna-carta/p1.avif","04-muhur.webp":"magna-carta/p2.avif","05-belge.webp":"magna-carta/p3.avif","06-av.webp":"magna-carta/p4.avif","07-kale2.webp":"magna-carta/p5.avif","08-y1297.webp":"magna-carta/p6.avif","09-knox.webp":"magna-carta/p7.avif","10-koltuk.webp":"magna-carta/p8.avif"};dispatchEvent(new Event('pakgel'))

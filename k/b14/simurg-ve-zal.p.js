@@ -1,0 +1,1 @@
+window.PK={"02-demavend.webp":"simurg-ve-zal/p1.avif","03-zal.webp":"simurg-ve-zal/p2.avif","04-tabak.webp":"simurg-ve-zal/p3.avif","05-basavan.webp":"simurg-ve-zal/p4.avif","06-safak.webp":"simurg-ve-zal/p5.avif","07-elbise.webp":"simurg-ve-zal/p6.avif","08-lale.webp":"simurg-ve-zal/p7.avif"};dispatchEvent(new Event('pakgel'))

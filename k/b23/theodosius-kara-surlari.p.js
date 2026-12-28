@@ -1,0 +1,1 @@
+window.PK={"02-kesit.webp":"theodosius-kara-surlari/p1.avif","03-sur.webp":"theodosius-kara-surlari/p2.avif","04-tug.webp":"theodosius-kara-surlari/p3.avif","05-kusatma.webp":"theodosius-kara-surlari/p4.avif","06-kapi.webp":"theodosius-kara-surlari/p5.avif","07-yedikule.webp":"theodosius-kara-surlari/p6.avif"};dispatchEvent(new Event('pakgel'))

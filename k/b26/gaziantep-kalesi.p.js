@@ -1,0 +1,1 @@
+window.PK={"02-deprem.webp":"gaziantep-kalesi/p1.avif","03-yamac.webp":"gaziantep-kalesi/p2.avif","04-zeugma.webp":"gaziantep-kalesi/p3.avif","05-eski.webp":"gaziantep-kalesi/p4.avif","06-carsi.webp":"gaziantep-kalesi/p5.avif"};dispatchEvent(new Event('pakgel'))

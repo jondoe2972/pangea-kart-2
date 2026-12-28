@@ -1,0 +1,1 @@
+window.PK={"02-piramit.webp":"djoser-piramidi/p1.avif","03-piramit.webp":"djoser-piramidi/p2.avif","04-imhotep.webp":"djoser-piramidi/p3.avif","05-cini.webp":"djoser-piramidi/p4.avif","06-kap.webp":"djoser-piramidi/p5.avif","07-avlu.webp":"djoser-piramidi/p6.avif"};dispatchEvent(new Event('pakgel'))

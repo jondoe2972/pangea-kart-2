@@ -1,0 +1,1 @@
+window.PK={"02-yangin.webp":"reichstag/p1.avif","03-eski.webp":"reichstag/p2.avif","04-sarili.webp":"reichstag/p3.avif","05-yazi.webp":"reichstag/p4.avif","06-kubbe.webp":"reichstag/p5.avif"};dispatchEvent(new Event('pakgel'))

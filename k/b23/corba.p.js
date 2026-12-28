@@ -1,0 +1,1 @@
+window.PK={"02-restoran.webp":"corba/p1.avif","03-comlek.webp":"corba/p2.avif","04-tarhana.webp":"corba/p3.avif","05-gazpacho.webp":"corba/p4.avif","06-borsc.webp":"corba/p5.avif","07-tas.webp":"corba/p6.avif"};dispatchEvent(new Event('pakgel'))

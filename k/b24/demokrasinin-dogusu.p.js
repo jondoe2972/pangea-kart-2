@@ -1,0 +1,1 @@
+window.PK={"02-kura.webp":"demokrasinin-dogusu/p1.avif","03-ad.webp":"demokrasinin-dogusu/p2.avif","04-aristo.webp":"demokrasinin-dogusu/p3.avif","05-hile.webp":"demokrasinin-dogusu/p4.avif","06-perikles.webp":"demokrasinin-dogusu/p5.avif","07-pniks.webp":"demokrasinin-dogusu/p6.avif"};dispatchEvent(new Event('pakgel'))

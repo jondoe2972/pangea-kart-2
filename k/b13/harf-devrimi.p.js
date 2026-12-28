@@ -1,0 +1,1 @@
+window.PK={"02-agac.webp":"harf-devrimi/p1.avif","03-gazete.webp":"harf-devrimi/p2.avif","04-gulhane.webp":"harf-devrimi/p3.avif","05-esek.webp":"harf-devrimi/p4.avif","06-muze.webp":"harf-devrimi/p5.avif","07-nutuk.webp":"harf-devrimi/p6.avif"};dispatchEvent(new Event('pakgel'))

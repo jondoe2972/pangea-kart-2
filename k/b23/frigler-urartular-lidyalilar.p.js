@@ -1,0 +1,1 @@
+window.PK={"02-para.webp":"frigler-urartular-lidyalilar/p1.avif","03-krezus.webp":"frigler-urartular-lidyalilar/p2.avif","04-kanal.webp":"frigler-urartular-lidyalilar/p3.avif","05-kale.webp":"frigler-urartular-lidyalilar/p4.avif","06-anit.webp":"frigler-urartular-lidyalilar/p5.avif","07-sart.webp":"frigler-urartular-lidyalilar/p6.avif"};dispatchEvent(new Event('pakgel'))

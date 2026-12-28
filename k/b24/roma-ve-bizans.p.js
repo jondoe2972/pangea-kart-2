@@ -1,0 +1,1 @@
+window.PK={"02-jus.webp":"roma-ve-bizans/p1.avif","03-kubbe.webp":"roma-ve-bizans/p2.avif","04-ates.webp":"roma-ve-bizans/p3.avif","05-theo.webp":"roma-ve-bizans/p4.avif","06-ipek.webp":"roma-ve-bizans/p5.avif","07-sarnic.webp":"roma-ve-bizans/p6.avif"};dispatchEvent(new Event('pakgel'))

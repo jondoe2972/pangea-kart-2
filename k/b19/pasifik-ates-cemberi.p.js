@@ -1,0 +1,1 @@
+window.PK={"02-harita.webp":"pasifik-ates-cemberi/p1.avif","03-bromo.webp":"pasifik-ates-cemberi/p2.avif","04-helens.webp":"pasifik-ates-cemberi/p3.avif","05-fuji.webp":"pasifik-ates-cemberi/p4.avif","06-tsunami.webp":"pasifik-ates-cemberi/p5.avif","07-krakatau.webp":"pasifik-ates-cemberi/p6.avif","08-sicak.webp":"pasifik-ates-cemberi/p7.avif"};dispatchEvent(new Event('pakgel'))

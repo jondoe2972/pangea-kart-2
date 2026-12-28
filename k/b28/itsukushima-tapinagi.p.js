@@ -1,0 +1,1 @@
+window.PK={"02-yakin.webp":"itsukushima-tapinagi/p1.avif","03-iskele.webp":"itsukushima-tapinagi/p2.avif","04-cekilme2.webp":"itsukushima-tapinagi/p3.avif","05-geyik.webp":"itsukushima-tapinagi/p4.avif"};dispatchEvent(new Event('pakgel'))

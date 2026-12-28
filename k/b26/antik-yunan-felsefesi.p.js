@@ -1,0 +1,1 @@
+window.PK={"02-sokrates.webp":"antik-yunan-felsefesi/p1.avif","03-diyojen.webp":"antik-yunan-felsefesi/p2.avif","04-kaplumbaga.webp":"antik-yunan-felsefesi/p3.avif","05-magara.webp":"antik-yunan-felsefesi/p4.avif","06-milet.webp":"antik-yunan-felsefesi/p5.avif"};dispatchEvent(new Event('pakgel'))

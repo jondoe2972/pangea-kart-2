@@ -1,0 +1,1 @@
+window.PK={"02-ba.webp":"kuzey-kutbu-jet-akimi/p1.avif","03-bulut.webp":"kuzey-kutbu-jet-akimi/p2.avif","04-esperanto.webp":"kuzey-kutbu-jet-akimi/p3.avif","05-balon.webp":"kuzey-kutbu-jet-akimi/p4.avif","06-hava.webp":"kuzey-kutbu-jet-akimi/p5.avif","07-dagci.webp":"kuzey-kutbu-jet-akimi/p6.avif"};dispatchEvent(new Event('pakgel'))

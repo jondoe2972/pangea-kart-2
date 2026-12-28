@@ -1,0 +1,1 @@
+window.PK={"02-minotor.webp":"knossos/p1.avif","03-boga.webp":"knossos/p2.avif","04-taht.webp":"knossos/p3.avif","05-saray.webp":"knossos/p4.avif","06-yazi.webp":"knossos/p5.avif","07-yunus.webp":"knossos/p6.avif"};dispatchEvent(new Event('pakgel'))

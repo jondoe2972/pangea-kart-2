@@ -1,0 +1,1 @@
+window.PK={"02-bahce.webp":"vatikan-sehir-devleti/p1.avif","03-muhafiz.webp":"vatikan-sehir-devleti/p2.avif","04-baca.webp":"vatikan-sehir-devleti/p3.avif","05-merdiven.webp":"vatikan-sehir-devleti/p4.avif","06-meydan.webp":"vatikan-sehir-devleti/p5.avif"};dispatchEvent(new Event('pakgel'))
